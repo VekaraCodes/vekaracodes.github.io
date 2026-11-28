@@ -25,6 +25,7 @@
     "description": "Self-contained B2 core vocabulary for Spanish."
   },
   {
+    
     "file": "EnglishRareWordDictionary.txt",
     "title": "English Rare Word Dictionary",
     "description": "Supplementary collection of rare and less common English words."
@@ -49,9 +50,8 @@
     "title": "Ukrainian — Medical Vocabulary",
     "description": "Supplementary Ukrainian vocabulary for medical contexts."
   }
-  terminology."
-  },
   {
     "file": "World_Capitals_EN.txt",
     "title": "World Capital Quiz",
     "description": "Each capital as the word and its country as the translation. Covers 197 countries."
+  }
