@@ -1,0 +1,223 @@
+# World capitals (English) for LexiconTriTrainer
+# Word = capital, translation = country.
+# 193 UN member states + Vatican City, Palestine, Kosovo and Taiwan. Status as of November 2026.
+# Capitals are written without diacritics (Bogota, Reykjavik...) so they are easy to type.
+# Countries with several capitals have one line per capital, with the role shown in (parentheses).
+# Extra notes in [square brackets] are revealed after answering.
+
+# ===== Europe =====
+Tirana <w> Albania <t>
+Andorra la Vella <w> Andorra <t>
+Vienna <w> Austria <t>
+Minsk <w> Belarus <t>
+Brussels <w> Belgium <t>
+Sarajevo <w> Bosnia and Herzegovina <t>
+Sofia <w> Bulgaria <t>
+Zagreb <w> Croatia <t>
+Nicosia <w> Cyprus <t>
+Prague <w> Czechia, Czech Republic <t>
+Copenhagen <w> Denmark <t>
+Tallinn <w> Estonia <t>
+Helsinki <w> Finland <t>
+Paris <w> France <t>
+Berlin <w> Germany <t>
+Athens <w> Greece <t>
+Budapest <w> Hungary <t>
+Reykjavik <w> Iceland <t>
+Dublin <w> Ireland <t>
+Rome <w> Italy <t>
+Riga <w> Latvia <t>
+Vaduz <w> Liechtenstein <t>
+Vilnius <w> Lithuania <t>
+Luxembourg <w> Luxembourg <t>
+Valletta <w> Malta <t>
+Chisinau <w> Moldova <t>
+Monaco <w> Monaco <t>
+Podgorica <w> Montenegro [old royal capital: Cetinje] <t>
+Amsterdam <w> Netherlands [seat of government: The Hague] <t>
+Skopje <w> North Macedonia <t>
+Oslo <w> Norway <t>
+Warsaw <w> Poland <t>
+Lisbon <w> Portugal <t>
+Bucharest <w> Romania <t>
+Moscow <w> Russia <t>
+San Marino <w> San Marino <t>
+Belgrade <w> Serbia <t>
+Bratislava <w> Slovakia <t>
+Ljubljana <w> Slovenia <t>
+Madrid <w> Spain <t>
+Stockholm <w> Sweden <t>
+Bern <w> Switzerland [officially the "federal city"; no de jure capital] <t>
+Kyiv <w> Ukraine <t>
+London <w> United Kingdom <t>
+
+# ===== Asia =====
+Kabul <w> Afghanistan <t>
+Yerevan <w> Armenia <t>
+Baku <w> Azerbaijan <t>
+Manama <w> Bahrain <t>
+Dhaka <w> Bangladesh <t>
+Thimphu <w> Bhutan <t>
+Bandar Seri Begawan <w> Brunei <t>
+Phnom Penh <w> Cambodia <t>
+Beijing <w> China <t>
+Tbilisi <w> Georgia <t>
+New Delhi <w> India <t>
+Jakarta <w> Indonesia [Nusantara: planned future capital] <t>
+Tehran <w> Iran <t>
+Baghdad <w> Iraq <t>
+Jerusalem <w> Israel [status disputed internationally; most embassies are in Tel Aviv] <t>
+Tokyo <w> Japan <t>
+Amman <w> Jordan <t>
+Astana <w> Kazakhstan [named Nur-Sultan 2019-2022] <t>
+Kuwait City <w> Kuwait <t>
+Bishkek <w> Kyrgyzstan <t>
+Vientiane <w> Laos <t>
+Beirut <w> Lebanon <t>
+Kuala Lumpur <w> Malaysia [administrative centre: Putrajaya] <t>
+Male <w> Maldives <t>
+Ulaanbaatar <w> Mongolia <t>
+Naypyidaw <w> Myanmar, Burma <t>
+Kathmandu <w> Nepal <t>
+Pyongyang <w> North Korea <t>
+Muscat <w> Oman <t>
+Islamabad <w> Pakistan <t>
+Manila <w> Philippines <t>
+Doha <w> Qatar <t>
+Riyadh <w> Saudi Arabia <t>
+Singapore <w> Singapore <t>
+Seoul <w> South Korea <t>
+Sri Jayawardenepura Kotte <w> Sri Lanka (legislative capital) <t>
+Colombo <w> Sri Lanka (executive and commercial capital) <t>
+Damascus <w> Syria <t>
+Dushanbe <w> Tajikistan <t>
+Bangkok <w> Thailand <t>
+Dili <w> Timor-Leste, East Timor <t>
+Ankara <w> Türkiye, Turkey <t>
+Ashgabat <w> Turkmenistan <t>
+Abu Dhabi <w> United Arab Emirates <t>
+Tashkent <w> Uzbekistan <t>
+Hanoi <w> Vietnam <t>
+Sanaa <w> Yemen [recognised government based in Aden] <t>
+
+# ===== Africa =====
+Algiers <w> Algeria <t>
+Luanda <w> Angola <t>
+Porto-Novo <w> Benin [seat of government: Cotonou] <t>
+Gaborone <w> Botswana <t>
+Ouagadougou <w> Burkina Faso <t>
+Gitega <w> Burundi [economic capital: Bujumbura] <t>
+Praia <w> Cabo Verde, Cape Verde <t>
+Yaounde <w> Cameroon <t>
+Bangui <w> Central African Republic <t>
+N'Djamena <w> Chad <t>
+Moroni <w> Comoros <t>
+Kinshasa <w> Democratic Republic of the Congo, DR Congo <t>
+Brazzaville <w> Republic of the Congo <t>
+Yamoussoukro <w> Côte d'Ivoire, Ivory Coast [economic capital: Abidjan] <t>
+Djibouti <w> Djibouti <t>
+Cairo <w> Egypt <t>
+Ciudad de la Paz <w> Equatorial Guinea [capital was Malabo until January 2026] <t>
+Asmara <w> Eritrea <t>
+Mbabane <w> Eswatini (Swaziland; administrative capital) <t>
+Lobamba <w> Eswatini (Swaziland; legislative and royal capital) <t>
+Addis Ababa <w> Ethiopia <t>
+Libreville <w> Gabon <t>
+Banjul <w> Gambia <t>
+Accra <w> Ghana <t>
+Conakry <w> Guinea <t>
+Bissau <w> Guinea-Bissau <t>
+Nairobi <w> Kenya <t>
+Maseru <w> Lesotho <t>
+Monrovia <w> Liberia <t>
+Tripoli <w> Libya <t>
+Antananarivo <w> Madagascar <t>
+Lilongwe <w> Malawi <t>
+Bamako <w> Mali <t>
+Nouakchott <w> Mauritania <t>
+Port Louis <w> Mauritius <t>
+Rabat <w> Morocco <t>
+Maputo <w> Mozambique <t>
+Windhoek <w> Namibia <t>
+Niamey <w> Niger <t>
+Abuja <w> Nigeria <t>
+Kigali <w> Rwanda <t>
+Sao Tome <w> São Tomé and Príncipe <t>
+Dakar <w> Senegal <t>
+Victoria <w> Seychelles <t>
+Freetown <w> Sierra Leone <t>
+Mogadishu <w> Somalia <t>
+Pretoria <w> South Africa (executive capital) <t>
+Cape Town <w> South Africa (legislative capital) <t>
+Bloemfontein <w> South Africa (judicial capital) <t>
+Juba <w> South Sudan <t>
+Khartoum <w> Sudan <t>
+Dodoma <w> Tanzania [largest city and former capital: Dar es Salaam] <t>
+Lome <w> Togo <t>
+Tunis <w> Tunisia <t>
+Kampala <w> Uganda <t>
+Lusaka <w> Zambia <t>
+Harare <w> Zimbabwe <t>
+
+# ===== North and Central America, Caribbean =====
+St. John's <w> Antigua and Barbuda <t>
+Nassau <w> Bahamas <t>
+Bridgetown <w> Barbados <t>
+Belmopan <w> Belize <t>
+Ottawa <w> Canada <t>
+San Jose <w> Costa Rica <t>
+Havana <w> Cuba <t>
+Roseau <w> Dominica <t>
+Santo Domingo <w> Dominican Republic <t>
+San Salvador <w> El Salvador <t>
+St. George's <w> Grenada <t>
+Guatemala City <w> Guatemala <t>
+Port-au-Prince <w> Haiti <t>
+Tegucigalpa <w> Honduras <t>
+Kingston <w> Jamaica <t>
+Mexico City <w> Mexico <t>
+Managua <w> Nicaragua <t>
+Panama City <w> Panama <t>
+Basseterre <w> Saint Kitts and Nevis <t>
+Castries <w> Saint Lucia <t>
+Kingstown <w> Saint Vincent and the Grenadines <t>
+Port of Spain <w> Trinidad and Tobago <t>
+Washington, D.C. <w> United States <t>
+
+# ===== South America =====
+Buenos Aires <w> Argentina <t>
+Sucre <w> Bolivia (constitutional capital) <t>
+La Paz <w> Bolivia (seat of government) <t>
+Brasilia <w> Brazil <t>
+Santiago <w> Chile <t>
+Bogota <w> Colombia <t>
+Quito <w> Ecuador <t>
+Georgetown <w> Guyana <t>
+Asuncion <w> Paraguay <t>
+Lima <w> Peru <t>
+Paramaribo <w> Suriname <t>
+Montevideo <w> Uruguay <t>
+Caracas <w> Venezuela <t>
+
+# ===== Oceania =====
+Canberra <w> Australia <t>
+Suva <w> Fiji <t>
+South Tarawa <w> Kiribati <t>
+Majuro <w> Marshall Islands <t>
+Palikir <w> Micronesia <t>
+Yaren <w> Nauru [no official capital; Yaren is the seat of government] <t>
+Wellington <w> New Zealand <t>
+Ngerulmud <w> Palau <t>
+Port Moresby <w> Papua New Guinea <t>
+Apia <w> Samoa <t>
+Honiara <w> Solomon Islands <t>
+Nuku'alofa <w> Tonga <t>
+Funafuti <w> Tuvalu <t>
+Port Vila <w> Vanuatu <t>
+
+# ===== UN observer states and states with limited recognition =====
+Vatican City <w> Vatican City <t>
+East Jerusalem <w> Palestine (proclaimed capital) <t>
+Ramallah <w> Palestine (administrative centre) <t>
+Pristina <w> Kosovo <t>
+Taipei <w> Taiwan <t>
