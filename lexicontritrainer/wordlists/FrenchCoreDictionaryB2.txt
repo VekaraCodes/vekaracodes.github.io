@@ -8,16 +8,17 @@
 # Multi-word entries appear only as fixed expressions or grammatical structures.
 # Reflexive verbs appear only where the meaning differs from the plain verb.
 # Definitions never contain the entry word or its derivatives.
-# Transparent French-English cognates are omitted, in entries and in definitions alike.
+# Transparent French-English cognates are omitted as entries; in definitions they are
+# used only where no plain native word does the job.
 # Sorted by word class, then subject area, then root group.
 
 #========================================================================
-#  VERBES     (541 lignes)
+#  VERBES     (542 lignes)
 #========================================================================
 
 # --- corps et sens ---
 apercevoir<w>voir une chose peu de temps ou de loin<d>to catch sight of<t>
-s'apercevoir [de]<w>apercevoir<r>remarquer enfin une chose<d>to notice, to realize<t>
+s'apercevoir [de]<w>apercevoir<r>remarquer enfin une chose<d>to notice, to realise<t>
 cracher<w>envoyer hors de sa bouche ce qui s'y trouve<d>to spit<t>
 écouter<w>faire attention à ce que l'on entend<d>to listen [to]<t>
 entendre<w>recevoir les sons par les oreilles<d>to hear<t>
@@ -71,6 +72,7 @@ veiller [à]<w>veiller [à]<r>faire attention à ce qu'une chose se passe bien<d
 vivre<w>vie<r>être en état de respirer, ne pas être mort<d>to live<t>
 
 # --- mouvement et déplacement ---
+aller [à]<w>bouger d'un lieu vers un autre<d>to go<t>
 arrêter [de]<w>faire qu'une chose ou une personne ne bouge plus<d>to stop<t>
 s'asseoir<w>asseoir<r>poser son corps sur une chaise<d>to sit down<t>
 atteindre<w>arriver jusqu'à un lieu ou à un but après un effort<d>to reach<t>
@@ -171,7 +173,7 @@ percer<w>faire un trou qui traverse<d>to pierce, to drill<t>
 piquer<w>faire un petit trou dans la peau avec une pointe<d>to sting, to prick<t>
 placer<w>mettre une chose à un endroit<d>to place, to put<t>
 déplacer<w>placer<r>changer une chose d'endroit<d>to move<t>
-remplacer<w>placer<r>mettre une chose ou une personne à la place d'une autre<d>to replace<t>
+remplacer<w>placer<r>mettre une chose ou une personne là où était une autre<d>to replace<t>
 plier<w>mettre une chose en deux ou en plusieurs parties l'une sur l'autre<d>to fold<t>
 porter<w>tenir une chose et la déplacer avec soi<d>to carry<t>
 porter<w>avoir un vêtement sur soi<d>to wear<t>
@@ -247,8 +249,8 @@ apprendre<w>faire savoir une nouvelle à quelqu'un<d>to tell, to teach<t>
 chercher<w>essayer de trouver une chose ou une personne<d>to look [for], to search<t>
 comprendre<w>saisir le sens d'une chose<d>to understand<t>
 connaître<w>avoir déjà vu ou appris une chose ou une personne<d>to know<t>
-reconnaître<w>connaître<r>voir une personne ou un objet et savoir qui ou ce que c'est<d>to recognize<t>
-reconnaître<w>connaître<r>dire qu'une faute que l'on a faite est vraie<d>to admit<t>
+reconnaître<w>connaître<r>voir une personne ou un objet et savoir qui ou ce que c'est<d>to recognise<t>
+reconnaître<w>connaître<r>avouer que l'on a fait une faute<d>to admit<t>
 constater<w>voir un fait et le dire<d>to note, to observe<t>
 croire<w>penser qu'une chose est vraie sans en être sûr<d>to believe, to think<t>
 deviner<w>trouver la bonne réponse sans la savoir vraiment<d>to guess<t>
@@ -281,7 +283,7 @@ effrayer<w>faire naître chez quelqu'un le sentiment du danger<d>to frighten<t>
 émouvoir<w>toucher le cœur de quelqu'un<d>to move (emotionally)<t>
 ennuyer<w>gêner quelqu'un, lui causer du souci<d>to bother, to annoy<t>
 s'ennuyer<w>ennuyer<r>trouver le temps long parce qu'il n'y a rien à faire<d>to be bored<t>
-avoir envie [de]<w>envie<r>vouloir avoir ou faire une chose<d>to feel like, to want<t>
+avoir envie [de]<w>envie<r>vouloir obtenir ou faire une chose<d>to feel like, to want<t>
 envier<w>envie<r>vouloir pour soi ce qu'un autre a<d>to envy<t>
 espérer<w>attendre une chose en croyant qu'elle va arriver<d>to hope<t>
 étonner<w>causer une surprise à quelqu'un<d>to astonish, to surprise<t>
@@ -322,7 +324,7 @@ offrir<w>donner une chose pour faire plaisir<d>to give (as a present)<t>
 pardonner<w>ne plus vouloir de mal à celui qui nous en a fait<d>to forgive<t>
 recevoir<w>prendre ce que l'on donne ou ce que l'on envoie<d>to receive, to get<t>
 recevoir<w>accueillir des gens chez soi<d>to have guests<t>
-remercier [de]<w>dire à quelqu'un que l'on est content de ce qu'il a fait pour soi<d>to thank<t>
+remercier [de]<w>merci<r>dire à quelqu'un que l'on est content de ce qu'il a fait pour soi<d>to thank<t>
 rencontrer<w>se trouver devant quelqu'un<d>to meet<t>
 rompre<w>casser d'un coup un lien ou un accord<d>to break off<t>
 s'entendre [avec]<w>s'entendre [avec]<r>être en bons rapports avec quelqu'un<d>to get along [with]<t>
@@ -341,7 +343,7 @@ entretenir<w>garder une chose en bon état<d>to maintain, to look after<t>
 # --- nourriture, boisson et cuisine ---
 avaler<w>faire descendre la nourriture de la bouche vers le ventre<d>to swallow<t>
 boire<w>faire passer un liquide dans sa gorge<d>to drink<t>
-bouillir<w>être si chaud que l'eau fait des bulles et part en fumée<d>to boil<t>
+bouillir<w>être si chaud que l'eau fait des bulles et monte dans l'air comme un nuage<d>to boil<t>
 cuire<w>rendre un aliment bon à manger par le feu ou par la chaleur<d>to cook<t>
 éplucher<w>enlever la peau d'un fruit ou d'un légume<d>to peel<t>
 avoir faim<w>faim<r>sentir le besoin de manger<d>to be hungry<t>
@@ -394,7 +396,7 @@ commencer [à]<w>commencer [à]<r>faire la première partie d'une chose<d>to beg
 durer<w>tenir pendant un certain temps<d>to last<t>
 finir [de]<w>fin (bout)<r>mener une chose jusqu'à son dernier moment<d>to finish<t>
 renouveler<w>nouveau<r>faire durer un accord plus longtemps<d>to renew<t>
-retarder<w>tard<r>faire venir une chose plus tard que prévu<d>to delay<t>
+retarder<w>tard<r>faire venir une chose après le moment prévu<d>to delay<t>
 tarder<w>tard<r>venir après le moment où il le faudrait<d>to be late, to be long<t>
 
 # --- ville, bâtiments et lieux ---
@@ -458,7 +460,6 @@ envahir<w>entrer en grand nombre dans un lieu qui n'est pas à soi<d>to invade<t
 interdire<w>dire qu'une chose ne doit pas être faite<d>to forbid<t>
 lutter<w>se battre contre quelqu'un ou contre une force contraire<d>to fight, to struggle<t>
 pouvoir<w>être capable de faire une chose<d>can, to be able to<t>
-pouvoir<w>force de celui qui commande<d>power<t>
 prier<w>parler à celui que l'on tient pour plus grand que l'homme<d>to pray<t>
 régler<w>règle<r>payer ce qu'il faut payer<d>to settle, to pay<t>
 régler<w>règle<r>mettre un appareil au point voulu<d>to adjust, to set<t>
@@ -491,16 +492,16 @@ trier<w>mettre à part selon la sorte<d>to sort<t>
 # --- quantité, taille, forme et espace ---
 ajouter<w>mettre une chose de plus à ce qu'il y a déjà<d>to add<t>
 entourer<w>autour [de]<r>se trouver ou se mettre de tous les côtés d'une chose<d>to surround<t>
-baisser<w>bas<r>mettre plus bas<d>to lower<t>
+baisser<w>bas<r>mettre moins haut<d>to lower<t>
 déborder<w>bord<r>passer par-dessus la ligne où une chose finit<d>to overflow<t>
 compter<w>dire les nombres l'un après l'autre pour savoir combien il y a de choses<d>to count<t>
-se rendre compte [de]<w>compter<r>voir enfin clairement un fait que l'on n'avait pas remarqué<d>to realize<t>
+se rendre compte [de]<w>compter<r>voir enfin clairement un fait que l'on n'avait pas remarqué<d>to realise<t>
 compter [sur]<w>être sûr de l'aide de quelqu'un<d>to rely [on]<t>
 contenir<w>avoir en soi<d>to contain<t>
 raccourcir<w>court<r>rendre moins long<d>to shorten<t>
 creuser<w>creux<r>faire un trou en enlevant la terre<d>to dig<t>
 croiser<w>croix<r>passer devant quelqu'un qui vient de l'autre côté<d>to pass, to cross paths with<t>
-durcir<w>dur<r>devenir dur<d>to harden<t>
+durcir<w>dur<r>devenir ferme au point de ne plus plier<d>to harden<t>
 agrandir<w>grand<r>rendre plus large ou plus haut<d>to enlarge<t>
 grandir<w>grand<r>devenir plus haut ou plus fort<d>to grow<t>
 grossir<w>gros<r>prendre du poids<d>to put on weight<t>
@@ -549,6 +550,7 @@ agir<w>faire une chose au lieu d'attendre<d>to act<t>
 améliorer<w>rendre meilleur<d>to improve<t>
 appartenir [à]<w>appartenir [à]<r>être à quelqu'un<d>to belong [to]<t>
 arriver<w>se produire, avoir lieu<d>to happen<t>
+avoir<w>garder une chose comme sienne, ou la tenir avec soi<d>to have<t>
 avoir l'air<w>donner à voir un certain état sans que l'on sache s'il est vrai<d>to look, to seem<t>
 avoir besoin [de]<w>besoin<r>ne pas pouvoir se passer d'une chose<d>to need<t>
 briser<w>casser en morceaux d'un seul coup<d>to shatter, to break<t>
@@ -563,9 +565,9 @@ dégager<w>rendre libre un passage<d>to clear<t>
 devenir<w>commencer à être d'une autre manière<d>to become<t>
 devoir<w>avoir à rendre de l'argent à quelqu'un<d>to owe<t>
 devoir<w>être obligé de faire une chose<d>must, to have to<t>
-devoir<w>travail qu'un élève fait chez lui<d>homework, assignment<t>
 éclater<w>se casser d'un coup avec un grand bruit<d>to burst, to explode<t>
 empêcher [de]<w>faire qu'une chose ne puisse pas se faire<d>to prevent<t>
+être<w>exister, ou avoir telle qualité ou tel état<d>to be<t>
 éviter [de]<w>faire en sorte de ne pas rencontrer une chose ou une personne<d>to avoid<t>
 faillir<w>être tout près de faire une chose sans la faire<d>to almost (do something)<t>
 faire<w>être la cause d'une chose par son action<d>to do, to make<t>
@@ -615,7 +617,7 @@ vieillir<w>vieux<r>prendre des années<d>to grow old<t>
 vouloir<w>avoir dans l'esprit d'obtenir ou de faire une chose<d>to want<t>
 
 #========================================================================
-#  ADJECTIFS     (226 lignes)
+#  ADJECTIFS     (204 lignes)
 #========================================================================
 
 # --- corps et sens ---
@@ -623,12 +625,12 @@ aigu<w>haut et fin, en parlant d'un son<d>high-pitched, sharp<t>
 bruyant<w>bruit<r>qui fait beaucoup de son désagréable<d>noisy<t>
 chauve<w>qui n'a plus de cheveux<d>bald<t>
 muet<w>qui ne peut pas parler<d>mute, silent<t>
-sang<w>liquide rouge qui coule dans le corps<d>blood<t>
 sourd<w>qui ne peut pas entendre<d>deaf<t>
 têtu<w>tête<r>qui ne change jamais d'avis<d>stubborn<t>
 imprévu<w>voir<r>qui arrive sans avoir été pensé à l'avance<d>unforeseen<t>
 
 # --- santé, vie et mort ---
+épuisé<w>épuiser<r>si fatigué qu'on ne peut plus rien faire<d>exhausted<t>
 faible<w>qui n'a pas de force<d>weak<t>
 maigre<w>dont le corps a très peu de graisse<d>thin, skinny<t>
 malade<w>dont le corps ne marche pas bien<d>ill, sick<t>
@@ -674,6 +676,7 @@ effrayant<w>effrayer<r>qui fait naître un fort sentiment de danger<d>frightenin
 ennuyeux<w>ennuyer<r>qui fait trouver le temps long<d>boring<t>
 étonnant<w>étonner<r>qui cause une surprise<d>astonishing<t>
 fâché<w>fâcher<r>qui est en colère contre quelqu'un<d>angry, cross<t>
+fier<w>content de ce que l'on est ou de ce que l'on a fait<d>proud<t>
 fou<w>qui a perdu l'esprit<d>mad, crazy<t>
 franc<w>qui dit tout de suite ce qu'il pense<d>frank, straightforward<t>
 gentil<w>doux et bon avec les autres<d>kind, nice<t>
@@ -704,28 +707,17 @@ poli<w>qui dit et fait ce qu'il faut avec les autres<d>polite<t>
 
 # --- famille et personnes ---
 jeune<w>qui a peu d'années<d>young<t>
-père<w>homme qui a un enfant<d>father<t>
-
-# --- maison, meubles et objets domestiques ---
-meuble<w>gros objet qui sert à s'asseoir, à dormir ou à ranger<d>piece of furniture<t>
-oreiller<w>sac mou sur lequel on pose sa tête pour dormir<d>pillow<t>
-placard<w>meuble fermé dans le mur où l'on range les choses<d>cupboard<t>
 
 # --- nourriture, boisson et cuisine ---
 amer<w>d'un goût fort et désagréable<d>bitter<t>
-beurre<w>matière grasse jaune faite avec le lait<d>butter<t>
 cru<w>qui n'est pas passé par le feu<d>raw<t>
 cuit<w>cuire<r>rendu bon à manger par le feu<d>cooked<t>
 fade<w>qui n'a pas assez de goût<d>bland, tasteless<t>
 gourmand<w>qui aime trop manger de bonnes choses<d>greedy (for food)<t>
 dégoûtant<w>goût<r>si mauvais qu'il donne envie de rendre<d>disgusting<t>
 gras<w>qui a beaucoup de matière molle et huileuse<d>fatty, greasy<t>
-huile<w>liquide gras que l'on met dans les plats<d>oil<t>
-miel<w>matière douce et épaisse que font les abeilles<d>honey<t>
-poivre<w>poudre au goût fort que l'on met sur les plats<d>pepper<t>
-pomme<w>fruit rond et dur qui pousse sur un arbre<d>apple<t>
 pourri<w>abîmé par le temps et devenu mauvais à manger<d>rotten<t>
-salé<w>sel<r>qui a le goût du sel<d>salty<t>
+salé<w>sel<r>qui a le goût de l'eau de mer<d>salty<t>
 sucré<w>sucre<r>qui a un goût doux<d>sweet<t>
 tranchant<w>tranche<r>dont la lame coupe bien<d>sharp<t>
 
@@ -733,18 +725,13 @@ tranchant<w>tranche<r>dont la lame coupe bien<d>sharp<t>
 nu<w>sans vêtement<d>naked, bare<t>
 
 # --- animaux ---
-abeille<w>petite bête à ailes qui fait le miel<d>bee<t>
 bête<w>qui ne comprend pas vite, sans esprit<d>stupid, silly<t>
-loup<w>bête sauvage qui ressemble au chien<d>wolf<t>
-papillon<w>petite bête aux ailes de couleur<d>butterfly<t>
 sauvage<w>qui vit libre et loin des hommes<d>wild<t>
 
 # --- plantes, eau, campagne et nature ---
 boueux<w>boue<r>couvert de terre mêlée d'eau<d>muddy<t>
 mouillé<w>mouiller<r>couvert d'eau<d>wet<t>
 mûr<w>bon à cueillir et à manger, en parlant d'un fruit<d>ripe<t>
-sable<w>poudre de très petites pierres au bord de la mer<d>sand<t>
-vague<w>qui n'est pas clair ni précis<d>vague, unclear<t>
 
 # --- ciel, temps qu'il fait et lumière ---
 brillant<w>briller<r>qui envoie une lumière vive<d>shiny, bright<t>
@@ -752,7 +739,7 @@ chaud<w>dont la température est haute<d>hot, warm<t>
 chaleureux<w>chaud<r>qui reçoit les autres avec bonté<d>warm (person)<t>
 clair<w>où il y a beaucoup de lumière<d>bright, light<t>
 clair<w>facile à comprendre<d>clear<t>
-éclair<w>clair<r>lumière très forte et très courte dans le ciel pendant un orage<d>lightning<t>
+frais<w>un peu froid et agréable<d>cool, fresh<t>
 froid<w>dont la température est basse<d>cold<t>
 sombre<w>où il y a peu de lumière<d>dark<t>
 tiède<w>entre le chaud et le froid<d>lukewarm<t>
@@ -775,25 +762,18 @@ bref<w>qui dure peu<d>brief, short<t>
 dernier<w>qui vient après tous les autres<d>last<t>
 durable<w>durer<r>qui tient pendant longtemps<d>lasting<t>
 nouveau<w>qui n'existait pas avant<d>new<t>
-nouvelle<w>nouveau<r>fait récent que l'on apprend<d>news, piece of news<t>
 premier<w>qui vient avant tous les autres<d>first<t>
 quotidien<w>qui se fait chaque jour<d>daily<t>
 soudain<w>qui arrive tout à coup<d>sudden, suddenly<t>
 
-# --- ville, bâtiments et lieux ---
-sol<w>surface sur laquelle on marche<d>ground, floor<t>
-
-# --- voyage et transports ---
-voile<w>grand tissu qui prend le vent et fait avancer un bateau<d>sail<t>
-
 # --- travail, métiers et argent ---
 pauvre<w>qui a peu d'argent<d>poor<t>
-prêt<w>prêter<r>somme d'argent donnée par une banque pour un temps<d>loan<t>
 
 # --- commerce, achats et prix ---
 cher<w>dont le prix est haut<d>expensive<t>
 cher<w>que l'on aime beaucoup<d>dear<t>
 coûteux<w>coûter<r>dont le prix est haut<d>expensive<t>
+gratuit<w>que l'on obtient sans payer<d>free (of charge)<t>
 bon marché<w>marché<r>dont le prix est bas<d>cheap<t>
 
 # --- école, langue, écrit et art ---
@@ -808,10 +788,6 @@ libre<w>qui peut faire ce qu'il veut<d>free<t>
 paisible<w>paix<r>calme et sans bruit<d>peaceful<t>
 puissant<w>pouvoir<r>qui a beaucoup de force<d>powerful<t>
 
-# --- matières, outils et fabrication ---
-appareil<w>objet fait de plusieurs pièces qui sert à un travail précis<d>device, machine<t>
-panne<w>arrêt d'un appareil qui ne marche plus<d>breakdown<t>
-
 # --- propreté, ordre et saleté ---
 poussiéreux<w>poussière<r>couvert de terre très fine<d>dusty<t>
 propre<w>sans saleté<d>clean<t>
@@ -820,7 +796,6 @@ sale<w>couvert de taches, qui n'est pas propre<d>dirty<t>
 
 # --- quantité, taille, forme et espace ---
 bas<w>qui se trouve près du sol<d>low<t>
-bord<w>ligne où une chose finit<d>edge, side<t>
 carré<w>qui a quatre côtés droits et égaux<d>square<t>
 court<w>dont les deux bouts sont peu éloignés, qui dure peu<d>short<t>
 creux<w>vide à l'intérieur<d>hollow<t>
@@ -849,7 +824,6 @@ mince<w>peu épais<d>thin, slim<t>
 mou<w>que l'on peut presser facilement<d>soft<t>
 net<w>clair et bien marqué<d>clear, sharp<t>
 nombreux<w>qui existe en grande quantité<d>numerous, many<t>
-nord<w>côté du monde qui est vers le froid<d>north<t>
 petit<w>dont la taille est au-dessous de la normale<d>small<t>
 plat<w>dont la surface est unie, sans creux ni bosse<d>flat<t>
 plein<w>où il n'y a plus de place libre<d>full<t>
@@ -874,17 +848,15 @@ convenable<w>convenir<r>qui est comme il faut<d>suitable, proper<t>
 courant<w>que l'on rencontre souvent<d>common<t>
 au courant<w>courant<r>qui sait ce qui vient de se passer<d>up to date, informed<t>
 drôle<w>qui fait rire<d>funny<t>
-étrange<w>qui n'est pas comme d'habitude et qui surprend<d>strange, odd<t>
+drôle<w>qui surprend parce qu'il n'est pas comme d'habitude<d>odd, strange<t>
 fort<w>qui peut porter et tirer des choses lourdes<d>strong<t>
 joli<w>agréable à voir, sans être tout à fait beau<d>pretty<t>
 laid<w>qui n'est pas beau<d>ugly<t>
-manque<w>manquer<r>fait qu'une chose nécessaire n'est pas là<d>lack, shortage<t>
 mauvais<w>qui n'est pas bon<d>bad<t>
 même<w>qui n'est pas un autre<d>same<t>
-meilleur<w>mieux<r>plus bon que les autres<d>better, best<t>
+meilleur<w>mieux<r>qui dépasse les autres en qualité<d>better, best<t>
 moche<w>qui n'est pas beau, dans la langue de tous les jours<d>ugly<t>
 moyen<w>qui se tient entre le grand et le petit<d>medium, average<t>
-moyenne<w>moyen<r>nombre qui se trouve au milieu de plusieurs autres<d>average<t>
 neuf<w>qui vient d'être fait et qui n'a jamais servi<d>brand new<t>
 nuisible<w>nuire<r>qui fait du mal<d>harmful<t>
 pareil<w>qui ressemble tout à fait à un autre<d>the same, alike<t>
@@ -892,14 +864,14 @@ pire<w>plus mauvais<d>worse<t>
 prêt<w>qui a tout ce qu'il faut pour partir ou pour agir<d>ready<t>
 semblable<w>sembler<r>presque pareil<d>similar<t>
 tel<w>de cette sorte<d>such<t>
-usé<w>user<r>abîmé par un long usage<d>worn out<t>
+usé<w>user<r>abîmé parce qu'on s'en est servi longtemps<d>worn out<t>
 utile<w>qui rend service<d>useful<t>
 inutile<w>utile<r>qui ne rend aucun service<d>useless<t>
 vieux<w>qui a beaucoup d'années<d>old<t>
 vrai<w>qui est bien comme la chose est en fait<d>true<t>
 
 #========================================================================
-#  NOMS     (705 lignes)
+#  NOMS     (737 lignes)
 #========================================================================
 
 # --- corps et sens ---
@@ -914,16 +886,16 @@ cheveu [m]<w>chacun des fils qui poussent sur la tête<d>hair<t>
 cheville [f]<w>partie étroite de la jambe juste au-dessus du pied<d>ankle<t>
 corps [m]<w>ensemble des parties d'un être vivant<d>body<t>
 cou [m]<w>partie du corps entre la tête et les épaules<d>neck<t>
-coude [f]<w>partie du bras qui plie<d>elbow<t>
+coude [m]<w>partie du bras qui plie<d>elbow<t>
 cuisse [f]<w>partie de la jambe entre le ventre et le genou<d>thigh<t>
 cœur [m]<w>partie du corps qui pousse le sang<d>heart<t>
-dent [f]<w>chacun des os durs de la bouche qui coupent la nourriture<d>tooth<t>
+dent [f]<w>chacune des petites choses dures et blanches de la bouche qui coupent la nourriture<d>tooth<t>
 doigt [m]<w>chacune des cinq parties au bout de la main<d>finger<t>
-dos [f]<w>partie du corps entre le cou et les jambes, du côté opposé au ventre<d>back<t>
+dos [m]<w>partie du corps entre le cou et les jambes, du côté opposé au ventre<d>back<t>
 malentendu [m]<w>entendre<r>fait de comprendre autrement que ce qui a été dit<d>misunderstanding<t>
 épaule [f]<w>partie du corps où le bras tient au reste<d>shoulder<t>
 front [m]<w>partie du visage au-dessus des yeux<d>forehead<t>
-genou [f]<w>partie de la jambe qui plie au milieu<d>knee<t>
+genou [m]<w>partie de la jambe qui plie au milieu<d>knee<t>
 gorge [f]<w>partie du cou par où passent l'air et la nourriture<d>throat<t>
 jambe [f]<w>partie du corps qui va du ventre au pied<d>leg<t>
 joue [f]<w>chacun des deux côtés du visage<d>cheek<t>
@@ -942,6 +914,7 @@ poing [m]<w>main fermée<d>fist<t>
 poitrine [f]<w>partie du corps entre le cou et le ventre<d>chest<t>
 poumon [m]<w>partie du corps qui prend l'air<d>lung<t>
 regard [m]<w>regarder<r>manière dont les yeux se posent sur quelqu'un<d>look, gaze<t>
+sang [m]<w>liquide rouge qui coule dans le corps<d>blood<t>
 sentiment [m]<w>sentir<r>ce qu'une personne a dans le cœur<d>feeling<t>
 son [m]<w>ce que l'oreille reçoit<d>sound<t>
 souffle [m]<w>souffler<r>air qui sort de la bouche quand on respire<d>breath<t>
@@ -958,10 +931,10 @@ voix [f]<w>choix que chacun donne à celui qu'il veut voir élu<d>vote<t>
 blessure [f]<w>blesser<r>marque douloureuse laissée dans le corps par un coup<d>wound, injury<t>
 coucher [m]<w>moment où le soleil passe sous la ligne du ciel<d>sunset<t>
 couche [f]<w>coucher<r>épaisseur de matière posée sur une autre<d>layer, coat<t>
-épuisé [m]<w>épuiser<r>si fatigué qu'on ne peut plus rien faire<d>exhausted<t>
 faiblesse [f]<w>faible<r>manque de force<d>weakness<t>
 guérison [f]<w>guérir<r>retour de la santé<d>recovery<t>
 infirmier [m]<w>personne qui soigne les malades auprès du médecin<d>nurse<t>
+mal [m]<w>ce qui fait souffrir<d>pain, harm<t>
 maladie [f]<w>malade<r>état du corps qui ne marche pas bien<d>illness, disease<t>
 médecin [m]<w>personne dont le métier est de soigner les malades<d>doctor<t>
 mort [f]<w>mourir<r>fin de la vie<d>death<t>
@@ -973,6 +946,7 @@ secours [m]<w>secourir<r>aide donnée à quelqu'un en danger<d>help, rescue<t>
 soin [m]<w>soigner<r>attention que l'on met à bien faire une chose<d>care<t>
 sommeil [m]<w>envie ou état de celui qui a les yeux fermés la nuit<d>sleep, sleepiness<t>
 souffrance [f]<w>souffrir<r>état de celui qui a mal<d>suffering<t>
+toux [f]<w>tousser<r>bruit fort que fait la gorge d'un malade<d>cough<t>
 vie [f]<w>temps entre la naissance et la mort<d>life<t>
 
 # --- mouvement et déplacement ---
@@ -987,6 +961,7 @@ fuite [f]<w>fuir<r>fait de partir vite devant un danger<d>flight, escape<t>
 fuite [f]<w>fuir<r>trou par lequel un liquide ou un gaz sort peu à peu<d>leak<t>
 marche [f]<w>marcher<r>chacune des parties d'un escalier sur lesquelles on met le pied<d>step, stair<t>
 montée [f]<w>monter<r>partie du chemin qui va vers le haut<d>climb, slope<t>
+pas [m]<w>mouvement du pied quand on marche<d>step<t>
 départ [m]<w>partir<r>moment où l'on quitte un lieu<d>departure<t>
 passage [m]<w>passer<r>lieu étroit par où l'on va d'un côté à l'autre<d>passage, way through<t>
 passant [m/f]<w>passer<r>personne qui marche dans la rue<d>passer-by<t>
@@ -1063,7 +1038,6 @@ déception [f]<w>décevoir<r>sentiment de celui qui n'a pas eu ce qu'il attendai
 ennui [m]<w>ennuyer<r>chose qui gêne, petit problème<d>trouble, problem<t>
 envie [f]<w>fait de vouloir une chose<d>desire, urge<t>
 espoir [m]<w>espérer<r>fait de croire qu'une bonne chose va arriver<d>hope<t>
-fier [m]<w>content de ce que l'on est ou de ce que l'on a fait<d>proud<t>
 fierté [f]<w>fier<r>sentiment de celui qui est content de lui<d>pride<t>
 folie [f]<w>fou<r>état de celui qui a perdu l'esprit<d>madness<t>
 gentillesse [f]<w>gentil<r>fait d'être doux et bon avec les autres<d>kindness<t>
@@ -1092,7 +1066,7 @@ conduite [f]<w>manière dont une personne agit avec les autres<d>behaviour<t>
 confiance [f]<w>confier<r>fait de croire qu'une personne ne nous fera pas de mal<d>trust<t>
 don [m]<w>donner<r>chose que l'on met dans les mains d'un autre sans rien demander<d>gift, donation<t>
 équipe [f]<w>groupe de personnes qui travaillent ou jouent ensemble<d>team<t>
-merci [m]<w>remercier<r>mot que l'on dit à celui qui nous a rendu service<d>thank you<t>
+merci [m]<w>mot que l'on dit à celui qui nous a rendu service<d>thank you<t>
 rencontre [f]<w>rencontrer<r>fait de se trouver devant quelqu'un<d>meeting, encounter<t>
 entente [f]<w>s'entendre [avec]<r>accord entre plusieurs personnes<d>agreement<t>
 salut [m]<w>saluer<r>mot que l'on dit à un ami quand on le voit ou le quitte<d>hi, bye<t>
@@ -1116,12 +1090,14 @@ jeunesse [f]<w>jeune<r>temps de la vie où l'on a peu d'années<d>youth<t>
 mari [m]<w>celui à qui une femme est unie devant la loi<d>husband<t>
 mère [f]<w>femme qui a un enfant<d>mother<t>
 oncle [m]<w>frère du père ou de la mère<d>uncle<t>
+père [m]<w>homme qui a un enfant<d>father<t>
+personne [f]<w>être humain, homme, femme ou enfant<d>person<t>
 sœur [f]<w>fille née des mêmes parents<d>sister<t>
 tante [f]<w>sœur du père ou de la mère<d>aunt<t>
 voisin [m]<w>personne qui habite tout près<d>neighbour<t>
 
 # --- maison, meubles et objets domestiques ---
-armoire [m]<w>haut meuble fermé où l'on range les vêtements<d>wardrobe, cupboard<t>
+armoire [f]<w>haut meuble fermé où l'on range les vêtements<d>wardrobe, cupboard<t>
 ascenseur [m]<w>appareil qui monte et descend les gens d'un étage à l'autre<d>lift, elevator<t>
 assiette [f]<w>objet plat et rond dans lequel on mange<d>plate<t>
 banc [m]<w>siège long où plusieurs personnes peuvent s'asseoir<d>bench<t>
@@ -1142,6 +1118,7 @@ déménagement [m]<w>déménager<r>fait de porter ses affaires dans un autre log
 drap [m]<w>grand tissu que l'on met sur un lit<d>sheet<t>
 escalier [m]<w>suite de marches qui mène d'un étage à l'autre<d>stairs<t>
 étagère [f]<w>planche fixée au mur où l'on pose des objets<d>shelf<t>
+évier [m]<w>bassin de la cuisine où l'on lave la vaisselle<d>sink<t>
 fenêtre [f]<w>ouverture dans un mur qui laisse entrer la lumière<d>window<t>
 four [m]<w>partie fermée et chaude où l'on fait cuire les plats<d>oven<t>
 fourchette [f]<w>petit outil à pointes qui sert à prendre la nourriture<d>fork<t>
@@ -1150,13 +1127,16 @@ lit [m]<w>meuble où l'on dort<d>bed<t>
 maison [f]<w>bâtiment où vit une famille<d>house<t>
 ménage [m]<w>ensemble des travaux qui gardent une maison propre<d>housework<t>
 ménage [m]<w>couple qui vit ensemble<d>household<t>
+meuble [m]<w>gros objet qui sert à s'asseoir, à dormir ou à ranger<d>piece of furniture<t>
 miroir [m]<w>verre où l'on voit son propre visage<d>mirror<t>
 mur [m]<w>partie droite qui tient le toit et sépare les pièces<d>wall<t>
 nappe [f]<w>tissu que l'on met sur une table avant le repas<d>tablecloth<t>
+oreiller [m]<w>sac mou sur lequel on pose sa tête pour dormir<d>pillow<t>
 panier [m]<w>objet creux à anse fait de brins tressés<d>basket<t>
 pièce [f]<w>chacun des espaces fermés d'une maison<d>room<t>
 pièce [f]<w>morceau de métal rond qui sert à payer<d>coin<t>
 pièce [f]<w>chacune des parties d'un appareil<d>part<t>
+placard [m]<w>meuble fermé dans le mur où l'on range les choses<d>cupboard<t>
 plafond [m]<w>partie haute d'une pièce, au-dessus de la tête<d>ceiling<t>
 poêle [f]<w>objet plat à manche où l'on fait cuire à feu vif<d>frying pan<t>
 porte [f]<w>ce que l'on ouvre pour entrer dans une pièce<d>door<t>
@@ -1173,11 +1153,12 @@ tapis [m]<w>tissu épais que l'on pose sur le sol<d>carpet, rug<t>
 tasse [f]<w>petit objet creux à anse dans lequel on boit chaud<d>cup<t>
 tiroir [m]<w>partie d'un meuble que l'on tire vers soi pour l'ouvrir<d>drawer<t>
 toit [m]<w>partie haute d'une maison qui la couvre<d>roof<t>
-vaisselle [m]<w>ensemble des assiettes et des verres que l'on lave après le repas<d>dishes<t>
+vaisselle [f]<w>ensemble des assiettes et des verres que l'on lave après le repas<d>dishes<t>
 vitre [f]<w>verre plat mis dans une fenêtre<d>windowpane<t>
 volet [m]<w>panneau de bois que l'on ferme devant une fenêtre<d>shutter<t>
 
 # --- nourriture, boisson et cuisine ---
+beurre [m]<w>matière grasse jaune faite avec le lait<d>butter<t>
 boisson [f]<w>boire<r>liquide que l'on prend quand on a soif<d>drink, beverage<t>
 cerise [f]<w>petit fruit rond et rouge à noyau<d>cherry<t>
 chair [f]<w>partie molle du corps sous la peau<d>flesh<t>
@@ -1193,24 +1174,29 @@ glace [f]<w>glace (nourriture)<r>nourriture douce et très froide que l'on mange
 goût [m]<w>ce que la langue sent quand on mange<d>taste, flavour<t>
 goûter [m]<w>goût<r>petit repas que les enfants prennent l'après-midi<d>afternoon snack<t>
 graisse [f]<w>gras<r>matière molle et huileuse du corps ou de la viande<d>fat<t>
+huile [f]<w>liquide gras que l'on met dans les plats<d>oil<t>
 jus [m]<w>liquide que l'on tire d'un fruit<d>juice<t>
 lait [m]<w>liquide blanc que donne la vache<d>milk<t>
 légume [m]<w>plante que l'on fait cuire pour la manger<d>vegetable<t>
+miel [m]<w>matière douce et épaisse que font les abeilles<d>honey<t>
 noix [f]<w>fruit à coque dure qui pousse sur un arbre<d>walnut, nut<t>
 nourriture [f]<w>nourrir<r>tout ce que l'on mange<d>food<t>
 oignon [m]<w>plante ronde au goût fort qui fait pleurer<d>onion<t>
 pain [m]<w>nourriture faite de farine cuite au four<d>bread<t>
 poire [f]<w>fruit doux et sucré, plus étroit en haut qu'en bas<d>pear<t>
+poivre [m]<w>poudre au goût fort que l'on met sur les plats<d>pepper<t>
+pomme [f]<w>fruit rond et dur qui pousse sur un arbre<d>apple<t>
+pomme de terre [f]<w>pomme<r>plante ronde qui pousse sous le sol et que l'on fait cuire<d>potato<t>
 raisin [m]<w>petits fruits ronds en grappe dont on fait le vin<d>grapes<t>
 recette [f]<w>papier qui dit comment préparer un plat<d>recipe<t>
 repas [m]<w>nourriture prise à une heure donnée<d>meal<t>
-riz [f]<w>petit grain blanc que l'on fait cuire dans l'eau<d>rice<t>
+riz [m]<w>petit grain blanc que l'on fait cuire dans l'eau<d>rice<t>
 sel [m]<w>poudre blanche qui donne du goût aux plats<d>salt<t>
 soif [f]<w>envie de boire<d>thirst<t>
 sucre [m]<w>poudre blanche et douce que l'on met dans le café<d>sugar<t>
 tranche [f]<w>morceau plat coupé dans le pain ou la viande<d>slice<t>
 viande [f]<w>chair d'une bête que l'on mange<d>meat<t>
-vin [m]<w>boisson faite avec le jus de ces fruits<d>wine<t>
+vin [m]<w>boisson faite avec le jus du raisin<d>wine<t>
 œuf [m]<w>chose ronde à coque dure que pond un oiseau<d>egg<t>
 
 # --- vêtements et soins du corps ---
@@ -1228,23 +1214,26 @@ coiffure [f]<w>coiffer<r>manière dont les cheveux sont arrangés<d>hairstyle<t>
 écharpe [f]<w>longue bande de laine que l'on met autour du cou<d>scarf<t>
 gant [m]<w>vêtement qui couvre la main et chaque doigt<d>glove<t>
 jupe [f]<w>vêtement de femme qui part du ventre et couvre les jambes<d>skirt<t>
-linge [f]<w>ensemble des tissus de la maison et des vêtements à laver<d>laundry, linen<t>
+linge [m]<w>ensemble des tissus de la maison et des vêtements à laver<d>laundry, linen<t>
 lunettes [f pl]<w>deux verres tenus devant les yeux pour mieux voir<d>glasses<t>
 manche [f]<w>partie d'un vêtement qui couvre le bras<d>sleeve<t>
-manche [f]<w>partie longue d'un outil que l'on tient dans la main<d>handle<t>
+manche [m]<w>partie longue d'un outil que l'on tient dans la main<d>handle<t>
 manteau [m]<w>vêtement long et chaud que l'on met par-dessus les autres<d>coat<t>
 mouchoir [m]<w>petit tissu qui sert à nettoyer son nez<d>handkerchief<t>
 pantalon [m]<w>vêtement qui couvre les deux jambes<d>trousers, pants<t>
-peigne [f]<w>objet à dents qui met les cheveux en ordre<d>comb<t>
+peigne [m]<w>objet à dents qui met les cheveux en ordre<d>comb<t>
 poche [f]<w>partie d'un vêtement où l'on met de petits objets<d>pocket<t>
 portefeuille [m]<w>petit objet plié où l'on garde son argent et ses papiers<d>wallet<t>
 robe [f]<w>vêtement de femme d'une seule pièce<d>dress<t>
 sac [m]<w>objet souple ouvert en haut où l'on met des choses<d>bag<t>
 tissu [m]<w>matière souple faite de fils, qui sert à faire les vêtements<d>fabric, cloth<t>
+vêtement [m]<w>ce que l'on porte sur son corps<d>garment, item of clothing<t>
 veste [f]<w>vêtement court qui couvre le haut du corps<d>jacket<t>
 
 # --- animaux ---
+abeille [f]<w>petite bête à ailes qui fait le miel<d>bee<t>
 araignée [f]<w>petite bête à huit pattes qui tend des fils pour prendre les mouches<d>spider<t>
+bec [m]<w>partie dure de la bouche d'un oiseau<d>beak<t>
 bête [f]<w>être vivant qui n'est pas une personne<d>animal, beast<t>
 bêtise [f]<w>bête<r>parole ou acte sans esprit<d>stupid thing, nonsense<t>
 bœuf [m]<w>grosse bête de la ferme qui donne de la viande<d>ox, beef<t>
@@ -1252,19 +1241,21 @@ canard [m]<w>oiseau de la ferme qui va sur l'eau<d>duck<t>
 chat [m]<w>petite bête douce qui vit dans les maisons et prend les souris<d>cat<t>
 cheval [m, pl. chevaux]<w>grande bête que l'on monte pour aller vite<d>horse<t>
 chien [m]<w>bête qui vit près de l'homme et garde la maison<d>dog<t>
-cochon [f]<w>grosse bête rose de la ferme qui donne la viande<d>pig<t>
-fourmi [m]<w>très petite bête noire qui vit en grand nombre sous la terre<d>ant<t>
+cochon [m]<w>grosse bête rose de la ferme qui donne la viande<d>pig<t>
+fourmi [f]<w>très petite bête noire qui vit en grand nombre sous la terre<d>ant<t>
 lapin [m]<w>petite bête à longues oreilles qui creuse la terre<d>rabbit<t>
+loup [m]<w>bête sauvage qui ressemble au chien<d>wolf<t>
 mouche [f]<w>petite bête noire qui va dans l'air et se pose sur la nourriture<d>fly<t>
 mouton [m]<w>bête de la ferme qui porte une laine épaisse<d>sheep<t>
 nid [m]<w>lieu que l'oiseau fait pour y pondre ses œufs<d>nest<t>
 oiseau [m]<w>bête à plumes qui va dans l'air<d>bird<t>
 ours [m]<w>grosse bête sauvage à poil épais<d>bear<t>
+papillon [m]<w>petite bête aux ailes de couleur<d>butterfly<t>
 patte [f]<w>chacune des jambes d'une bête<d>paw, leg (animal)<t>
 plume [f]<w>chacune des parties légères qui couvrent le corps d'un oiseau<d>feather<t>
-poisson [f]<w>bête qui vit dans l'eau<d>fish<t>
+poisson [m]<w>bête qui vit dans l'eau<d>fish<t>
 poule [f]<w>oiseau de la ferme qui donne des œufs<d>hen<t>
-poulet [m]<w>poule<r>viande de cet oiseau de la ferme<d>chicken<t>
+poulet [m]<w>poule<r>viande du jeune oiseau de la ferme qui donne des œufs<d>chicken<t>
 queue [f]<w>partie longue au bas du dos d'une bête<d>tail<t>
 queue [f]<w>file de gens qui attendent l'un derrière l'autre<d>queue, line<t>
 renard [m]<w>bête sauvage rousse à queue épaisse<d>fox<t>
@@ -1303,6 +1294,7 @@ récolte [f]<w>ensemble des plantes que le paysan prend de ses champs<d>harvest<
 rive [f]<w>bord d'une eau qui coule<d>bank (of a river)<t>
 rivière [f]<w>eau qui coule vers un fleuve<d>river, stream<t>
 rocher [m]<w>très grosse pierre<d>rock<t>
+sable [m]<w>poudre de très petites pierres au bord de la mer<d>sand<t>
 terre [f]<w>matière du sol où poussent les plantes<d>soil, earth<t>
 terrain [m]<w>terre<r>morceau de sol qui est à quelqu'un<d>plot of land, ground<t>
 tige [f]<w>partie longue, fine et droite d'une plante ou d'un outil<d>stem, rod<t>
@@ -1312,12 +1304,13 @@ vigne [f]<w>plante qui donne les fruits dont on fait le vin<d>vine<t>
 
 # --- ciel, temps qu'il fait et lumière ---
 allumette [f]<w>allumer<r>petit bâton de bois qui sert à faire naître une flamme<d>match<t>
+brouillard [m]<w>nuage posé sur le sol qui empêche de voir loin<d>fog<t>
 chaleur [f]<w>chaud<r>température haute que l'on sent sur la peau<d>heat, warmth<t>
 chauffage [m]<w>chaud<r>ce qui sert à rendre une maison moins froide<d>heating<t>
 ciel [m, pl. cieux]<w>ce que l'on voit au-dessus de sa tête quand on est dehors<d>sky<t>
+éclair [m]<w>clair<r>lumière très forte et très courte dans le ciel pendant un orage<d>lightning<t>
 éclairage [m]<w>clair<r>ensemble des lampes d'un lieu<d>lighting<t>
 étoile [f]<w>petit point de lumière que l'on voit dans le ciel la nuit<d>star<t>
-frais [m]<w>un peu froid et agréable<d>cool, fresh<t>
 gel [m]<w>geler<r>froid qui rend l'eau dure<d>frost<t>
 glace [f]<w>glace (eau dure)<r>eau devenue dure par le froid<d>ice<t>
 lumière [f]<w>ce qui permet aux yeux de voir les choses<d>light<t>
@@ -1331,6 +1324,7 @@ parapluie [m]<w>pluie<r>objet que l'on tient au-dessus de sa tête quand l'eau t
 soleil [m]<w>corps très clair du ciel qui donne la lumière du jour<d>sun<t>
 tempête [f]<w>vent très fort qui abat les arbres<d>storm<t>
 tonnerre [m]<w>bruit fort qui suit la lumière de l'orage<d>thunder<t>
+vent [m]<w>air qui bouge dehors<d>wind<t>
 
 # --- le temps qui passe ---
 année [f]<w>temps que met la terre à faire le tour du soleil<d>year<t>
@@ -1350,6 +1344,7 @@ matin [m]<w>première partie du jour<d>morning<t>
 midi [m]<w>milieu du jour<d>midday, noon<t>
 mois [m]<w>chacune des douze parties de l'année<d>month<t>
 montre [f]<w>petit objet porté au poignet qui donne l'heure<d>watch<t>
+nouvelle [f]<w>nouveau<r>fait récent que l'on apprend<d>news, piece of news<t>
 nuit [f]<w>temps sombre entre le soir et le matin<d>night<t>
 minuit [m]<w>nuit<r>moment où un jour finit et où le suivant commence<d>midnight<t>
 printemps [m]<w>saison où les plantes reprennent vie après le froid<d>spring<t>
@@ -1380,6 +1375,7 @@ quartier [m]<w>partie d'une ville<d>district, neighbourhood<t>
 rez-de-chaussée [m]<w>étage d'un bâtiment qui est au niveau de la rue<d>ground floor<t>
 rue [f]<w>chemin bordé de maisons dans une ville<d>street<t>
 sentier [m]<w>chemin très étroit dans la campagne<d>path, trail<t>
+sol [m]<w>surface sur laquelle on marche<d>ground, floor<t>
 tour [f]<w>tour (bâtiment)<r>bâtiment beaucoup plus haut que large<d>tower<t>
 trottoir [m]<w>partie de la rue faite pour ceux qui vont à pied<d>pavement, sidewalk<t>
 ville [f]<w>lieu où beaucoup de gens habitent ensemble<d>town, city<t>
@@ -1388,7 +1384,7 @@ ville [f]<w>lieu où beaucoup de gens habitent ensemble<d>town, city<t>
 avion [m]<w>véhicule à ailes qui va dans l'air<d>plane<t>
 bateau [m]<w>véhicule qui va sur l'eau<d>boat, ship<t>
 billet [m]<w>papier que l'on paie pour avoir le droit de monter dans un train<d>ticket<t>
-camion [f]<w>gros véhicule qui porte les marchandises<d>lorry, truck<t>
+camion [m]<w>gros véhicule qui porte les marchandises<d>lorry, truck<t>
 car [m]<w>car (véhicule)<r>grand véhicule qui porte beaucoup de gens d'une ville à l'autre<d>coach<t>
 conducteur [m]<w>conduire<r>personne qui mène un véhicule<d>driver<t>
 détour [m]<w>chemin plus long que le chemin le plus direct<d>detour<t>
@@ -1399,11 +1395,11 @@ quai [m]<w>bord le long duquel le train ou le bateau s'arrête<d>platform, quay<
 roue [f]<w>partie ronde d'un véhicule qui tourne sur le sol<d>wheel<t>
 route [f]<w>large chemin dur fait pour les voitures<d>road<t>
 séjour [m]<w>temps que l'on passe dans un lieu où l'on n'habite pas<d>stay<t>
-train [m]<w>suite de wagons qui roulent sur des rails<d>train<t>
 valise [f]<w>boîte souple à poignée où l'on met ses affaires pour un voyage<d>suitcase<t>
 vélo [m]<w>véhicule à deux roues que l'on fait avancer avec les pieds<d>bicycle<t>
 virage [m]<w>endroit où la route tourne<d>bend, curve<t>
 voie [f]<w>chemin par où l'on passe<d>way, track<t>
+voile [f]<w>grand tissu qui prend le vent et fait avancer un bateau<d>sail<t>
 voiture [f]<w>véhicule à quatre roues qui va sur la route<d>car<t>
 voyage [m]<w>déplacement vers un lieu éloigné<d>trip, journey<t>
 
@@ -1413,9 +1409,10 @@ affaire [f]<w>chose payée bien moins cher que sa valeur<d>bargain, good deal<t>
 affaires [f pl]<w>affaire<r>objets personnels que l'on porte avec soi<d>belongings, things<t>
 argent [m]<w>pièces et papiers qui servent à payer<d>money<t>
 avocat [m]<w>personne dont le métier est de défendre les autres devant la loi<d>lawyer<t>
-boulanger [f]<w>personne dont le métier est de faire et de vendre le pain<d>baker<t>
+boulanger [m]<w>personne dont le métier est de faire et de vendre le pain<d>baker<t>
 bureau [m]<w>meuble sur lequel on écrit<d>desk<t>
 bureau [m]<w>pièce où l'on fait un travail qui n'est pas de ses mains<d>office<t>
+cadre [m]<w>employé qui commande à d'autres dans une entreprise<d>manager, executive<t>
 chômage [m]<w>situation d'une personne sans travail qui voudrait en avoir un<d>unemployment<t>
 chômeur [m]<w>chômage<r>personne qui n'a pas de travail et qui en cherche<d>unemployed person<t>
 congé [m]<w>jours où l'on ne travaille pas<d>time off, leave<t>
@@ -1433,6 +1430,7 @@ ouvrier [m]<w>personne qui travaille de ses mains dans une usine<d>worker, labou
 patron [m]<w>personne qui commande dans une entreprise<d>boss<t>
 pauvreté [f]<w>pauvre<r>état de celui qui a peu d'argent<d>poverty<t>
 pompier [m]<w>personne dont le métier est d'éteindre les feux<d>firefighter<t>
+prêt [m]<w>prêter<r>somme d'argent donnée par une banque pour un temps<d>loan<t>
 tâche [f]<w>travail précis que l'on doit faire<d>task<t>
 travail [m, pl. travaux]<w>ce que l'on fait pour gagner sa vie<d>work, job<t>
 travailleur [m]<w>travail<r>personne qui gagne sa vie par son effort<d>worker<t>
@@ -1444,10 +1442,9 @@ achat [m]<w>acheter<r>action de payer pour obtenir une chose<d>purchase, buying<
 addition [f]<w>papier qui dit ce qu'il faut payer au café<d>bill, check<t>
 caisse [f]<w>grande boîte de bois qui sert à porter des marchandises<d>box, crate<t>
 caisse [f]<w>endroit d'un magasin où les clients paient<d>checkout, till<t>
-caissier [f]<w>caisse<r>personne qui reçoit l'argent des clients dans un magasin<d>cashier<t>
+caissier [m]<w>caisse<r>personne qui reçoit l'argent des clients dans un magasin<d>cashier<t>
 coût [m]<w>coûter<r>somme qu'il faut donner pour obtenir une chose<d>cost<t>
 fournisseur [m]<w>fournir<r>société qui donne à une autre ce dont elle a besoin<d>supplier<t>
-gratuit [m]<w>que l'on obtient sans payer<d>free (of charge)<t>
 location [f]<w>louer<r>fait de payer pour se servir d'une chose qui n'est pas à soi<d>renting, rental<t>
 loyer [m]<w>louer<r>somme payée chaque mois pour vivre dans un logement<d>rent<t>
 magasin [m]<w>lieu où l'on vend des choses<d>shop, store<t>
@@ -1465,9 +1462,10 @@ vente [f]<w>vendre<r>fait de donner une chose contre de l'argent<d>sale<t>
 cahier [m]<w>ensemble de feuilles tenues ensemble où l'élève écrit<d>notebook, exercise book<t>
 chanson [f]<w>chanter<r>courte pièce faite de mots et de sons que l'on dit avec la voix<d>song<t>
 chant [m]<w>chanter<r>suite de sons agréables faits avec la voix<d>singing, song<t>
-chanteur [m]<w>chanter<r>personne dont le métier est de faire entendre des chansons<d>singer<t>
-crayon [f]<w>bâton de bois à mine grise qui sert à écrire<d>pencil<t>
+chanteur [m]<w>chanter<r>personne dont le métier est de faire entendre des sons agréables avec sa voix<d>singer<t>
+crayon [m]<w>bâton de bois à mine grise qui sert à écrire<d>pencil<t>
 dessin [m]<w>dessiner<r>image faite avec des traits<d>drawing<t>
+devoir [m]<w>travail qu'un élève fait chez lui<d>homework, assignment<t>
 école [f]<w>lieu où les enfants vont apprendre<d>school<t>
 écriture [f]<w>écrire<r>manière dont une personne trace ses mots à la main<d>handwriting<t>
 écrivain [m]<w>écrire<r>personne qui fait des livres<d>writer<t>
@@ -1494,7 +1492,6 @@ timbre [m]<w>petit papier collé sur une lettre pour payer son envoi<d>stamp<t>
 trait [m]<w>ligne tracée<d>line, stroke<t>
 
 # --- société, loi, État, guerre et croyance ---
-couronne [f]<w>cercle d'or que porte un roi sur la tête<d>crown<t>
 drapeau [m]<w>tissu de couleurs qui marque un pays<d>flag<t>
 église [f]<w>bâtiment où l'on prie<d>church<t>
 étranger [m]<w>personne qui vient d'un autre pays<d>foreigner<t>
@@ -1511,12 +1508,13 @@ pays [m]<w>terre où vit un peuple avec ses lois<d>country<t>
 paysage [m]<w>pays<r>ce que l'on voit devant soi quand on regarde la campagne<d>landscape, scenery<t>
 paysan [m]<w>pays<r>personne qui vit du travail de la terre<d>farmer, peasant<t>
 peuple [m]<w>ensemble des personnes d'un même pays<d>people, nation<t>
+pouvoir [m]<w>force de celui qui commande<d>power<t>
 prière [f]<w>prier<r>paroles que l'on dit les mains jointes<d>prayer<t>
 règle [f]<w>ce qu'il faut suivre dans un jeu ou dans la vie<d>rule<t>
 règlement [m]<w>règle<r>ensemble de ce qu'il faut suivre dans un lieu<d>regulations<t>
 reine [f]<w>femme qui commande à tout un pays, ou femme du roi<d>queen<t>
 roi [m]<w>homme qui commande à tout un pays et dont le fils prend la suite<d>king<t>
-royaume [m]<w>roi<r>pays où commande un roi<d>kingdom<t>
+royaume [m]<w>roi<r>pays où commande un seul homme qui tient ce pouvoir de son père<d>kingdom<t>
 témoin [m]<w>personne qui a vu une chose se passer<d>witness<t>
 vol [m]<w>voler (prendre)<r>fait de prendre ce qui est à un autre<d>theft<t>
 voleur [m]<w>voler (prendre)<r>personne qui prend ce qui n'est pas à elle<d>thief<t>
@@ -1524,18 +1522,20 @@ voleur [m]<w>voler (prendre)<r>personne qui prend ce qui n'est pas à elle<d>thi
 # --- matières, outils et fabrication ---
 aiguille [f]<w>petite tige de métal fine et pointue qui sert à coudre<d>needle<t>
 aiguille [f]<w>tige fine qui montre l'heure sur une montre<d>hand (of a clock)<t>
+appareil [m]<w>objet fait de plusieurs pièces qui sert à un travail précis<d>device, machine<t>
 bouchon [m]<w>boucher<r>ce que l'on met dans le col d'une bouteille pour la fermer<d>cork, cap<t>
 bouchon [m]<w>boucher<r>longue file de voitures qui n'avancent plus<d>traffic jam<t>
 bricolage [m]<w>bricoler<r>petits travaux que l'on fait soi-même dans sa maison<d>DIY, odd jobs<t>
 brûlure [f]<w>brûler<r>marque douloureuse laissée sur la peau par le feu<d>burn<t>
-cendre [m]<w>poudre grise qui reste quand le feu est fini<d>ash<t>
+cadre [m]<w>bord de bois ou de métal qui tient une image<d>frame<t>
+cendre [f]<w>poudre grise qui reste quand le feu est fini<d>ash<t>
 charbon [m]<w>pierre noire qui brûle<d>coal<t>
 ciseaux [m pl]<w>outil à deux lames qui sert à couper le tissu ou le papier<d>scissors<t>
 clou [m]<w>petite tige de métal pointue que l'on enfonce dans le bois<d>nail<t>
 colle [f]<w>coller<r>matière qui fait tenir deux choses l'une contre l'autre<d>glue<t>
 corde [f]<w>fil très épais fait de brins tournés ensemble<d>rope<t>
 couture [f]<w>coudre<r>ligne de fil qui tient deux morceaux de tissu<d>seam<t>
-cuir [f]<w>peau de bête préparée dont on fait des chaussures<d>leather<t>
+cuir [m]<w>peau de bête préparée dont on fait des chaussures<d>leather<t>
 échelle [f]<w>outil de bois ou de métal à barreaux qui sert à monter<d>ladder<t>
 fer [m]<w>métal gris et très dur<d>iron<t>
 feu [m]<w>flamme qui donne lumière et chaleur et qui détruit<d>fire<t>
@@ -1550,6 +1550,7 @@ marteau [m]<w>outil lourd qui sert à enfoncer les clous<d>hammer<t>
 or [m]<w>métal jaune de grand prix<d>gold<t>
 ordinateur [m]<w>machine qui garde et range des textes et des nombres<d>computer<t>
 outil [m]<w>objet qui sert à faire un travail avec les mains<d>tool<t>
+panne [f]<w>arrêt d'un appareil qui ne marche plus<d>breakdown<t>
 pierre [f]<w>morceau dur de la terre<d>stone<t>
 planche [f]<w>morceau de bois plat, long et peu épais<d>plank, board<t>
 ruban [m]<w>bande de tissu étroite et longue<d>ribbon<t>
@@ -1561,7 +1562,7 @@ verre [m]<w>objet dans lequel on boit<d>glass<t>
 vis [f]<w>petite tige de métal à pas tournant que l'on enfonce en tournant<d>screw<t>
 
 # --- propreté, ordre et saleté ---
-balai [f]<w>balayer<r>outil à long manche qui pousse la poussière au sol<d>broom<t>
+balai [m]<w>balayer<r>outil à long manche qui pousse la poussière au sol<d>broom<t>
 brosse [f]<w>outil couvert de poils durs qui sert à nettoyer<d>brush<t>
 déchet [m]<w>ce que l'on jette parce que cela ne sert plus<d>waste, rubbish<t>
 poubelle [f]<w>boîte où l'on met ce que l'on jette<d>bin, rubbish bin<t>
@@ -1573,6 +1574,7 @@ tache [f]<w>marque sale sur un tissu ou sur une surface<d>stain, spot<t>
 
 # --- quantité, taille, forme et espace ---
 ajout [m]<w>ajouter<r>ce que l'on met en plus<d>addition<t>
+bord [m]<w>ligne où une chose finit<d>edge, side<t>
 bout [m]<w>partie où une chose finit<d>end, tip<t>
 chacun [m]<w>chaque personne prise à part<d>each one<t>
 chiffre [m]<w>chacun des signes qui servent à écrire les nombres<d>figure, digit<t>
@@ -1585,7 +1587,6 @@ croix [f]<w>signe fait de deux traits qui se coupent<d>cross<t>
 douceur [f]<w>doux<r>fait d'être agréable et sans force<d>softness, gentleness<t>
 droit [m]<w>ce qu'une loi permet à une personne d'avoir ou de faire<d>right<t>
 droite [f]<w>droit<r>côté opposé à celui du cœur<d>right (side)<t>
-ensemble [m]<w>l'un avec l'autre<d>together<t>
 épaisseur [f]<w>épais<r>distance entre les deux faces d'un objet<d>thickness<t>
 est [m]<w>côté du monde où le soleil se lève<d>east<t>
 fond [m]<w>partie la plus basse ou la plus éloignée d'une chose<d>bottom, back<t>
@@ -1597,6 +1598,7 @@ longueur [f]<w>long<r>distance d'un bout à l'autre<d>length<t>
 moitié [f]<w>chacune des deux parties égales d'un tout<d>half<t>
 morceau [m]<w>partie séparée d'un tout<d>piece<t>
 niveau [m]<w>hauteur d'une chose par rapport au sol ou à une autre<d>level<t>
+nord [m]<w>côté du monde qui est à gauche quand on regarde vers l'est<d>north<t>
 ouest [m]<w>côté du monde où le soleil se couche<d>west<t>
 part [f]<w>morceau qui revient à chaque personne<d>share, portion<t>
 partie [f]<w>part<r>morceau d'un ensemble<d>part<t>
@@ -1607,9 +1609,10 @@ profondeur [f]<w>profond<r>distance entre la surface et le fond<d>depth<t>
 quart [m]<w>chacune des quatre parties égales d'un tout<d>quarter<t>
 rang [m]<w>suite de personnes ou de choses les unes à côté des autres<d>row, rank<t>
 somme [f]<w>tout ce que donnent plusieurs nombres mis ensemble<d>sum, amount<t>
-sud [m]<w>côté du monde opposé à celui du froid<d>south<t>
+sud [m]<w>côté du monde opposé au nord<d>south<t>
 taille [f]<w>hauteur d'une personne<d>height<t>
 taille [f]<w>grandeur d'un vêtement<d>size<t>
+tas [m]<w>choses mises les unes sur les autres sans ordre<d>heap, pile<t>
 trou [m]<w>ouverture ou creux dans une chose<d>hole<t>
 
 # --- effort, réussite et échec ---
@@ -1642,7 +1645,6 @@ choix [m]<w>choisir<r>ensemble des possibilités entre lesquelles on peut prendr
 chose [f]<w>tout ce qui existe et que l'on peut nommer<d>thing<t>
 défaut [m]<w>ce qui n'est pas bon chez une personne ou dans un objet<d>flaw<t>
 dommage [m]<w>mal fait à une chose ou à une personne<d>damage<t>
-drôle [m]<w>que l'on trouve étrange<d>odd<t>
 façon [f]<w>manière dont une chose est faite<d>way, manner<t>
 fait [m]<w>faire<r>chose qui s'est vraiment passée<d>fact<t>
 faute [f]<w>acte contraire à la règle, chose mal faite<d>mistake, fault<t>
@@ -1652,8 +1654,10 @@ habitude [f]<w>chose que l'on fait souvent sans y penser<d>habit<t>
 hasard [m]<w>ce qui arrive sans que personne l'ait voulu ni prévu<d>chance<t>
 lien [m]<w>lier<r>rapport entre deux personnes ou deux faits<d>link, bond<t>
 manière [f]<w>façon dont une chose se fait<d>way, manner<t>
+manque [m]<w>manquer<r>fait qu'une chose nécessaire n'est pas là<d>lack, shortage<t>
 mélange [m]<w>mélanger<r>ce que l'on obtient en mettant plusieurs choses ensemble<d>mixture<t>
 moyen [m]<w>ce qui sert à obtenir un résultat<d>means, way<t>
+moyenne [f]<w>moyen<r>nombre qui se trouve au milieu de plusieurs autres<d>average<t>
 ouverture [f]<w>ouvrir<r>heure à laquelle un magasin reçoit ses premiers clients<d>opening time<t>
 perdant [m/f]<w>perdre<r>celui qui n'arrive pas le premier<d>loser<t>
 perte [f]<w>perdre<r>fait de ne plus avoir une chose<d>loss<t>
@@ -1661,10 +1665,10 @@ rapport [m]<w>lien entre deux faits ou deux personnes<d>relationship, connection
 serveur [m]<w>servir<r>personne qui apporte les plats dans un café<d>waiter<t>
 sort [m]<w>ce que la vie garde pour chacun sans qu'il puisse rien y faire<d>fate<t>
 volonté [f]<w>vouloir<r>force qui pousse à faire ce que l'on a décidé<d>will<t>
-vérité [f]<w>vrai<r>ce qui est vraiment<d>truth<t>
+vérité [f]<w>vrai<r>ce qui est tel que les faits le montrent<d>truth<t>
 
 #========================================================================
-#  EXPRESSIONS ET MOTS-OUTILS     (129 lignes)
+#  EXPRESSIONS ET MOTS-OUTILS     (118 lignes)
 #========================================================================
 
 # --- corps et sens ---
@@ -1673,15 +1677,12 @@ debout<w>sur ses pieds, non couché<d>standing, upright<t>
 à pied<w>pied<r>en marchant<d>on foot<t>
 
 # --- santé, vie et mort ---
-mal<w>ce qui fait souffrir<d>pain, harm<t>
 mal<w>d'une manière qui n'est pas bonne<d>badly<t>
-toux<w>tousser<r>bruit fort que fait la gorge d'un malade<d>cough<t>
 
 # --- mouvement et déplacement ---
-sans arrêt<w>arrêter<r>sans jamais finir<d>non-stop<t>
+sans arrêt<w>arrêter<r>à tout moment, du début à la fin<d>non-stop<t>
 lentement<w>lent<r>sans aller vite<d>slowly<t>
 à partir [de]<w>partir<r>en commençant à ce moment ou à ce lieu<d>from, starting from<t>
-pas<w>mouvement du pied quand on marche<d>step<t>
 ensuite<w>suivre<r>après cela<d>then, next<t>
 tout de suite<w>suivre<r>sans attendre<d>right away<t>
 vite<w>en peu de temps<d>fast, quickly<t>
@@ -1699,27 +1700,11 @@ s'il vous plaît<w>plaire<r>mots polis que l'on ajoute pour demander une chose<d
 # --- relations et vie sociale ---
 d'accord<w>accorder<r>mots par lesquels on dit que l'on pense comme l'autre<d>agreed, OK<t>
 
-# --- maison, meubles et objets domestiques ---
-évier<w>bassin de la cuisine où l'on lave la vaisselle<d>sink<t>
-
-# --- nourriture, boisson et cuisine ---
-pomme de terre<w>pomme<r>plante ronde qui pousse sous le sol et que l'on fait cuire<d>potato<t>
-
-# --- vêtements et soins du corps ---
-vêtement<w>ce que l'on porte sur son corps<d>garment, item of clothing<t>
-
-# --- animaux ---
-bec<w>partie dure de la bouche d'un oiseau<d>beak<t>
-
-# --- ciel, temps qu'il fait et lumière ---
-brouillard<w>nuage posé sur le sol qui empêche de voir loin<d>fog<t>
-vent<w>air qui bouge dehors<d>wind<t>
-
 # --- le temps qui passe ---
 actuellement<w>actuel<r>en ce moment<d>currently<t>
 après<w>plus tard que<d>after<t>
 avant<w>plus tôt que<d>before<t>
-sans cesse<w>cesser<r>à tout moment, sans fin<d>constantly<t>
+sans cesse<w>cesser<r>à tout moment, encore et toujours<d>constantly<t>
 déjà<w>avant le moment où l'on parle<d>already<t>
 demain<w>le jour qui vient après celui où l'on parle<d>tomorrow<t>
 depuis<w>à partir d'un moment passé jusqu'à celui où l'on parle<d>since, for<t>
@@ -1736,7 +1721,7 @@ maintenant<w>au moment où l'on parle<d>now<t>
 pendant<w>durant tout le temps de<d>during<t>
 puis<w>après cela<d>then<t>
 souvent<w>plusieurs fois, à peu de temps l'une de l'autre<d>often<t>
-tandis que<w>pendant le temps où, alors que<d>while, whereas<t>
+tandis que<w>pendant le temps où ; ou bien pour opposer deux faits<d>while, whereas<t>
 tard<w>après le moment prévu, ou à une heure avancée<d>late<t>
 tôt<w>avant le moment prévu, ou au début du jour<d>early<t>
 toujours<w>à tout moment, sans fin<d>always<t>
@@ -1746,15 +1731,11 @@ toujours<w>encore au moment où l'on parle<d>still<t>
 au lieu [de]<w>lieu<r>à la place de<d>instead [of]<t>
 
 # --- commerce, achats et prix ---
-il vaut mieux<w>valoir<r>marque qu'une chose est meilleure à faire qu'une autre<d>it is better to<t>
+il vaut mieux<w>valoir<r>marque qu'une chose est plus juste ou plus sage à faire qu'une autre<d>it is better to<t>
 
 # --- société, loi, État, guerre et croyance ---
 à l'étranger<w>étranger<r>dans un autre pays<d>abroad<t>
 tout le monde<w>monde<r>chacune des personnes d'un groupe<d>everyone<t>
-
-# --- matières, outils et fabrication ---
-cadre<w>bord de bois ou de métal qui tient une image<d>frame<t>
-cadre<w>employé qui commande à d'autres dans une entreprise<d>manager, executive<t>
 
 # --- quantité, taille, forme et espace ---
 ailleurs<w>dans un autre lieu<d>elsewhere<t>
@@ -1778,11 +1759,12 @@ dessus<w>à la partie haute d'une chose<d>on top<t>
 devant<w>du côté du visage, avant le reste<d>in front of<t>
 doucement<w>doux<r>sans bruit et sans force<d>gently, slowly<t>
 tout droit<w>droit<r>sans tourner d'un côté ni de l'autre<d>straight ahead<t>
+ensemble<w>l'un avec l'autre<d>together<t>
 au fond<w>fond<r>si l'on regarde bien les choses<d>deep down, basically<t>
 jusque<w>marque la limite d'un mouvement ou d'un temps<d>until, up to<t>
 loin<w>à une grande distance<d>far<t>
 le long [de]<w>long<r>en suivant le côté d'une chose<d>along<t>
-longtemps<w>long<r>pendant une grande partie du temps<d>a long time<t>
+longtemps<w>long<r>pendant beaucoup d'heures, de jours ou d'années<d>a long time<t>
 moins<w>en plus petite quantité<d>less<t>
 au moins<w>moins<r>pas plus bas que ce nombre<d>at least<t>
 nulle part<w>nul<r>dans aucun lieu<d>nowhere<t>
@@ -1802,7 +1784,6 @@ sauf<w>en laissant de côté<d>except<t>
 seulement<w>seul<r>rien de plus que<d>only<t>
 sous<w>plus bas que, dans la partie basse<d>under<t>
 tant<w>en si grande quantité<d>so much, so many<t>
-tas<w>choses mises les unes sur les autres sans ordre<d>heap, pile<t>
 tout<w>l'ensemble, sans rien laisser<d>all, everything<t>
 à travers<w>travers<r>en passant d'un côté à l'autre<d>through<t>
 
@@ -1820,7 +1801,7 @@ d'habitude<w>habitude<r>presque toujours, comme les autres fois<d>usually<t>
 par hasard<w>hasard<r>sans l'avoir cherché<d>by chance<t>
 même<w>marque que la chose vaut aussi dans ce cas<d>even<t>
 quand même<w>même<r>malgré tout ce qui vient d'être dit<d>all the same, anyway<t>
-mieux<w>d'une manière plus bonne<d>better<t>
+mieux<w>d'une manière qui dépasse les autres en qualité<d>better<t>
 plutôt<w>de préférence à une autre chose<d>rather<t>
 pourtant<w>malgré ce qui vient d'être dit<d>however, yet<t>
 puisque<w>mot qui donne une raison déjà connue<d>since, as<t>
@@ -1831,4 +1812,3 @@ toutefois<w>malgré cela<d>however<t>
 voici<w>mot qui montre ce qui est tout près<d>here is<t>
 voilà<w>voici<r>mot qui montre ce qui est un peu plus loin<d>there is<t>
 vraiment<w>vrai<r>pour de bon, sans doute possible<d>really<t>
-

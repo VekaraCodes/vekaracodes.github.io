@@ -4,6 +4,7 @@
 # Sin <r> = la palabra es su propia raíz.
 # [m] [f] = género, solo cuando NO se deduce de la terminación
 #   (se dan por sabidos: -o = m, -a / -ción / -sión / -dad / -tad / -tud = f).
+#   [m pl] [f pl] = sustantivo que se usa en plural.
 # [de] [a] [con] = preposición que rige el verbo.
 # Las definiciones usan, siempre que se puede, palabras del archivo base.
 # Los cognados transparentes (motor, cable, máquina, programa, metal...) se omiten
@@ -18,13 +19,13 @@
 ######################################################################
 
 # --- Sustantivos ---
-taller<w>lugar donde se arreglan máquinas y se trabaja con las manos<d>workshop, garage<t>
+taller [m]<w>lugar donde se arreglan máquinas y se trabaja con las manos<d>workshop, garage<t>
 banco<w>mesa fuerte sobre la que se trabaja con herramientas<d>workbench<t>
-mango<w>parte larga por la que se coge una herramienta<d>handle<t>
-destornillador<w>tornillo<r>herramienta con la que se aprieta y se afloja una pieza de rosca<d>screwdriver<t>
-alicates<w>herramienta de dos brazos que sujeta o corta alambre<d>pliers<t>
-tenazas<w>herramienta de dos brazos que coge con fuerza y saca clavos<d>pincers<t>
-llave<w>herramienta que coge una tuerca por los lados y la hace girar<d>spanner, wrench<t>
+mango<w>parte larga por la que se sujeta una herramienta<d>handle<t>
+destornillador [m]<w>tornillo<r>herramienta con la que se aprieta y se afloja una pieza de rosca<d>screwdriver<t>
+alicates [m pl]<w>herramienta de dos brazos que sujeta o corta alambre<d>pliers<t>
+tenazas [f pl]<w>herramienta de dos brazos que sujeta con fuerza y saca clavos<d>pincers<t>
+llave [f]<w>herramienta que sujeta una tuerca por los lados y la hace girar<d>spanner, wrench<t>
 taladro<w>máquina que abre un hueco redondo en algo duro<d>drill<t>
 broca<w>pieza larga y afilada que da vueltas y abre el hueco<d>drill bit<t>
 sierra<w>herramienta de muchos dientes que parte madera o metal<d>saw<t>
@@ -33,35 +34,35 @@ lija<w>papel áspero que deja lisa la madera<d>sandpaper<t>
 cepillo<w>herramienta de pelos cortos y duros que limpia<d>brush<t>
 cepillo<w>herramienta con filo que deja lisa la madera<d>plane<t>
 brocha<w>herramienta ancha y blanda con la que se da color a una pared<d>paintbrush<t>
-cincel<w>pieza de metal con filo que se golpea para partir piedra o madera<d>chisel<t>
-punzón<w>pieza de metal con punta que abre huecos pequeños o deja marcas<d>punch, awl<t>
-nivel<w>herramienta que dice si algo está plano<d>spirit level<t>
+cincel [m]<w>pieza de metal con filo que se golpea para partir piedra o madera<d>chisel<t>
+punzón [m]<w>pieza de metal con punta que abre huecos pequeños o deja marcas<d>punch, awl<t>
+nivel [m]<w>herramienta que dice si algo está plano<d>spirit level<t>
 plomada<w>plomo<r>hilo con un peso que dice si algo está derecho<d>plumb line<t>
 escuadra<w>pieza doblada en ángulo que sirve para marcar y medir esquinas<d>set square<t>
 mordaza<w>pieza que aprieta algo y no lo deja moverse<d>clamp, vice<t>
-yunque<w>pieza grande de hierro sobre la que se golpea el metal caliente<d>anvil<t>
-soplete<w>herramienta que echa fuego para unir o cortar metal<d>blowtorch<t>
+yunque [m]<w>pieza grande de hierro sobre la que se golpea el metal caliente<d>anvil<t>
+soplete [m]<w>herramienta que echa fuego para unir o cortar metal<d>blowtorch<t>
 cuña<w>pieza en punta que se mete entre dos cosas para abrirlas o sujetarlas<d>wedge<t>
 rodillo<w>pieza larga y redonda que da vueltas al moverse<d>roller<t>
 pala<w>herramienta plana con mango que sirve para mover tierra<d>spade, shovel<t>
 rastrillo<w>herramienta de dientes largos con mango que junta hojas o tierra<d>rake<t>
-hacha<w>herramienta de filo ancho que parte madera<d>axe<t>
+hacha [f, el ~]<w>herramienta de filo ancho que parte madera<d>axe<t>
 navaja<w>cuchillo que se dobla y se lleva en el bolsillo<d>penknife<t>
 carretilla<w>caja con una rueda y dos mangos que lleva tierra o piedras<d>wheelbarrow<t>
 andamio<w>conjunto de barras y tablas para trabajar en alto<d>scaffolding<t>
 grúa<w>máquina que levanta cosas muy pesadas<d>crane<t>
 trapo<w>trozo de tela vieja con el que se limpia<d>rag<t>
 marca<w>señal que se deja en algo para conocerlo o medirlo<d>mark<t>
-molde<w>caja hueca en la que se echa un metal líquido para darle forma<d>mould<t>
+molde [m]<w>caja hueca en la que se echa un metal líquido para darle forma<d>mould<t>
 almacén [m]<w>lugar grande donde se guardan muchas cosas<d>warehouse<t>
-montaje<w>montar<r>trabajo de juntar las piezas de algo<d>assembly<t>
+montaje [m]<w>montar<r>trabajo de juntar las piezas de algo<d>assembly<t>
 plano<w>dibujo que dice cómo es o cómo se hace algo<d>plan, blueprint<t>
 muela<w>moler<r>piedra redonda que da vueltas y afila las herramientas<d>grinding wheel<t>
 prensa<w>máquina que aprieta con mucha fuerza<d>press<t>
 balanza<w>aparato que dice cuánto pesa algo<d>scales<t>
 gancho<w>pieza doblada en punta de la que se cuelga algo<d>hook<t>
 mazo<w>martillo grande de madera<d>mallet<t>
-pinza<w>pieza de dos brazos que coge cosas pequeñas<d>tweezers, clip<t>
+pinza<w>pieza de dos brazos que sujeta cosas pequeñas<d>tweezers, clip<t>
 varilla<w>barra fina y larga<d>rod<t>
 tope [m]<w>pieza que no deja pasar de un punto<d>stop, buffer<t>
 alfiler [m]<w>pieza muy fina de metal con punta que sujeta tela o papel<d>pin<t>
@@ -112,10 +113,10 @@ tornillo<w>pieza de metal con punta y rosca que une dos cosas al girar<d>screw<t
 tuerca<w>pieza con hueco de rosca que se aprieta contra un tornillo<d>nut<t>
 arandela<w>pieza redonda y plana con un hueco en medio<d>washer<t>
 perno<w>tornillo grueso y largo sin punta<d>bolt<t>
-remache<w>pieza de metal que une dos chapas para siempre<d>rivet<t>
+remache [m]<w>pieza de metal que une dos chapas para siempre<d>rivet<t>
 rosca<w>línea que da vueltas alrededor de una pieza y la deja entrar en otra<d>thread<t>
 clavija<w>pieza que entra en un hueco y sujeta<d>peg, pin<t>
-pasador<w>pasar<r>pieza fina y larga que entra por dos cosas y las une<d>pin<t>
+pasador [m]<w>pasar<r>pieza fina y larga que entra por dos cosas y las une<d>pin<t>
 grapa<w>pieza de metal doblada que sujeta papeles<d>staple<t>
 pegamento<w>pegar<r>materia blanda que une dos cosas al secarse<d>glue<t>
 soldadura<w>soldar<r>unión hecha con metal líquido que luego se enfría<d>weld<t>
@@ -132,7 +133,7 @@ cinta<w>pieza larga y estrecha de tela, papel o metal<d>tape, ribbon<t>
 cremallera<w>pieza de dos filas de dientes que cierra la ropa o una bolsa<d>zip<t>
 hebilla<w>pieza de metal que cierra un cinturón<d>buckle<t>
 cordón [m]<w>cuerda fina con la que se atan los zapatos<d>lace, cord<t>
-tirador [m]<w>tirar<r>pieza que se coge para abrir una puerta o un cajón<d>handle, knob<t>
+tirador [m]<w>tirar<r>pieza que se sujeta con la mano para abrir una puerta o un cajón<d>handle, knob<t>
 pomo<w>pieza redonda que se gira para abrir una puerta<d>doorknob<t>
 llavero<w>llave<r>aro en el que se llevan juntas las piezas que abren las puertas<d>keyring<t>
 
@@ -148,7 +149,7 @@ correa<w>cinta fuerte y cerrada que pasa por dos ruedas y las mueve<d>belt<t>
 polea<w>rueda con una ranura por la que pasa una cuerda<d>pulley<t>
 ranura<w>hueco largo y estrecho<d>slot, groove<t>
 palanca<w>barra que, apoyada en un punto, levanta mucho peso<d>lever<t>
-manivela<w>pieza doblada que se coge con la mano y se hace girar<d>crank<t>
+manivela<w>pieza doblada que se sujeta con la mano y se hace girar<d>crank<t>
 cojinete [m]<w>pieza que sujeta un eje y lo deja girar sin rozar<d>bearing<t>
 junta<w>juntar<r>pieza blanda que se pone entre dos piezas para que no salga el líquido<d>gasket, seal<t>
 soporte [m]<w>pieza que sujeta otra y no la deja caer<d>support, bracket<t>
@@ -169,7 +170,7 @@ desgaste [m]<w>gastar<r>pérdida de materia por el uso<d>wear<t>
 holgura<w>hueco que queda entre dos piezas que deberían ir juntas<d>play, slack<t>
 avería<w>daño que no deja funcionar una máquina<d>breakdown, fault<t>
 repuesto<w>poner<r>pieza nueva que entra en lugar de la que se ha roto<d>spare part<t>
-onda<w>cada uno de los movimientos que llevan el sonido o la luz por el aire<d>wave<t>
+onda<w>cada uno de los movimientos que llevan el sonido o la luz de un lugar a otro<d>wave<t>
 tambor [m]<w>pieza redonda y hueca que da vueltas<d>drum<t>
 rejilla<w>conjunto de barras finas que cubre un hueco y deja pasar el aire<d>grille, grid<t>
 piñón [m]<w>rueda pequeña de dientes que mueve una cadena<d>sprocket, pinion<t>
@@ -183,7 +184,7 @@ bombear<w>bomba<r>hacer pasar un líquido con fuerza<d>to pump<t>
 atascarse<w>quedarse algo sin poder moverse ni pasar<d>to jam, to get stuck<t>
 temblar<w>moverse algo con muchos movimientos pequeños y seguidos<d>to shake, to vibrate<t>
 chirriar<w>hacer un sonido fino y molesto al rozar dos piezas<d>to squeak, to creak<t>
-recalentarse<w>calentar<r>ponerse una máquina demasiado caliente<d>to overheat<t>
+recalentarse<w>calentar<r>ponerse una máquina a una temperatura demasiado alta<d>to overheat<t>
 gastarse<w>gastar<r>perder materia con el uso<d>to wear out<t>
 quemarse<w>quemar<r>dañarse una pieza por el mucho calor<d>to burn out<t>
 
@@ -192,7 +193,7 @@ quemarse<w>quemar<r>dañarse una pieza por el mucho calor<d>to burn out<t>
 ######################################################################
 
 # --- Sustantivos ---
-volante [m]<w>rueda que se coge con las manos para llevar un coche<d>steering wheel<t>
+volante [m]<w>rueda que se tiene en las manos para llevar un coche<d>steering wheel<t>
 neumático<w>pieza de goma llena de aire que cubre la rueda<d>tyre<t>
 goma<w>materia blanda que vuelve a su forma y no deja pasar el agua<d>rubber<t>
 llanta<w>pieza de metal de la rueda sobre la que va la goma<d>rim<t>
@@ -219,8 +220,8 @@ gato<w>máquina pequeña que levanta un coche del suelo<d>jack<t>
 remolque [m]<w>caja con ruedas que un vehículo lleva detrás<d>trailer<t>
 camión [m]<w>vehículo grande que lleva cosas pesadas<d>lorry, truck<t>
 furgoneta<w>vehículo cerrado que lleva cosas y es menor que un camión<d>van<t>
-moto<w>vehículo de dos ruedas que no hace falta mover con los pies<d>motorbike<t>
-manillar [m]<w>mano<r>barra que se coge para llevar una moto<d>handlebar<t>
+moto [f]<w>vehículo de dos ruedas que no hace falta mover con los pies<d>motorbike<t>
+manillar [m]<w>mano<r>barra que se sujeta para llevar una moto<d>handlebar<t>
 casco<w>pieza dura que cubre la cabeza y la guarda de los golpes<d>helmet<t>
 carné [m]<w>papel que deja a alguien llevar un coche<d>licence<t>
 atasco<w>atascarse<r>fila larga de coches que no pueden pasar<d>traffic jam<t>
@@ -231,7 +232,7 @@ choque [m]<w>chocar<r>golpe fuerte de dos cosas que se mueven<d>crash<t>
 multa<w>dinero que se paga por hacer algo contra la ley<d>fine<t>
 timón [m]<w>pieza con la que se lleva un barco por donde se quiere<d>rudder, helm<t>
 remo<w>barra plana con la que se mueve un barco a mano<d>oar<t>
-vela<w>tela grande que coge el viento y mueve un barco<d>sail<t>
+vela<w>tela grande que recibe el viento y mueve un barco<d>sail<t>
 hélice [f]<w>pieza de dos o más alas que da vueltas y mueve un barco o un avión<d>propeller<t>
 ancla [f, el ~]<w>pieza de hierro que se echa al agua para que un barco no se mueva<d>anchor<t>
 puerto<w>lugar del mar donde paran los barcos<d>port, harbour<t>
@@ -305,7 +306,7 @@ lavavajillas [m]<w>lavar<r>máquina que limpia los platos<d>dishwasher<t>
 secadora<w>secar<r>máquina que quita el agua de la ropa con calor<d>tumble dryer<t>
 aspiradora<w>aspirar<r>máquina que quita el polvo del suelo tirando del aire<d>vacuum cleaner<t>
 estufa<w>aparato que da calor a una habitación<d>heater, stove<t>
-calentador [m]<w>calentar<r>aparato que pone caliente el agua de una casa<d>water heater<t>
+calentador [m]<w>calentar<r>aparato que sube la temperatura del agua de una casa<d>water heater<t>
 plancha<w>pieza de metal caliente que deja lisa la ropa<d>iron<t>
 linterna<w>luz que se lleva en la mano<d>torch, flashlight<t>
 
@@ -323,7 +324,7 @@ ratón [m]<w>pieza que se mueve con la mano para señalar en la pantalla<d>mouse
 archivo<w>conjunto de datos guardados en un ordenador con un nombre<d>file<t>
 carpeta<w>lugar de un ordenador donde se guardan muchos archivos juntos<d>folder<t>
 red [f]<w>conjunto de ordenadores unidos entre sí<d>network<t>
-red [f]<w>hilos unidos que dejan huecos y sirven para coger peces<d>net<t>
+red [f]<w>hilos unidos que dejan huecos y sirven para sacar peces del agua<d>net<t>
 nube [f]<w>lugar de la red donde se guardan archivos<d>cloud<t>
 contraseña<w>señal<r>palabra que uno guarda y que le deja entrar en su cuenta<d>password<t>
 cuenta<w>contar<r>lugar propio de la red al que se entra con un nombre<d>account<t>
@@ -371,7 +372,7 @@ capa<w>materia que cubre algo por fuera<d>layer, coat<t>
 dureza<w>duro<r>lo que hace que algo no se parta ni se hunda al tocarlo<d>hardness<t>
 grosor [m]<w>grueso<r>lo que mide algo de un lado al otro de su cuerpo<d>thickness<t>
 anchura<w>ancho<r>lo que mide algo de un lado al otro<d>width<t>
-hormigón [m]<w>materia muy dura hecha con piedra, arena y agua<d>concrete<t>
+hormigón [m]<w>materia muy dura hecha con piedra, arena, agua y cemento<d>concrete<t>
 yeso<w>polvo blanco que, mojado, se pone duro y cubre las paredes<d>plaster<t>
 barniz [m]<w>capa clara y brillante que cubre y guarda la madera<d>varnish<t>
 espuma<w>materia blanda y ligera llena de aire<d>foam<t>

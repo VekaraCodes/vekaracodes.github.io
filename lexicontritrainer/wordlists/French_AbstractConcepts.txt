@@ -3,7 +3,7 @@
 # Same format, same principles:
 #   word<w>root<r>definition in French<d>English translations<t>
 # <r> is omitted when the word is itself the root of its group. The files share one root
-# space: a root here may live in the main file (pesanteur<w>peser<r>, vécu<w>vivre<r>).
+# space: a root here may live in the main file (pesanteur<w>peser<r>, vécu<w>vie<r>).
 # Nouns carry [m]/[f]/[m pl]; verbs carry the preposition they require.
 #
 # NOTE ON COGNATES. This domain is overwhelmingly Latinate, and the non-cognate rule removes most of it:
@@ -14,8 +14,9 @@
 # cannot guess: native French abstract vocabulary, false friends, and the connectors and
 # turns of phrase that actually carry an argument in French.
 #
-# Three roots are marked in parentheses because another file holds a same-spelled homonym:
-# or (logique) vs or = gold, and voile (tissu) vs voile = sail.
+# Some roots are marked in parentheses because another file holds a same-spelled homonym:
+# or (logique) vs or = gold, voile (tissu) vs voile = sail, rayon (lumière) vs rayon = shop aisle,
+# borne (limite) vs borne = ticket machine.
 
 # ============================================================
 #  POSER, LIER, CONCLURE
@@ -34,8 +35,8 @@ s'ensuivre<w>suivre<r>venir après comme résultat<d>to ensue<t>
 entraîner<w>entraîner<r>avoir une autre chose pour suite<d>to entail, to lead to<t>
 relever [de]<w>lever<r>appartenir au champ d'une chose plus large<d>to come under, to be a matter for<t>
 recouper<w>couper<r>venir dire la même chose qu'une autre source<d>to corroborate<t>
-rapprocher<w>proche<r>mettre deux choses côte à côte pour en voir les liens<d>to bring together, to compare<t>
-rapprochement [m]<w>proche<r>lien que l'on voit entre deux choses mises côte à côte<d>connection drawn<t>
+rapprocher<w>près<r>mettre deux choses côte à côte pour en voir les liens<d>to bring together, to compare<t>
+rapprochement [m]<w>près<r>lien que l'on voit entre deux choses mises côte à côte<d>connection drawn<t>
 confondre<w>fondre<r>prendre une chose pour une autre<d>to confuse, to mix up<t>
 enchaînement [m]<w>suite de faits qui se tiennent l'un l'autre<d>sequence, chain<t>
 l'emporter [sur]<w>porter<r>être plus fort qu'une autre idée à la fin<d>to prevail [over]<t>
@@ -113,7 +114,7 @@ en revanche<w>de l'autre côté, pour marquer le contraire<d>on the other hand<t
 voire<w>et même, pour aller plus loin encore<d>indeed, or even<t>
 certes<w>marque que l'on accepte un point avant d'en venir au contraire<d>admittedly<t>
 sinon<w>si cela n'est pas<d>otherwise, if not<t>
-autrement dit<w>dire [à]<r>pour dire la même chose d'une autre façon<d>in other words<t>
+autrement dit<w>dire [à]<r>pour mettre la même idée dans d'autres mots<d>in other words<t>
 à savoir<w>savoir<r>mot qui annonce ce que l'on veut dire au juste<d>namely<t>
 étant donné<w>donner<r>si l'on tient cette chose pour sûre<d>given that<t>
 quitte à<w>quitter<r>même s'il faut en passer par là<d>even if it means<t>
@@ -122,7 +123,6 @@ faute [de]<w>faute<r>parce que la chose manque<d>for lack [of]<t>
 du moins<w>moins<r>mot qui réduit ce que l'on vient de dire<d>at least, or at any rate<t>
 en somme<w>somme<r>si l'on met tout ensemble<d>in short, all in all<t>
 à la rigueur<w>rigueur<r>si l'on y tient, mais sans aller plus loin<d>at a pinch, if need be<t>
-rigueur [f]<w>soin dur et serré que l'on met à ne pas se tromper<d>rigour<t>
 d'emblée<w>dès le premier moment, sans rien avant<d>straight away, from the outset<t>
 de prime abord<w>aborder<r>à la première vue, avant d'avoir creusé<d>at first sight<t>
 
@@ -143,8 +143,8 @@ voile [m]<w>voile (tissu)<r>tissu qui couvre et empêche de voir<d>veil<t>
 dévoiler<w>voile (tissu)<r>faire voir ce qui était couvert<d>to unveil, to reveal<t>
 contresens [m]<w>sens<r>faute de celui qui comprend juste le contraire<d>misreading<t>
 sens [m]<w>ce qu'une chose veut dire<d>meaning<t>
-fiable<w>se fier [à]<r>sur quoi l'on peut compter<d>reliable<t>
-fiabilité [f]<w>se fier [à]<r>fait de pouvoir compter sur une chose<d>reliability<t>
+fiable<w>confier<r>sur quoi l'on peut compter<d>reliable<t>
+fiabilité [f]<w>confier<r>fait de pouvoir compter sur une chose<d>reliability<t>
 bancal<w>qui ne tient pas bien debout, qui a un côté faible<d>shaky, wobbly<t>
 étanche<w>que rien ne traverse ; que rien ne vient affaiblir<d>watertight<t>
 tranché<w>tranche<r>clair et sans milieu possible<d>clear-cut<t>
@@ -168,7 +168,6 @@ recenser<w>dénombrer<r>compter tous ceux d'un pays ou d'un groupe<d>to survey, 
 aléatoire<w>qui tient au seul hasard<d>random<t>
 allure [f]<w>vitesse à laquelle une chose avance<d>pace, rate<t>
 ordre de grandeur [m]<w>grand<r>nombre juste assez proche pour que l'on voie de quoi il s'agit<d>order of magnitude<t>
-par rapport [à]<w>rapport<r>si l'on met une chose à côté d'une autre pour juger<d>relative to<t>
 
 # ============================================================
 #  MATIÈRE, FORCES ET MOUVEMENT
@@ -178,31 +177,30 @@ apesanteur [f]<w>peser<r>état où cette force ne se sent plus<d>weightlessness<
 poussée [f]<w>pousser<r>force qui porte un corps vers le haut dans l'eau ou dans l'air<d>thrust, buoyancy<t>
 frottement [m]<w>frotter<r>force qui ralentit deux corps qui glissent l'un sur l'autre<d>friction<t>
 ressort [m]<w>fil de métal tourné qui revient à sa forme quand on le lâche<d>spring<t>
-choc [m]<w>rencontre brutale de deux corps<d>impact, collision<t>
 chute libre [f]<w>chute<r>mouvement d'un corps que rien ne retient<d>free fall<t>
 écoulement [m]<w>couler<r>manière dont un liquide avance<d>flow<t>
 débit [m]<w>quantité de liquide qui passe en un temps donné<d>flow rate<t>
 onde [f]<w>mouvement qui court dans l'eau ou dans l'air sans que la matière avance<d>wave<t>
-longueur d'onde [f]<w>onde<r>distance entre deux hauts d'un tel mouvement<d>wavelength<t>
-rayonnement [m]<w>rayon<r>ce qu'un corps chaud envoie au loin sans rien toucher<d>radiation<t>
+longueur d'onde [f]<w>onde<r>distance entre deux hauts du mouvement qui court dans l'eau ou dans l'air<d>wavelength<t>
+rayonnement [m]<w>rayon (lumière)<r>ce qu'un corps chaud envoie au loin sans rien toucher<d>radiation<t>
 noyau [m]<w>noyau<r>partie du milieu d'un très petit corps, autour de laquelle tout tourne<d>nucleus<t>
 éclat [m]<w>lumière vive que renvoie une surface<d>brightness, gleam<t>
 ternir<w>faire perdre son éclat<d>to dull, to tarnish<t>
 fonte [f]<w>fondre<r>passage d'un corps dur à l'état liquide<d>melting<t>
 refroidissement [m]<w>froid<r>fait de devenir moins chaud<d>cooling<t>
-échauffement [m]<w>chaud<r>fait de devenir plus chaud<d>warming<t>
+échauffement [m]<w>chaud<r>fait de prendre une température plus haute<d>warming<t>
 pile [f]<w>petit objet qui garde de quoi faire marcher un appareil<d>battery<t>
 aimant [m]<w>morceau de fer qui tire à lui les autres morceaux de fer<d>magnet<t>
 
 # ============================================================
 #  L'ESPRIT : CE QUE L'ON ÉPROUVE
 # ============================================================
-vécu [m]<w>vivre<r>tout ce qu'une personne a traversé et porte en elle<d>lived experience<t>
+vécu [m]<w>vie<r>tout ce qu'une personne a traversé et porte en elle<d>lived experience<t>
 ressenti [m]<w>sentir<r>ce qu'une personne éprouve, tel qu'elle le dit<d>felt experience<t>
 éprouver<w>sentir en soi une chose forte<d>to feel, to undergo<t>
 entendement [m]<w>entendre<r>pouvoir de l'esprit qui saisit et qui juge<d>understanding (faculty)<t>
 âme [f]<w>partie de l'homme qui pense et qui sent, et que l'on ne voit pas<d>soul<t>
-prise de conscience [f]<w>prendre<r>moment où l'on voit enfin ce qui était sous ses yeux<d>realization<t>
+prise de conscience [f]<w>prendre<r>moment où l'on voit enfin ce qui était sous ses yeux<d>realisation<t>
 élan [m]<w>mouvement du cœur qui pousse vers quelqu'un ou vers une chose<d>surge, impulse<t>
 pulsion [f]<w>force sourde qui pousse à agir sans que la raison le veuille<d>drive, urge<t>
 emprise [f]<w>prendre<r>pouvoir qu'une personne ou une idée garde sur une autre<d>hold, grip<t>
@@ -227,7 +225,7 @@ songe [m]<w>rêve, dans la langue des livres<d>dream (literary)<t>
 deuil [m]<w>peine longue après la mort de quelqu'un que l'on aimait<d>grief, mourning<t>
 faire son deuil [de]<w>deuil<r>accepter peu à peu une perte<d>to come to terms [with]<t>
 lâche<w>lâcher<r>qui n'ose pas faire face au danger<d>cowardly<t>
-faire face [à]<w>visage<r>tenir devant une chose difficile sans fuir<d>to face up [to]<t>
+faire face [à]<w>tenir devant une chose difficile sans fuir<d>to face up [to]<t>
 
 # ============================================================
 #  ÊTRE, PARAÎTRE, VOULOIR
@@ -257,7 +255,7 @@ ouvrage [m]<w>œuvre<r>livre pris comme le travail de celui qui l'a écrit<d>wor
 recueil [m]<w>cueillir<r>livre où l'on a mis ensemble plusieurs textes courts<d>collection<t>
 brouillon [m]<w>brouiller<r>premier texte, écrit vite et plein de fautes<d>draft<t>
 ébauche [f]<w>premier dessin ou premier texte, encore loin d'être fini<d>sketch, outline<t>
-tournure [f]<w>tourner<r>façon de mettre les mots les uns à côté des autres<d>turn of phrase<t>
+tournure [f]<w>tour (mouvement)<r>façon de mettre les mots les uns à côté des autres<d>turn of phrase<t>
 propos [m]<w>ce que quelqu'un a dit, pris dans ses mots<d>remarks, words<t>
 à propos [de]<w>propos<r>au sujet de<d>about, regarding<t>
 rebondissement [m]<w>fait nouveau qui relance une histoire<d>twist<t>
@@ -277,10 +275,10 @@ relever<w>lever<r>noter une chose que l'on a remarquée<d>to note, to record<t>
 mettre au point<w>mettre<r>travailler une chose jusqu'à ce qu'elle marche bien<d>to develop, to perfect<t>
 mise au point [f]<w>mettre<r>mots que l'on ajoute pour faire cesser une erreur<d>clarification<t>
 fausser<w>rendre une chose autre qu'elle n'est vraiment<d>to distort, to skew<t>
-vulgariser<w>dire une chose savante dans les mots de tout le monde<d>to popularize<t>
-vulgarisation [f]<w>vulgariser<r>travail de celui qui rend une chose savante facile à suivre<d>popularization<t>
-pointu<w>pointe<r>qui porte sur un champ très étroit et très creusé<d>highly specialized<t>
-raccourci [m]<w>court<r>chemin plus court qui laisse de côté ce qui comptait<d>shortcut, oversimplification<t>
+vulgariser<w>dire une chose savante dans les mots de tout le monde<d>to popularise<t>
+vulgarisation [f]<w>vulgariser<r>travail de celui qui rend une chose savante facile à suivre<d>popularisation<t>
+pointu<w>pointe<r>qui porte sur un champ très étroit et très creusé<d>highly specialised<t>
+raccourci [m]<w>court<r>chemin moins long qui laisse de côté ce qui comptait<d>shortcut, oversimplification<t>
 glissement [m]<w>glisser<r>passage lent d'un sens à un autre, sans qu'on le remarque<d>shift, drift<t>
 dérive [f]<w>mouvement lent qui éloigne peu à peu de ce que l'on voulait<d>drift<t>
 déraper<w>partir d'un coup hors du chemin prévu<d>to skid, to go off the rails<t>
@@ -288,7 +286,7 @@ tenir la route<w>route<r>rester solide quand on le regarde de près<d>to hold up
 mauvaise foi [f]<w>foi<r>fait de se mentir à soi-même pour ne pas voir ce qui gêne<d>bad faith, self-deception<t>
 de bonne foi<w>foi<r>qui dit ce qu'il croit vrai, même s'il se trompe<d>in good faith<t>
 à double tranchant<w>tranche<r>qui peut servir autant qu'il peut nuire<d>double-edged<t>
-juste milieu [m]<w>milieu<r>point entre deux excès, où l'on se tient le mieux<d>happy medium<t>
+juste milieu [m]<w>lieu<r>point entre deux excès, où l'on se tient le mieux<d>happy medium<t>
 boiteux<w>qui ne tient pas droit, dont une partie manque<d>limping, shaky<t>
 attente [f]<w>attendre<r>ce que l'on croit qui va arriver<d>expectation<t>
 
@@ -303,15 +301,15 @@ trembler<w>bouger sans le vouloir, par petits coups rapides<d>to shake, to tremb
 tremblement [m]<w>trembler<r>fait de bouger par petits coups rapides<d>shaking, quake<t>
 rebondir<w>toucher une surface et repartir aussitôt en l'air<d>to bounce<t>
 rebond [m]<w>rebondir<r>mouvement d'un corps qui repart après avoir touché<d>bounce<t>
-étendue [f]<w>étendre<r>place qu'une chose prend, d'un bord à l'autre<d>expanse, extent<t>
+étendue [f]<w>tendre (étirer)<r>place qu'une chose prend, d'un bord à l'autre<d>expanse, extent<t>
 au repos<w>se reposer<r>qui ne bouge pas en ce moment<d>at rest<t>
-usure [f]<w>user<r>fait d'être abîmé peu à peu par un long usage<d>wear<t>
+usure [f]<w>user<r>fait d'être abîmé peu à peu parce qu'on s'en sert longtemps<d>wear<t>
 rouille [f]<w>couche rouge qui mange le fer laissé dehors<d>rust<t>
 pourriture [f]<w>pourri<r>état d'une chose mangée par le temps<d>rot<t>
 basculer<w>pencher d'un coup de l'autre côté<d>to tip over, to swing<t>
 bouleversement [m]<w>bouleverser<r>changement si fort que rien ne reste à sa place<d>upheaval<t>
 renversement [m]<w>renverser<r>passage d'une chose à son exact contraire<d>reversal<t>
-soulèvement [m]<w>soulever<r>moment où un peuple se dresse contre ceux qui commandent<d>uprising<t>
+soulèvement [m]<w>lever<r>moment où un peuple se dresse contre ceux qui commandent<d>uprising<t>
 revendiquer<w>demander comme un droit ce que l'on croit dû<d>to claim, to demand<t>
 revendication [f]<w>revendiquer<r>chose que l'on demande comme un droit<d>claim, demand<t>
 mainmise [f]<w>main<r>pouvoir qu'un groupe prend sur une chose et ne lâche plus<d>stranglehold<t>
@@ -341,11 +339,11 @@ rechute [f]<w>chute<r>retour d'un mal que l'on croyait fini<d>relapse<t>
 # ============================================================
 sous-entendre<w>entendre<r>faire comprendre une chose sans la dire<d>to imply<t>
 sous-entendu [m]<w>entendre<r>ce que l'on fait comprendre sans le dire<d>implication, innuendo<t>
-non-dit [m]<w>dire [à]<r>ce que tous savent et que personne ne dit<d>the unsaid<t>
+non-dit [m]<w>dire [à]<r>ce que tous savent et dont personne ne parle<d>the unsaid<t>
 clin d'œil [m]<w>œil<r>signe court que seuls comprennent ceux qui savent<d>nod, knowing wink<t>
-mot à mot<w>mot<r>en suivant chaque mot l'un après l'autre<d>word for word<t>
-lecture [f]<w>lecture<r>façon dont une personne comprend un texte<d>reading, interpretation<t>
-relire<w>lire<r>lire une seconde fois pour trouver les fautes<d>to proofread, to reread<t>
+mot à mot<w>mot<r>en rendant chaque partie du texte l'une après l'autre, sans rien changer à l'ordre<d>word for word<t>
+lecture [f]<w>lire<r>façon dont une personne comprend un texte<d>reading, interpretation<t>
+relire<w>lire<r>parcourir de nouveau un texte des yeux pour trouver les fautes<d>to proofread, to reread<t>
 rédiger<w>mettre par écrit, dans la forme qu'il faut<d>to draft, to write up<t>
 rédaction [f]<w>rédiger<r>travail de celui qui met un texte en forme<d>drafting, wording<t>
 remanier<w>main<r>reprendre un texte et en changer l'ordre et la forme<d>to rework<t>
@@ -358,24 +356,24 @@ chef-d'œuvre [m]<w>œuvre<r>le plus beau travail de toute une vie<d>masterpiece
 # ============================================================
 #  PLUS, MOINS, AUTREMENT
 # ============================================================
-entamer<w>commencer [à]<r>ouvrir une question que personne n'avait encore touchée<d>to broach, to begin<t>
+entamer<w>ouvrir une question que personne n'avait encore touchée<d>to broach, to begin<t>
 croître<w>devenir plus grand ou plus nombreux<d>to grow<t>
 croissance [f]<w>croître<r>fait de devenir plus grand ou plus nombreux<d>growth<t>
 foisonner<w>se trouver en très grand nombre<d>to abound<t>
 pénurie [f]<w>manque d'une chose dont tout un pays a besoin<d>shortage<t>
 amoindrir<w>moins<r>rendre plus petit ou plus faible<d>to lessen<t>
 alléger<w>léger<r>rendre moins lourd à porter<d>to lighten<t>
-alourdir<w>lourd<r>rendre plus lourd à porter<d>to weigh down<t>
+alourdir<w>lourd<r>faire peser davantage<d>to weigh down<t>
 étoffer<w>donner plus de corps à ce qui était trop mince<d>to flesh out<t>
 assouplir<w>souple<r>rendre moins raide, laisser plus de jeu<d>to loosen, to relax<t>
 resserrer<w>serrer<r>rendre plus étroit ou plus strict<d>to tighten<t>
-borner<w>borne<r>poser la limite au-delà de laquelle on ne va pas<d>to limit<t>
+borner<w>borne (limite)<r>poser la limite au-delà de laquelle on ne va pas<d>to limit<t>
 contourner<w>tour (mouvement)<r>passer autour pour ne pas avoir à traverser<d>to go around, to circumvent<t>
 se soustraire [à]<w>faire en sorte de ne pas avoir à subir une chose<d>to evade<t>
 guère<w>presque pas<d>hardly, scarcely<t>
 quelconque<w>n'importe lequel, sans rien qui le distingue<d>any, nondescript<t>
 avoir beau<w>beau<r>marque que l'effort ne sert à rien<d>to do (something) in vain<t>
-aller de soi<w>être si clair qu'il n'y a pas à le dire<d>to go without saying<t>
+aller de soi<w>aller<r>être si clair qu'il n'y a pas à le dire<d>to go without saying<t>
 
 # ============================================================
 #  SOI ET LES AUTRES

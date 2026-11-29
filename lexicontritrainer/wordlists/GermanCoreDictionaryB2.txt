@@ -14,7 +14,7 @@ sein<w>ein Wort, das sagt, dass etwas da ist oder wie etwas ist<d>to be<t>
 statt/finden<w>zu einer bestimmten Zeit geschehen<d>to take place<t>
 werden<w>anfangen, etwas zu sein; von einem Zustand in einen anderen kommen<d>to become<t>
 aus/wirken [sich + auf + Akk.]<w>wirken<r>eine Folge für eine andere Sache haben<d>to affect<t>
-verwirklichen<w>wirken<r>einen Plan zur Wirklichkeit machen<d>to realize<t>
+verwirklichen<w>wirken<r>einen Plan wahr werden lassen<d>to realise<t>
 wirken<w>eine Folge bei etwas anderem erzeugen<d>to have an effect, to work<t>
 # VERBEN — Besitz und Geben
 besitzen<w>etwas haben, das einem selbst gehört<d>to own, to possess<t>
@@ -66,9 +66,9 @@ bringen<w>etwas oder jemanden zu einem anderen Ort tragen oder führen<d>to brin
 mit/bringen<w>bringen<r>etwas zu jemandem tragen, wenn man zu ihm kommt<d>to bring along<t>
 drehen<w>etwas um seine Mitte bewegen<d>to turn, to rotate<t>
 ein/gehen [auf + Akk.]<w>sich mit dem befassen, was ein anderer sagt<d>to respond to<t>
-ab/fahren<w>fahren<r>einen Ort mit einem Fahrzeug verlassen<d>to depart<t>
+ab/fahren<w>fahren<r>einen Ort mit einem Wagen, Zug oder Schiff verlassen<d>to depart<t>
 erfahren<w>fahren<r>etwas Neues über eine Sache hören<d>to find out, to learn<t>
-fahren<w>sich mit einem Fahrzeug bewegen<d>to drive, to ride, to travel<t>
+fahren<w>sich mit einem Wagen, einem Zug oder einem Schiff bewegen<d>to drive, to ride, to travel<t>
 auf/fallen [+ Dat.]<w>fallen<r>so anders sein, dass andere es gleich bemerken<d>to stand out<t>
 fallen<w>ohne Halt schnell nach unten kommen<d>to fall<t>
 fangen<w>etwas, das sich bewegt, mit der Hand halten<d>to catch<t>
@@ -118,7 +118,7 @@ stoßen<w>mit Kraft kurz gegen etwas schlagen<d>to push, to bump<t>
 stürzen<w>plötzlich und schwer fallen<d>to fall, to plunge<t>
 bei/tragen [zu + Dat.]<w>tragen<r>seinen Teil zu einem gemeinsamen Ziel geben<d>to contribute<t>
 ein/tragen<w>tragen<r>etwas in ein Verzeichnis schreiben<d>to enter, to register<t>
-ertragen<w>tragen<r>Schweres bis zum Ende tragen, ohne zu klagen<d>to endure<t>
+ertragen<w>tragen<r>Schweres bis zum Ende aushalten, ohne zu klagen<d>to endure<t>
 tragen<w>etwas mit sich nehmen, während man geht<d>to carry<t>
 tragen<w>Kleidung am Körper haben<d>to wear<t>
 treiben<w>etwas mit Kraft vorwärts bewegen<d>to drive, to propel<t>
@@ -147,14 +147,13 @@ dar/stellen<w>etwas in Wort oder Bild zeigen<d>to depict, to represent<t>
 durch/setzen<w>seinen Willen gegen andere gelten lassen<d>to push through<t>
 ein/räumen<w>zugeben, dass der andere in einem Punkt recht hat<d>to concede<t>
 ein/setzen<w>etwas für einen Zweck gebrauchen<d>to deploy, to use<t>
-fern<w>mit viel Weg dazwischen<d>far, distant<t>
 fest/stellen<w>durch Prüfen sicher wissen<d>to determine, to find out<t>
 gelangen<w>nach einem Weg an ein Ziel kommen<d>to get to, to reach<t>
 begrenzen<w>Grenze<r>sagen, wie weit etwas gehen darf<d>to limit<t>
 her/stellen<w>Waren in größerer Menge schaffen<d>to produce, to manufacture<t>
 ab/hängen [von + Dat.]<w>hängen<r>in seinem Zustand von einer anderen Sache bestimmt sein<d>to depend on<t>
 hängen<w>oben fest sein und nach unten frei sein<d>to hang<t>
-fest/legen<w>legen<r>fest bestimmen, was gelten soll<d>to fix, to lay down<t>
+fest/legen<w>legen<r>verbindlich bestimmen, was gelten soll<d>to fix, to lay down<t>
 legen<w>etwas flach an einen Ort bringen<d>to lay, to put<t>
 liegen<w>mit dem ganzen Körper flach auf einer Fläche sein<d>to lie<t>
 auf/räumen<w>Raum<r>Sachen wieder an ihre Stelle bringen<d>to tidy up<t>
@@ -166,15 +165,15 @@ stehen<w>aufrecht auf einer Fläche sein, ohne sich zu bewegen<d>to stand<t>
 stellen<w>etwas so an einen Ort bringen, dass es aufrecht ist<d>to put, to place<t>
 um/setzen<w>einen Plan in die Tat bringen<d>to implement<t>
 vor/stellen [sich + Dat.]<w>ein Bild von etwas im Kopf schaffen<d>to imagine<t>
-erweitern<w>weit<r>größer oder weiter machen<d>to widen, to expand<t>
+erweitern<w>weit<r>größer oder breiter machen<d>to widen, to expand<t>
 # VERBEN — Zeit
 an/fangen<w>Anfang<r>den ersten Teil von etwas machen<d>to begin, to start<t>
 auf/hören [mit + Dat.]<w>etwas nicht weiter machen<d>to stop<t>
 dauern<w>Dauer<r>eine bestimmte Zeit lang geschehen<d>to last, to take (time)<t>
-beenden<w>Ende<r>dafür sorgen, dass etwas zu Ende kommt<d>to finish<t>
+beenden<w>Ende<r>dafür sorgen, dass etwas aufhört<d>to finish<t>
 enden<w>Ende<r>zum letzten Teil kommen<d>to end<t>
-vergehen<w>gehen<r>langsam zu Ende gehen<d>to pass (of time)<t>
-verspäten [sich]<w>spät<r>später kommen, als es festgelegt war<d>to be late<t>
+vergehen<w>gehen<r>langsam aufhören und vorbei sein<d>to pass (of time)<t>
+verspäten [sich]<w>spät<r>nach der festgelegten Zeit kommen<d>to be late<t>
 erwarten<w>warten<r>glauben, dass etwas kommen wird<d>to expect<t>
 warten [auf + Akk.]<w>nichts tun, bis etwas geschieht<d>to wait<t>
 # VERBEN — Menge und Maß
@@ -182,16 +181,16 @@ brauchen<w>etwas haben müssen<d>to need<t>
 verringern<w>gering<r>kleiner machen<d>to reduce<t>
 erleichtern<w>leicht<r>weniger schwer machen<d>to make easier, to relieve<t>
 messen<w>mit einem festen Maß bestimmen, wie groß etwas ist<d>to measure<t>
-benötigen<w>Not<r>etwas nötig haben<d>to require<t>
+benötigen<w>Not<r>etwas brauchen<d>to require<t>
 reichen<w>bis an eine Stelle gehen<d>to reach, to extend<t>
 reichen<w>so viel sein, wie man braucht<d>to be enough<t>
-erschweren<w>schwer<r>schwerer machen<d>to make harder<t>
+erschweren<w>schwer<r>weniger leicht machen<d>to make harder<t>
 beteiligen [sich + an + Dat.]<w>Teil<r>bei einer Sache mitmachen<d>to participate<t>
 ein/teilen<w>Teil<r>ein Ganzes in kleinere Stücke ordnen<d>to divide up<t>
 teilen<w>Teil<r>etwas in kleinere Stücke zerlegen<d>to divide<t>
 teilen<w>Teil<r>etwas mit einem anderen gemeinsam nutzen<d>to share<t>
 erfüllen<w>voll<r>ganz tun, was verlangt oder erwartet wird<d>to fulfil<t>
-füllen<w>voll<r>etwas voll machen<d>to fill<t>
+füllen<w>voll<r>so viel in etwas tun, dass kein Raum mehr frei ist<d>to fill<t>
 wiegen<w>das Gewicht von etwas bestimmen oder haben<d>to weigh<t>
 zählen<w>Zahl<r>bestimmen, wie viele Dinge da sind<d>to count<t>
 # VERBEN — Form, Stoff und Farbe
@@ -204,15 +203,14 @@ verbinden<w>binden<r>zwei Dinge zusammenbringen, sodass sie zusammenhalten<d>to 
 brennen<w>im Feuer sein und dabei vergehen<d>to burn<t>
 aus/dehnen<w>dehnen<r>über einen größeren Raum oder eine längere Zeit reichen<d>to extend<t>
 dehnen<w>etwas länger oder breiter ziehen<d>to stretch<t>
-färben<w>Farbe<r>einem Ding eine andere Farbe geben<d>to dye, to colour<t>
+färben<w>Farbe<r>machen, dass ein Ding gelb, rot, grün oder schwarz aussieht<d>to dye, to colour<t>
 fließen<w>sich als Flüssigkeit weiter bewegen<d>to flow<t>
 gestalten<w>Gestalt<r>einer Sache eine Form geben<d>to shape, to design<t>
-erkälten [sich]<w>Kälte<r>durch Kälte krank werden<d>to catch a cold<t>
+erkälten [sich]<w>Kälte<r>leicht krank werden, mit Husten und laufender Nase<d>to catch a cold<t>
 lösen<w>etwas Festes voneinander trennen<d>to loosen, to detach<t>
 lösen<w>eine schwere Aufgabe zu Ende bringen<d>to solve<t>
 schneiden<w>mit einer scharfen Kante trennen<d>to cut<t>
 trennen<w>zwei Dinge voneinander weg bringen<d>to separate<t>
-trocken<w>ohne Flüssigkeit<d>dry<t>
 trocknen<w>trocken<r>die Flüssigkeit aus etwas gehen lassen<d>to dry<t>
 # VERBEN — Wahrnehmung
 beobachten<w>etwas längere Zeit genau ansehen, um es zu kennen<d>to observe<t>
@@ -225,7 +223,7 @@ hören<w>mit den Ohren wahrnehmen<d>to hear<t>
 zu/hören [+ Dat.]<w>hören<r>mit Absicht darauf achten, was jemand sagt<d>to listen<t>
 klingen<w>einen Ton von sich geben<d>to sound<t>
 bemerken<w>merken<r>etwas plötzlich wahrnehmen<d>to notice<t>
-merken [sich + Dat.]<w>etwas im Kopf behalten<d>to memorize<t>
+merken [sich + Dat.]<w>etwas im Kopf behalten<d>to memorise<t>
 riechen<w>mit der Nase wahrnehmen<d>to smell<t>
 berühren<w>rühren<r>mit der Haut nahe an etwas kommen<d>to touch<t>
 rühren<w>etwas leicht bewegen<d>to stir<t>
@@ -253,12 +251,12 @@ ermitteln<w>durch Suchen und Prüfen genau feststellen<d>to ascertain<t>
 auf/fassen<w>fassen<r>etwas in einer bestimmten Weise verstehen<d>to interpret, to take<t>
 erfassen<w>fassen<r>den ganzen Sinn einer Sache in den Kopf nehmen<d>to comprehend<t>
 fassen<w>etwas fest in die Hand nehmen<d>to grasp, to seize<t>
-zusammen/fassen<w>fassen<r>das Wichtigste kurz sagen<d>to summarize<t>
+zusammen/fassen<w>fassen<r>das Wichtigste kurz sagen<d>to summarise<t>
 glauben [an + Akk.]<w>etwas für wahr halten, ohne es zu wissen<d>to believe<t>
 begreifen<w>greifen<r>den Sinn einer schweren Sache verstehen<d>to grasp, to comprehend<t>
 irren [sich]<w>etwas Falsches für richtig halten<d>to be mistaken<t>
 an/erkennen<w>kennen<r>den Wert oder das Recht eines anderen als richtig gelten lassen<d>to acknowledge<t>
-erkennen<w>kennen<r>etwas sehen und dabei wissen, was es ist<d>to recognize<t>
+erkennen<w>kennen<r>etwas sehen und dabei wissen, was es ist<d>to recognise<t>
 kennen<w>etwas schon früher wahrgenommen haben und es wieder wissen<d>to know (be familiar with)<t>
 erklären<w>klar<r>so sprechen, dass ein anderer es versteht<d>to explain<t>
 klären<w>klar<r>eine Sache ohne Zweifel machen<d>to clarify<t>
@@ -281,14 +279,14 @@ zweifeln [an + Dat.]<w>Zweifel<r>nicht sicher sein, ob etwas wahr ist<d>to doubt
 überlegen [sich + Dat.]<w>ruhig über eine Sache nachdenken<d>to consider, to think over<t>
 # VERBEN — Sprechen und Mitteilen
 antworten [+ Dat.]<w>auf eine Frage sprechen<d>to answer<t>
-behaupten<w>Behauptung<r>fest sagen, dass etwas wahr ist, ohne es zu beweisen<d>to claim, to assert<t>
+behaupten<w>fest sagen, dass etwas wahr ist, ohne es zu beweisen<d>to claim, to assert<t>
 berichten [über + Akk.]<w>Bericht<r>ordentlich erzählen, was geschehen ist<d>to report<t>
 bestätigen<w>sagen, dass etwas richtig ist<d>to confirm<t>
 bitten [um + Akk.]<w>freundlich sagen, dass man etwas haben oder bekommen will<d>to request, to ask for<t>
 bedanken [sich + bei + Dat.]<w>Dank<r>einem anderen zeigen, dass man für etwas Gutes froh ist<d>to thank<t>
 danken [+ Dat.]<w>Dank<r>sagen, dass man sich über etwas freut, das ein anderer getan hat<d>to thank<t>
 bedeuten<w>deuten<r>einen bestimmten Sinn haben<d>to mean<t>
-drohen [+ Dat.]<w>Drohung<r>sagen, dass man einem anderen Schlimmes tun wird<d>to threaten<t>
+drohen [+ Dat.]<w>sagen, dass man einem anderen Schlimmes tun wird<d>to threaten<t>
 erwähnen<w>eine Sache kurz nennen, ohne lange darüber zu sprechen<d>to mention<t>
 erzählen<w>mit Wörtern weitergeben, was geschehen ist<d>to tell, to narrate<t>
 flüstern<w>sehr leise sprechen<d>to whisper<t>
@@ -324,11 +322,11 @@ stimmen<w>richtig sein<d>to be correct<t>
 zu/stimmen [+ Dat.]<w>stimmen<r>sagen, dass man gleicher Meinung ist<d>to agree<t>
 überein/stimmen [mit + Dat.]<w>stimmen<r>gleich sein wie eine andere Sache<d>to match, to agree<t>
 betonen<w>Ton<r>ein Wort stärker sprechen als die anderen<d>to stress<t>
-betonen<w>Ton<r>auf etwas Wichtiges besonders zeigen<d>to emphasize<t>
+betonen<w>Ton<r>auf etwas Wichtiges besonders zeigen<d>to emphasise<t>
 unterhalten [sich + mit + Dat.]<w>mit jemandem in Ruhe reden<d>to converse<t>
 verraten<w>ein Geheimnis an andere weitergeben<d>to betray, to reveal<t>
 versprechen [+ Dat.]<w>fest sagen, dass man etwas tun wird<d>to promise<t>
-warnen [vor + Dat.]<w>Warnung<r>einem anderen sagen, dass eine Gefahr kommt<d>to warn<t>
+warnen [vor + Dat.]<w>einem anderen sagen, dass eine Gefahr kommt<d>to warn<t>
 hin/weisen [auf + Akk.]<w>weisen<r>jemanden auf etwas aufmerksam machen<d>to point out<t>
 weisen [auf + Akk.]<w>mit einem Zeichen auf etwas zeigen<d>to point, to indicate<t>
 bezeichnen<w>Zeichen<r>mit einem Wort auf etwas zeigen<d>to denote, to designate<t>
@@ -350,7 +348,7 @@ leiden [unter + Dat.]<w>Leid<r>Schmerz oder Schweres tragen müssen<d>to suffer<
 lieben<w>ein sehr starkes gutes Gefühl für jemanden haben<d>to love<t>
 mögen<w>etwas gern haben<d>to like<t>
 bereuen<w>Reue<r>wünschen, dass man eine Tat nicht getan hätte<d>to regret<t>
-beruhigen<w>Ruhe<r>machen, dass jemand ruhig wird<d>to calm<t>
+beruhigen<w>Ruhe<r>machen, dass jemand keine Angst und keinen Ärger mehr fühlt<d>to calm<t>
 schämen [sich + für + Akk.]<w>Scham<r>ein schlechtes Gefühl über die eigene Tat haben<d>to be ashamed<t>
 erschrecken<w>Schreck<r>plötzlich große Angst bekommen<d>to be frightened<t>
 sehnen [sich + nach + Dat.]<w>einen starken Wunsch nach etwas Fernem haben<d>to long for<t>
@@ -371,7 +369,6 @@ achten [auf + Akk.]<w>genau auf etwas schauen<d>to pay attention to<t>
 beachten<w>achten<r>eine Regel oder einen Hinweis befolgen<d>to observe, to heed<t>
 an/strengen [sich]<w>alle Kraft für eine Sache geben<d>to exert oneself<t>
 beleidigen<w>einen anderen mit Wörtern in seiner Ehre treffen<d>to insult<t>
-bescheiden<w>so, dass man wenig für sich selbst fordert<d>modest<t>
 betrügen<w>einen anderen mit Lügen um seinen Besitz bringen<d>to cheat, to defraud<t>
 behandeln<w>handeln<r>sich einem anderen gegenüber auf eine bestimmte Weise verhalten<d>to treat<t>
 loben<w>Lob<r>sagen, dass jemand etwas gut gemacht hat<d>to praise<t>
@@ -383,13 +380,12 @@ täuschen<w>einen anderen glauben lassen, was nicht wahr ist<d>to deceive<t>
 verhalten [sich]<w>auf eine bestimmte Weise handeln<d>to behave<t>
 verzeihen [+ Dat.]<w>einem anderen seine Schuld nicht nachtragen<d>to forgive<t>
 # VERBEN — Mensch und Familie
-umarmen<w>Arm<r>die Arme um einen Menschen legen<d>to embrace, to hug<t>
-gebären<w>Geburt<r>ein Kind aus dem eigenen Körper in die Welt bringen<d>to give birth<t>
+umarmen<w>Arm<r>einen Menschen fest an den eigenen Körper drücken, um Liebe zu zeigen<d>to embrace, to hug<t>
+gebären<w>ein Kind aus dem eigenen Körper in die Welt bringen<d>to give birth<t>
 heiraten<w>mit einem Menschen die Ehe schließen<d>to marry<t>
 küssen<w>den Mund auf einen Menschen legen, um Liebe zu zeigen<d>to kiss<t>
-verlieben [sich + in + Akk.]<w>lieben<r>anfangen, einen Menschen zu lieben<d>to fall in love<t>
+verlieben [sich + in + Akk.]<w>lieben<r>anfangen, für einen Menschen ein sehr starkes gutes Gefühl zu haben<d>to fall in love<t>
 stammen [aus + Dat.]<w>Stamm (Volk)<r>seinen Anfang an einem Ort haben<d>to come from, to originate<t>
-erwachsen<w>wachsen<r>so alt, dass man für sich selbst sorgen kann<d>grown-up, adult<t>
 wachsen<w>mit der Zeit größer werden<d>to grow<t>
 # VERBEN — Körper und Gesundheit
 atmen<w>Atem<r>Luft in den Körper ziehen und wieder herauslassen<d>to breathe<t>
@@ -410,7 +406,7 @@ töten<w>Tod<r>dafür sorgen, dass ein Wesen stirbt<d>to kill<t>
 untersuchen<w>genau prüfen, wie es um eine Sache steht<d>to examine<t>
 verletzen<w>jemandem am Körper oder in der Ehre Schaden tun<d>to injure, to hurt<t>
 auf/wachen<w>wach<r>aus dem Schlaf kommen<d>to wake up<t>
-wecken<w>wach<r>machen, dass ein Schlafender wach wird<d>to wake<t>
+wecken<w>wach<r>machen, dass jemand aufhört zu schlafen<d>to wake<t>
 zittern<w>sich schnell und kurz hin und her bewegen, ohne es zu wollen<d>to tremble<t>
 überwachen<w>genau darauf achten, dass nichts Falsches geschieht<d>to supervise<t>
 # VERBEN — Essen und Trinken
@@ -429,7 +425,7 @@ ein/laden<w>jemanden bitten, zu einem zu kommen<d>to invite<t>
 entschließen [sich + zu + Dat.]<w>nach dem Überlegen einen festen Willen fassen<d>to resolve<t>
 gießen<w>Flüssigkeit aus einem Ding fließen lassen<d>to pour, to water<t>
 laden<w>etwas auf ein Fahrzeug bringen<d>to load<t>
-öffnen<w>offen<r>etwas offen machen<d>to open<t>
+öffnen<w>offen<r>machen, dass etwas nicht mehr geschlossen ist<d>to open<t>
 packen<w>Sachen fest in eine Tasche oder Kiste legen<d>to pack<t>
 putzen<w>durch Reiben sauber machen<d>to clean<t>
 räumen<w>Raum<r>Dinge von einem Ort wegbringen<d>to clear<t>
@@ -451,7 +447,7 @@ pflanzen<w>Pflanze<r>etwas Junges in die Erde setzen, damit es wächst<d>to plan
 regnen<w>als Wasser aus dem Himmel fallen<d>to rain<t>
 säen<w>Samen in die Erde bringen<d>to sow<t>
 # VERBEN — Werkzeug und Technik
-bearbeiten<w>arbeiten<r>an einer Sache arbeiten, um sie zu ändern<d>to process, to work on<t>
+bearbeiten<w>arbeiten<r>eine Sache mit Kraft oder Werkzeug ändern<d>to process, to work on<t>
 brechen<w>etwas Hartes in Stücke trennen<d>to break<t>
 unterbrechen<w>brechen<r>etwas für eine Zeit aufhören lassen<d>to interrupt<t>
 erzeugen<w>dafür sorgen, dass etwas entsteht<d>to generate, to produce<t>
@@ -516,11 +512,11 @@ gelten<w>gültig und für alle bindend sein<d>to be valid, to apply<t>
 gelten [als + Nom.]<w>bei anderen für etwas gehalten werden<d>to be regarded as<t>
 gründen<w>Grund (Boden)<r>etwas Neues ins Leben rufen<d>to found<t>
 herrschen<w>Herr<r>Macht über ein Volk haben<d>to rule<t>
-helfen [+ Dat.]<w>Hilfe<r>einem anderen die Arbeit leichter machen<d>to help<t>
+helfen [+ Dat.]<w>einem anderen die Arbeit leichter machen<d>to help<t>
 müssen<w>etwas tun, weil es nicht anders geht<d>must, to have to<t>
 ordnen<w>Dinge an die richtigen Stellen bringen<d>to arrange, to order<t>
 zu/ordnen<w>ordnen<r>eine Sache zu einer anderen als zusammengehörig stellen<d>to assign<t>
-verpflichten<w>Pflicht<r>jemandem eine Pflicht auflegen<d>to oblige<t>
+verpflichten<w>Pflicht<r>jemanden zwingen oder binden, etwas zu tun<d>to oblige<t>
 regeln<w>Regel<r>nach fester Ordnung bestimmen, wie etwas laufen soll<d>to settle, to regulate<t>
 regieren<w>über ein Land herrschen und es führen<d>to govern<t>
 ein/richten<w>richten<r>etwas so ordnen, dass man es nutzen kann<d>to set up, to furnish<t>
@@ -554,7 +550,7 @@ feiern<w>mit anderen zusammen Freude haben, weil ein besonderer Tag ist<d>to cel
 fluchen<w>Fluch<r>böse Wörter sprechen<d>to curse, to swear<t>
 grüßen<w>Gruß<r>freundliche Wörter sagen, wenn man jemanden trifft<d>to greet<t>
 beschuldigen<w>Schuld (Tat)<r>sagen, dass ein anderer eine schlechte Tat getan hat<d>to accuse<t>
-entschuldigen [sich + für + Akk.]<w>Schuld (Tat)<r>sagen, dass einem die eigene Tat leidtut<d>to apologize<t>
+entschuldigen [sich + für + Akk.]<w>Schuld (Tat)<r>sagen, dass einem die eigene Tat leidtut<d>to apologise<t>
 segnen<w>Segen<r>einem Menschen die gute Kraft eines Gottes wünschen<d>to bless<t>
 vergeben [+ Dat.]<w>jemandem seine Schuld nicht mehr anrechnen<d>to forgive<t>
 # VERBEN — Schule und Wissenschaft
@@ -567,7 +563,7 @@ erziehen<w>ein Kind lehren, wie es leben soll<d>to raise, to bring up<t>
 forschen [nach + Dat.]<w>lange und genau nach neuem Wissen suchen<d>to do research<t>
 lehren<w>einem anderen Wissen geben<d>to teach<t>
 prüfen<w>genau schauen, ob etwas richtig oder gut ist<d>to test, to check<t>
-berechnen<w>rechnen<r>durch Rechnen genau bestimmen<d>to calculate<t>
+berechnen<w>rechnen<r>mit Zahlen genau bestimmen<d>to calculate<t>
 rechnen<w>mit Zahlen arbeiten<d>to calculate<t>
 rechnen [mit + Dat.]<w>etwas als wahrscheinlich erwarten<d>to reckon with<t>
 suchen<w>an vielen Stellen schauen, um etwas zu finden<d>to search, to look for<t>
@@ -576,7 +572,7 @@ beweisen<w>weisen<r>sicher zeigen, dass etwas wahr ist<d>to prove<t>
 üben<w>etwas oft wiederholen, um es besser zu können<d>to practise<t>
 # VERBEN — Handeln und Ziel
 ab/machen<w>mit einem anderen festlegen, was gelten soll<d>to arrange, to agree<t>
-ändern<w>anders<r>machen, dass etwas anders wird<d>to change<t>
+ändern<w>anders<r>machen, dass etwas nicht mehr so ist wie vorher<d>to change<t>
 auf/passen [auf + Akk.]<w>genau achtgeben, damit nichts Schlimmes geschieht<d>to watch out, to look after<t>
 vor/bereiten<w>bereit<r>alles fertig machen, bevor etwas anfängt<d>to prepare<t>
 beschäftigen [sich + mit + Dat.]<w>seine Zeit und Kraft auf eine Sache richten<d>to occupy oneself with<t>
@@ -606,7 +602,7 @@ gewöhnen [sich + an + Akk.]<w>durch häufiges Wiederholen mit etwas leicht zure
 gleichen [+ Dat.]<w>gleich<r>so aussehen wie ein anderer<d>to resemble<t>
 vergleichen<w>gleich<r>zwei Dinge nebeneinander stellen, um Unterschiede zu sehen<d>to compare<t>
 gliedern<w>Glied<r>ein Ganzes in geordnete Teile bringen<d>to structure<t>
-verbessern<w>gut<r>etwas besser machen<d>to improve<t>
+verbessern<w>gut<r>machen, dass etwas weniger Fehler hat<d>to improve<t>
 handeln<w>selbst etwas tun, um ein Ziel zu erreichen<d>to act<t>
 handeln [mit + Dat.]<w>Waren kaufen und verkaufen<d>to trade, to deal<t>
 handeln [es + sich + um + Akk.]<w>die Sache sein, um die es geht<d>to be about<t>
@@ -621,7 +617,6 @@ weiter/machen<w>machen<r>nach einer Pause wieder anfangen und fortfahren<d>to ca
 zu/machen<w>machen<r>fest schließen<d>to shut<t>
 meiden<w>einem Menschen oder einer Sache aus dem Weg gehen<d>to shun, to avoid<t>
 vermeiden<w>meiden<r>dafür sorgen, dass etwas nicht geschieht<d>to avoid<t>
-angemessen<w>messen<r>in Maß und Art zur Sache passend<d>appropriate<t>
 ermöglichen<w>möglich<r>machen, dass etwas geschehen kann<d>to enable<t>
 neigen [zu + Dat.]<w>oft in eine bestimmte Richtung gehen<d>to tend<t>
 neigen<w>etwas schief stellen<d>to tilt<t>
@@ -630,7 +625,6 @@ passen [zu + Dat.]<w>in Form oder Art zu etwas anderem stimmen<d>to fit, to suit
 erreichen<w>reichen<r>zu einem Ziel kommen<d>to reach, to achieve<t>
 scheiden<w>zwei Dinge auseinanderbringen<d>to separate, to part<t>
 unterscheiden<w>scheiden<r>sehen, worin zwei Dinge nicht gleich sind<d>to distinguish<t>
-verschieden<w>scheiden<r>nicht gleich<d>different, various<t>
 scheitern<w>ein Ziel nicht erreichen<d>to fail<t>
 schonen<w>etwas nicht zu stark gebrauchen, damit es hält<d>to spare, to go easy on<t>
 beschränken [auf + Akk.]<w>Schranke<r>eine feste Grenze setzen<d>to limit, to restrict<t>
@@ -693,14 +687,15 @@ zufällig<w>fallen<r>ohne Plan und ohne Grund<d>accidental, by chance<t>
 erträglich<w>tragen<r>so, dass man es aushalten kann<d>bearable<t>
 # ADJEKTIVE UND ADVERBIEN — Raum und Lage
 aufrecht<w>gerade nach oben stehend<d>upright<t>
-äußer<w>außen<r>an der Seite, die nach außen zeigt<d>outer<t>
+äußer<w>außen<r>an der Seite, die nicht innen liegt<d>outer<t>
 dicht<w>ohne Zwischenraum und ohne Loch<d>dense, tight<t>
 eng<w>mit wenig Raum zwischen den Seiten<d>narrow, tight<t>
+fern<w>mit viel Weg dazwischen<d>far, distant<t>
 flach<w>ohne hohe und tiefe Teile<d>flat<t>
 oberflächlich<w>flach<r>nur an der äußeren Seite bleibend<d>superficial<t>
 gründlich<w>Grund (Boden)<r>bis auf den Boden der Sache gehend<d>thorough<t>
 abhängig [von + Dat.]<w>hängen<r>so, dass man einen anderen braucht<d>dependent<t>
-inner<w>innen<r>an der Seite, die nach innen zeigt<d>inner<t>
+inner<w>innen<r>an der Seite, die nicht außen liegt<d>inner<t>
 links<w>auf der Seite, auf der das Herz liegt<d>left<t>
 nah [+ Dat.]<w>mit wenig Weg dazwischen<d>near, close<t>
 nirgends<w>an keinem Ort<d>nowhere<t>
@@ -714,13 +709,13 @@ allmählich<w>in kleinen Schritten und langsam<d>gradual, gradually<t>
 dauerhaft<w>Dauer<r>so, dass es lange hält<d>lasting, durable<t>
 dringend<w>so, dass es keine Zeit mehr lässt<d>urgent<t>
 endgültig<w>Ende<r>so, dass es sich nicht mehr ändert<d>final<t>
-endlos<w>Ende<r>ohne Ende<d>endless<t>
+endlos<w>Ende<r>so, dass es nie aufhört<d>endless<t>
 ewig<w>ohne Anfang und ohne Ende<d>eternal<t>
 früh<w>nahe am Anfang einer Zeit<d>early<t>
 gelegentlich<w>Gelegenheit<r>ab und zu, nicht nach fester Ordnung<d>occasional<t>
 häufig<w>Haufen<r>viele Male geschehend<d>frequent<t>
-jährlich<w>Jahr<r>in jedem Jahr<d>yearly<t>
-einmal<w>Mal<r>ein einziges Mal<d>once<t>
+jährlich<w>Jahr<r>einmal in zwölf Monaten<d>yearly<t>
+einmal<w>Mal<r>zu einer einzigen Zeit, nicht öfter<d>once<t>
 neu<w>erst seit kurzer Zeit da<d>new<t>
 plötzlich<w>ohne dass man es kommen sieht<d>sudden, suddenly<t>
 pünktlich<w>Punkt<r>genau zu der Zeit, die festgelegt ist<d>punctual<t>
@@ -728,9 +723,9 @@ regelmäßig<w>Regel<r>immer wieder nach der gleichen Ordnung<d>regular<t>
 seltsam<w>fremd und schwer zu verstehen<d>strange<t>
 spät<w>nahe am Ende einer Zeit<d>late<t>
 ständig<w>ohne aufzuhören<d>constant, permanent<t>
-täglich<w>Tag<r>an jedem Tag<d>daily<t>
+täglich<w>Tag<r>so, dass es nach jedem Morgen wieder geschieht<d>daily<t>
 vorläufig<w>nur bis auf Weiteres geltend<d>provisional<t>
-wöchentlich<w>Woche<r>in jeder Woche<d>weekly<t>
+wöchentlich<w>Woche<r>einmal in sieben Tagen<d>weekly<t>
 # ADJEKTIVE UND ADVERBIEN — Menge und Maß
 brauchbar<w>brauchen<r>so, dass man es gut nutzen kann<d>usable<t>
 breit<w>mit viel Weg von einer Seite zur anderen<d>wide, broad<t>
@@ -767,7 +762,7 @@ schwierig<w>schwer<r>so, dass man viel Können braucht<d>difficult<t>
 stark<w>mit viel Kraft<d>strong<t>
 tief<w>mit viel Weg von oben nach unten<d>deep<t>
 viel<w>in großer Menge<d>much, a lot<t>
-vielfältig<w>viel<r>in vielen verschiedenen Formen<d>diverse, manifold<t>
+vielfältig<w>viel<r>in zahlreichen verschiedenen Formen<d>diverse, manifold<t>
 voll<w>so, dass kein Raum mehr frei ist<d>full<t>
 wenig<w>in kleiner Menge<d>little, few<t>
 winzig<w>sehr viel kleiner als gewöhnlich<d>tiny<t>
@@ -775,6 +770,7 @@ zahlreich<w>Zahl<r>in großer Menge<d>numerous<t>
 übrig<w>noch da, nachdem der andere Teil weg ist<d>left over<t>
 # ADJEKTIVE UND ADVERBIEN — Form, Stoff und Farbe
 verbindlich<w>binden<r>so, dass man sich daran halten muss<d>binding<t>
+blau<w>in der Farbe des Himmels, wenn keine Wolken da sind<d>blue<t>
 dunkel<w>mit wenig Licht<d>dark<t>
 fest<w>so, dass es sich nicht löst und nicht bewegt<d>firm, solid<t>
 überflüssig<w>fließen<r>mehr als nötig und darum ohne Nutzen<d>superfluous<t>
@@ -800,6 +796,7 @@ schwarz<w>in der Farbe der Nacht ohne Licht<d>black<t>
 schön<w>angenehm für Auge oder Ohr<d>beautiful, nice<t>
 spitz<w>an einem Ende sehr schmal zulaufend<d>pointed<t>
 stumpf<w>nicht scharf<d>blunt<t>
+trocken<w>ohne Flüssigkeit<d>dry<t>
 weich<w>so, dass man es leicht verformen kann<d>soft<t>
 weiß<w>in der Farbe von Schnee<d>white<t>
 # ADJEKTIVE UND ADVERBIEN — Wahrnehmung
@@ -827,7 +824,7 @@ sicher<w>so, dass keine Gefahr besteht<d>safe<t>
 sinnlos<w>Sinn (Bedeutung)<r>ohne Zweck und ohne Bedeutung<d>pointless<t>
 sinnvoll<w>Sinn (Bedeutung)<r>mit gutem Zweck<d>meaningful, sensible<t>
 wahr<w>so, wie es in der Wirklichkeit ist<d>true<t>
-wahrscheinlich<w>wahr<r>so, dass es wohl wahr ist<d>probable, probably<t>
+wahrscheinlich<w>wahr<r>so, dass man es mit gutem Grund erwartet, aber nicht sicher weiß<d>probable, probably<t>
 weise<w>mit tiefem Verstand aus langer Erfahrung<d>wise<t>
 zweifelhaft<w>Zweifel<r>so, dass man es nicht sicher glauben kann<d>doubtful<t>
 # ADJEKTIVE UND ADVERBIEN — Sprechen und Mitteilen
@@ -861,6 +858,7 @@ wunderbar<w>Wunder<r>so schön, dass man staunt<d>wonderful<t>
 # ADJEKTIVE UND ADVERBIEN — Charakter und Verhalten
 verantwortlich [für + Akk.]<w>antworten<r>so, dass man die Folgen tragen muss<d>responsible<t>
 begabt<w>mit einer starken Fähigkeit von Geburt an<d>gifted<t>
+bescheiden<w>so, dass man wenig für sich selbst fordert<d>modest<t>
 ehrlich<w>Ehre<r>so, dass man immer die Wahrheit sagt<d>honest<t>
 faul<w>faul (träge)<r>so, dass man nicht arbeiten will<d>lazy<t>
 faul<w>faul (verdorben)<r>alt und schlecht geworden, sodass es übel riecht<d>rotten<t>
@@ -877,7 +875,7 @@ grob<w>ohne Höflichkeit<d>rude<t>
 grob<w>aus großen Teilen; nicht genau gemacht<d>coarse, rough<t>
 harmlos<w>ohne Gefahr für andere<d>harmless<t>
 heimlich<w>Heim<r>so, dass es niemand sehen oder wissen soll<d>secret, secretly<t>
-hilfsbereit<w>Hilfe<r>gern bereit zu helfen<d>helpful<t>
+hilfsbereit<w>helfen<r>so, dass man anderen gern die Arbeit leichter macht<d>helpful<t>
 höflich<w>so, dass man andere achtet und gut behandelt<d>polite<t>
 neugierig<w>voll Wunsch, Neues zu wissen<d>curious<t>
 rücksichtslos<w>Rücksicht<r>so, dass man nicht auf die Wünsche anderer achtet<d>inconsiderate, ruthless<t>
@@ -890,6 +888,7 @@ zärtlich<w>zart<r>weich und voll Liebe<d>tender, affectionate<t>
 # ADJEKTIVE UND ADVERBIEN — Mensch und Familie
 alt<w>schon lange da<d>old<t>
 berühmt<w>so, dass sehr viele von ihm wissen<d>famous<t>
+erwachsen<w>wachsen<r>so alt, dass man für sich selbst sorgen kann<d>grown-up, adult<t>
 fremd<w>nicht bekannt und nicht eigen<d>foreign, strange<t>
 verheiratet<w>heiraten<r>so, dass man in einer Ehe lebt<d>married<t>
 jung<w>erst wenige Jahre alt<d>young<t>
@@ -900,12 +899,12 @@ riesig<w>Riese<r>sehr viel größer als gewöhnlich<d>huge<t>
 weiblich<w>zu dem Geschlecht gehörend, das Kinder gebären kann<d>female<t>
 # ADJEKTIVE UND ADVERBIEN — Körper und Gesundheit
 gesund<w>ohne Krankheit<d>healthy<t>
-krank<w>Krankheit<r>so, dass der Körper nicht richtig arbeitet<d>ill, sick<t>
+krank<w>so, dass der Körper nicht richtig arbeitet<d>ill, sick<t>
 lebendig<w>leben<r>so, dass es sich regt und nicht tot ist<d>alive, lively<t>
 lebhaft<w>leben<r>voll Bewegung und Kraft<d>lively<t>
 müde<w>so, dass man Schlaf braucht<d>tired<t>
 ruhig<w>Ruhe<r>ohne Bewegung und ohne Geräusch<d>calm, quiet<t>
-unruhig<w>Ruhe<r>ohne Ruhe<d>restless<t>
+unruhig<w>Ruhe<r>so, dass man nicht still sitzen kann und sich oft bewegt<d>restless<t>
 schmerzhaft<w>Schmerz<r>so, dass es wehtut<d>painful<t>
 schwanger<w>so, dass eine Frau ein Kind im Leib trägt<d>pregnant<t>
 tot<w>Tod<r>ohne Leben<d>dead<t>
@@ -929,22 +928,22 @@ bequem<w>so, dass man sich dabei nicht anstrengen muss<d>comfortable<t>
 gemütlich<w>warm und ruhig, sodass man sich wohl fühlt<d>cosy<t>
 offen<w>nicht geschlossen<d>open<t>
 offensichtlich<w>offen<r>so, dass es jeder gleich sieht<d>obvious<t>
-öffentlich<w>offen<r>für alle Menschen offen und sichtbar<d>public<t>
+öffentlich<w>offen<r>für alle Menschen da und sichtbar<d>public<t>
 sauber<w>ohne Schmutz<d>clean<t>
 schmutzig<w>Schmutz<r>nicht sauber<d>dirty<t>
 # ADJEKTIVE UND ADVERBIEN — Natur und Tiere
 feucht<w>ein wenig nass<d>damp, moist<t>
 # ADJEKTIVE UND ADVERBIEN — Arbeit, Handel und Geld
 arbeitslos<w>arbeiten<r>ohne Stelle und darum ohne Lohn<d>unemployed<t>
-arm<w>Armut<r>mit sehr wenig Geld und Besitz<d>poor<t>
+arm<w>mit sehr wenig Geld und Besitz<d>poor<t>
 billig<w>mit niedrigem Preis<d>cheap<t>
 günstig<w>so, dass es Vorteile bringt<d>favourable<t>
 kostenlos<w>kosten<r>ohne dass man dafür zahlen muss<d>free of charge<t>
 mühsam<w>Mühe<r>so, dass es viel Kraft und Zeit kostet<d>laborious<t>
 reich<w>mit viel Geld und Besitz<d>rich<t>
 teuer<w>mit hohem Preis<d>expensive<t>
-wertlos<w>Wert<r>ohne Wert<d>worthless<t>
-wertvoll<w>Wert<r>mit hohem Wert<d>valuable<t>
+wertlos<w>Wert<r>so, dass man nichts dafür zahlen würde<d>worthless<t>
+wertvoll<w>Wert<r>so, dass man viel Geld dafür zahlen würde<d>valuable<t>
 # ADJEKTIVE UND ADVERBIEN — Recht, Staat und Gesellschaft
 frei<w>ohne Zwang; nicht gebunden<d>free<t>
 freiwillig<w>frei<r>aus eigenem Willen<d>voluntary<t>
@@ -970,6 +969,7 @@ richtig<w>ohne Fehler; so, wie es sein soll<d>right, correct<t>
 # ADJEKTIVE UND ADVERBIEN — Handeln und Ziel
 absichtlich<w>Absicht<r>so, dass man es gewollt hat<d>deliberate<t>
 anders<w>nicht gleich<d>different, differently<t>
+angemessen<w>messen<r>in Größe und Art zur Sache passend<d>appropriate<t>
 bereit [zu + Dat.]<w>so, dass man gleich anfangen kann<d>ready<t>
 erheblich<w>so groß, dass es ins Gewicht fällt<d>considerable<t>
 fertig<w>ganz zu Ende gebracht<d>finished, ready<t>
@@ -982,16 +982,17 @@ gesamt<w>alles zusammen ohne Ausnahme<d>entire, total<t>
 gewöhnlich<w>gewöhnen<r>so, wie es meistens ist<d>usual, ordinary<t>
 gleich<w>ohne Unterschied<d>same, equal<t>
 gut<w>so, wie man es sich wünscht<d>good<t>
-hilflos<w>Hilfe<r>so, dass man sich nicht selbst helfen kann<d>helpless<t>
-hilfreich<w>Hilfe<r>so, dass es gut hilft<d>helpful<t>
+hilflos<w>helfen<r>so, dass man allein nichts gegen seine Not tun kann<d>helpless<t>
+hilfreich<w>helfen<r>so, dass es einem die Arbeit leichter macht<d>helpful<t>
 kaputt<w>so, dass es nicht mehr arbeitet oder nicht mehr ganz ist<d>broken<t>
 möglich<w>so, dass es geschehen kann<d>possible<t>
 unmöglich<w>möglich<r>so, dass es nicht geschehen kann<d>impossible<t>
-nutzlos<w>Nutzen<r>ohne Nutzen<d>useless<t>
+nutzlos<w>Nutzen<r>so, dass es zu nichts gut ist<d>useless<t>
 nützlich<w>Nutzen<r>so, dass es hilft<d>useful<t>
 unterschiedlich<w>scheiden<r>in Art oder Maß nicht gleich<d>differing<t>
 schlecht<w>nicht so, wie man es sich wünscht<d>bad<t>
 ausschließlich<w>schließen<r>und nichts anderes daneben<d>exclusively<t>
+verschieden<w>scheiden<r>nicht gleich<d>different, various<t>
 wichtig<w>so, dass es große Folgen hat<d>important<t>
 überwiegend<w>wiegen<r>zum größeren Teil<d>predominantly<t>
 zuständig [für + Akk.]<w>so, dass man für eine Sache die Pflicht trägt<d>in charge, responsible<t>
@@ -999,7 +1000,7 @@ zusätzlich<w>noch zu dem dazu, was schon da ist<d>additional<t>
 ähnlich [+ Dat.]<w>fast gleich, aber nicht ganz<d>similar<t>
 # ADJEKTIVE UND ADVERBIEN — Ursache und Beziehung
 entsprechend<w>entsprechen<r>so, wie es zu einer anderen Sache passt<d>corresponding<t>
-gegenseitig<w>Seite<r>von beiden Seiten gleich<d>mutual<t>
+gegenseitig<w>Seite<r>so, dass beide dem anderen das Gleiche tun<d>mutual<t>
 wesentlich<w>Wesen<r>so, dass es den Kern der Sache trifft<d>essential<t>
 # FUNKTIONSWÖRTER — Sein und Werden
 vorbei<w>zu Ende und nicht mehr da<d>over, past<t>
@@ -1036,16 +1037,16 @@ schon<w>früher, als man erwartet hat<d>already<t>
 seitdem<w>seit<r>von jenem Zeitpunkt an<d>since then<t>
 selten<w>nur wenige Male<d>rarely<t>
 wieder<w>noch ein Mal<d>again<t>
-inzwischen<w>zwischen<r>in der Zeit, die dazwischen liegt<d>meanwhile<t>
+inzwischen<w>zwischen<r>in der gleichen Zeit, während etwas anderes geschieht<d>meanwhile<t>
 # FUNKTIONSWÖRTER — Menge und Maß
 doppelt<w>zweimal so viel<d>double<t>
 einzeln<w>ein<r>für sich allein, nicht mit anderen zusammen<d>single, individual<t>
 höchstens<w>hoch<r>nicht mehr als<d>at most<t>
-halb<w>Hälfte<r>ein Teil von zwei gleichen Teilen<d>half<t>
+halb<w>ein Teil von zwei gleichen Teilen<d>half<t>
 je<w>für jede einzelne Einheit<d>each, per<t>
 jeweils<w>je<r>jedes Mal für den einzelnen Fall<d>in each case<t>
 solange<w>lang<r>während der ganzen Zeit, in der etwas gilt<d>as long as<t>
-mehrere<w>mehr<r>mehr als zwei, aber nicht viele<d>several<t>
+mehrere<w>mehr<r>einige, also nicht nur einer oder zwei<d>several<t>
 mindestens<w>minder<r>nicht weniger als<d>at least<t>
 vielmehr<w>viel<r>Wort, das sagt: nicht dies, sondern das<d>rather<t>
 wenigstens<w>wenig<r>auch wenn sonst nichts gilt<d>at least<t>
@@ -1071,7 +1072,7 @@ bevor<w>vor der Zeit, in der etwas anderes geschieht<d>before<t>
 damit<w>Wort, das das Ziel einer Handlung nennt<d>so that<t>
 dass<w>Wort, das einen Satz zum Teil eines anderen Satzes macht<d>that<t>
 dennoch<w>trotz dessen, was vorher gesagt wurde<d>nevertheless<t>
-falls<w>fallen<r>für den Fall, dass etwas geschieht<d>in case, if<t>
+falls<w>fallen<r>Wort, das sagt: wenn es geschieht, dass<d>in case, if<t>
 jedoch<w>aber, mit stärkerem Gewicht<d>however<t>
 nachdem<w>nach der Zeit, in der etwas anderes geschehen ist<d>after<t>
 ob<w>Wort, das eine Frage in einen größeren Satz bringt<d>whether<t>
@@ -1126,7 +1127,7 @@ er<w>Wort für einen männlichen Menschen oder ein Ding mit "der"<d>he, it<t>
 es<w>Wort für ein Ding mit "das"<d>it<t>
 ich<w>Wort, mit dem der Sprecher sich selbst nennt<d>I<t>
 ihr<w>Wort, mit dem der Sprecher mehrere anredet, die er gut kennt<d>you (pl.)<t>
-man<w>Wort für Menschen, ohne dass man sagt, welche<d>one, people<t>
+man<w>Wort für Menschen, ohne zu sagen, welche<d>one, people<t>
 selbst<w>Wort, das den Handelnden hervorhebt<d>self<t>
 sich<w>Wort, das auf den zurückweist, der handelt<d>oneself<t>
 sie<w>sie (weiblich)<r>Wort für einen weiblichen Menschen oder ein Ding mit "die"<d>she, it<t>
@@ -1170,9 +1171,9 @@ zwei<w>eins und eins<d>two<t>
 zwölf<w>zehn und zwei<d>twelve<t>
 # GRAMMATIKWÖRTER — Verhältniswörter
 an [+ Dat./Akk.]<w>nahe bei etwas und es berührend<d>at, on<t>
-auf [+ Dat./Akk.]<w>oben auf der Fläche von etwas<d>on<t>
+auf [+ Dat./Akk.]<w>oben an der Fläche von etwas<d>on<t>
 aus [+ Dat.]<w>von innen nach außen<d>out of, from<t>
-bei [+ Dat.]<w>nahe bei jemandem oder etwas<d>at, with<t>
+bei [+ Dat.]<w>in der Nähe von jemandem oder etwas<d>at, with<t>
 bis<w>zu dem Zeitpunkt oder Ort, an dem etwas endet<d>until, to<t>
 durch [+ Akk.]<w>von einer Seite zur anderen hindurch<d>through<t>
 für [+ Akk.]<w>zum Nutzen oder zum Zweck von<d>for<t>
@@ -1180,7 +1181,7 @@ gegen [+ Akk.]<w>in die Richtung von etwas, das man treffen oder bekämpfen will
 gegenüber [+ Dat.]<w>auf der anderen Seite, mit dem Gesicht dahin<d>opposite<t>
 hinter [+ Dat./Akk.]<w>auf der Seite, die vom Gesicht weg zeigt<d>behind<t>
 in [+ Dat./Akk.]<w>im Raum, den etwas umschließt<d>in<t>
-mit [+ Dat.]<w>zusammen mit; durch ein Mittel<d>with<t>
+mit [+ Dat.]<w>so, dass jemand oder etwas dabei ist; durch ein Mittel<d>with<t>
 nach [+ Dat.]<w>später als; in der Richtung auf<d>after, to<t>
 neben [+ Dat./Akk.]<w>an der Seite von etwas<d>next to, beside<t>
 ohne [+ Akk.]<w>so, dass etwas nicht dabei ist<d>without<t>
@@ -1202,7 +1203,7 @@ Ding [das, -e]<w>etwas, das man sehen oder anfassen kann und das nicht lebt<d>th
 Eigenschaft [die, -en]<w>eigen<r>das, was etwas ist oder wie etwas ist<d>quality, characteristic<t>
 Ereignis [das, -se]<w>etwas Wichtiges, das geschieht<d>event<t>
 Zufall [der, ¨-e]<w>fallen<r>Geschehen ohne Grund und ohne Absicht<d>chance, coincidence<t>
-Lebewesen [das, -]<w>leben<r>alles, was lebt und wächst<d>living being<t>
+Lebewesen [das, -]<w>leben<r>alles, was wächst und sterben kann<d>living being<t>
 Mangel [der, ¨-]<w>Zustand, in dem etwas Nötiges fehlt<d>lack, shortage<t>
 Sache [die, -n]<w>etwas, um das es gerade geht<d>matter, affair<t>
 Schein [der, -e]<w>scheinen (Anschein)<r>das äußere Aussehen, das täuschen kann<d>appearance<t>
@@ -1224,7 +1225,7 @@ Ansteckung [die, -en]<w>an/stecken<r>das Übergehen einer Krankheit auf einen an
 Bewegung [die, -en]<w>bewegen<r>das Ändern von Ort oder Lage<d>movement, motion<t>
 Beziehung [die, -en]<w>beziehen<r>Verhältnis zwischen Menschen oder Sachen<d>relationship<t>
 Erfolg [der, -e]<w>gutes Ende einer Sache, die man gewollt hat<d>success<t>
-Fahrt [die, -en]<w>fahren<r>Weg mit einem Fahrzeug von einem Ort zum anderen<d>ride, journey<t>
+Fahrt [die, -en]<w>fahren<r>Weg, den man mit einem Wagen, Zug oder Schiff von einem Ort zum anderen macht<d>ride, journey<t>
 Fall [der, ¨-e]<w>fallen<r>einzelne Sache, die geschieht<d>case<t>
 Gefängnis [das, -se]<w>fangen<r>Bau, in dem Menschen zur Strafe eingeschlossen sind<d>prison<t>
 Angriff [der, -e]<w>greifen<r>das Vorgehen mit Gewalt gegen einen anderen<d>attack<t>
@@ -1241,19 +1242,19 @@ Angestellte [der/die, -n]<w>an/stellen<r>Mensch, der bei einem Betrieb gegen Loh
 Bestellung [die, -en]<w>bestellen<r>Wort, mit dem man eine Ware fordert<d>order<t>
 Ecke [die, -n]<w>Stelle, an der zwei Wände oder Kanten zusammentreffen<d>corner<t>
 Ferne [die, kein Pl.]<w>fern<r>großer Weg zwischen zwei Dingen<d>distance<t>
-Fläche [die, -n]<w>flach<r>flacher Teil, den man von außen sieht<d>surface, area<t>
+Fläche [die, -n]<w>flach<r>ebener Teil, den man von außen sieht<d>surface, area<t>
 Gebiet [das, -e]<w>Teil der Erde mit bestimmten Grenzen<d>area, region<t>
 Grenze [die, -n]<w>Linie, an der ein Gebiet aufhört<d>border, limit<t>
 Grund [der, ¨-e]<w>Grund (Ursache)<r>das, warum jemand etwas tut<d>reason<t>
 Grund [der, ¨-e]<w>Grund (Boden)<r>unterster Teil unter dem Wasser oder unter einem Bau<d>ground, bottom<t>
 Insel [die, -n]<w>Land, das ganz von Wasser umgeben ist<d>island<t>
 Kante [die, -n]<w>Linie, an der zwei Flächen aufeinandertreffen<d>edge<t>
-Lage [die, -n]<w>liegen<r>Ort und Art, wie etwas liegt<d>position, situation<t>
+Lage [die, -n]<w>liegen<r>Ort, an dem etwas ist, und wie es dort ist<d>position, situation<t>
 Linie [die, -n]<w>lange dünne Spur ohne Breite<d>line<t>
 Loch [das, ¨-er]<w>Öffnung, die durch etwas hindurchgeht<d>hole<t>
 Mitte [die, -n]<w>Stelle, die von allen Seiten gleich weit weg ist<d>middle, centre<t>
 Nähe [die, kein Pl.]<w>nah<r>kleiner Weg zwischen zwei Dingen<d>closeness, vicinity<t>
-Norden [der, kein Pl.]<w>Richtung, die zum kalten Teil der Erde zeigt<d>north<t>
+Norden [der, kein Pl.]<w>Richtung, die links liegt, wenn man dahin schaut, wo die Sonne aufgeht<d>north<t>
 Ort [der, -e]<w>Stelle, an der etwas ist<d>place<t>
 Osten [der, kein Pl.]<w>Richtung, in der die Sonne aufgeht<d>east<t>
 Punkt [der, -e]<w>sehr kleine Stelle ohne Größe<d>point, dot<t>
@@ -1282,19 +1283,19 @@ Vergangenheit [die, kein Pl.]<w>gehen<r>alle Zeit, die schon vorbei ist<d>past<t
 Gelegenheit [die, -en]<w>günstiger Zeitpunkt für eine Sache<d>opportunity<t>
 Herbst [der, -e]<w>Jahreszeit, in der die Blätter fallen<d>autumn<t>
 Jahr [das, -e]<w>Zeit von zwölf Monaten<d>year<t>
-Zukunft [die, ¨-e]<w>kommen<r>alle Zeit, die noch kommt<d>future<t>
+Zukunft [die, ¨-e]<w>kommen<r>alle Zeit, die noch nicht da ist<d>future<t>
 Mal [das, -e]<w>einzelnes Geschehen in einer Reihe von gleichen<d>time, occasion<t>
 Monat [der, -e]<w>Zeit von etwa dreißig Tagen<d>month<t>
 Morgen [der, -]<w>erster Teil des Tages, wenn es hell wird<d>morning<t>
 Nacht [die, ¨-e]<w>dunkler Teil des Tages, in dem die meisten Menschen schlafen<d>night<t>
-Zeitpunkt [der, -e]<w>Punkt<r>genaue Stelle in der Zeit<d>point in time<t>
-Verspätung [die, -en]<w>spät<r>Zeit, um die etwas später kommt als festgelegt<d>delay<t>
+Zeitpunkt [der, -e]<w>Punkt<r>genauer Augenblick, an dem etwas geschieht<d>point in time<t>
+Verspätung [die, -en]<w>spät<r>Zeit, um die etwas nach der festgelegten Stunde kommt<d>delay<t>
 Stunde [die, -n]<w>Zeit von sechzig Minuten<d>hour<t>
 Tag [der, -e]<w>Zeit von einem Morgen bis zum nächsten<d>day<t>
 Erwartung [die, -en]<w>warten<r>Gedanke darüber, was kommen wird<d>expectation<t>
 Weile [die, kein Pl.]<w>Zeit von einiger Länge<d>while<t>
 Woche [die, -n]<w>Zeit von sieben Tagen<d>week<t>
-Jahreszeit [die, -en]<w>Zeit<r>einer der vier Teile des Jahres<d>season<t>
+Jahreszeit [die, -en]<w>Zeit<r>jeder der vier Teile, in die man die zwölf Monate teilt, z. B. Herbst<d>season<t>
 Zeit [die, -en]<w>das, was vergeht, während etwas geschieht<d>time<t>
 # SUBSTANTIVE — Menge und Maß
 Gebrauch [der, ¨-e]<w>brauchen<r>das Nutzen einer Sache<d>use<t>
@@ -1302,10 +1303,10 @@ Breite [die, -n]<w>breit<r>Maß von einer Seite zur anderen<d>width<t>
 Einheit [die, -en]<w>ein<r>Maß, mit dem man zählt und misst<d>unit<t>
 Einzelheit [die, -en]<w>ein<r>kleiner Teil einer größeren Sache<d>detail<t>
 Geschwindigkeit [die, -en]<w>Maß dafür, wie schnell sich etwas bewegt<d>speed<t>
-Größe [die, -n]<w>groß<r>Maß, das sagt, wie groß etwas ist<d>size<t>
+Größe [die, -n]<w>groß<r>Maß, das sagt, wie lang, breit und hoch etwas ist<d>size<t>
 Haufen [der, -]<w>viele Dinge, die übereinander an einem Ort liegen<d>heap, pile<t>
 Höhe [die, -n]<w>hoch<r>Maß von unten nach oben<d>height<t>
-Hälfte [die, -n]<w>einer von zwei gleichen Teilen<d>half<t>
+Hälfte [die, -n]<w>halb<r>einer von zwei gleichen Teilen<d>half<t>
 Kleinigkeit [die, -en]<w>klein<r>Sache ohne Gewicht<d>trifle<t>
 Kraft [die, ¨-e]<w>Kraft (Stärke)<r>das, womit man etwas bewegen oder ändern kann<d>strength, force<t>
 Kraft [die, ¨-e]<w>Kraft (Mensch)<r>Menschen, die für eine Arbeit da sind<d>manpower, workforce<t>
@@ -1316,7 +1317,7 @@ Menge [die, -n]<w>viele Menschen an einem Ort<d>crowd<t>
 Maß [das, -e]<w>messen<r>Zahl, die sagt, wie groß oder wie viel etwas ist<d>measure<t>
 Minderheit [die, -en]<w>minder<r>der kleinere Teil einer Gruppe<d>minority<t>
 Not [die, ¨-e]<w>schwere Lage, in der Wichtiges fehlt<d>need, hardship<t>
-Notwendigkeit [die, -en]<w>Not<r>das Nötigsein einer Sache<d>necessity<t>
+Notwendigkeit [die, -en]<w>Not<r>Zustand, in dem etwas nicht fehlen darf<d>necessity<t>
 Paar [das, -e]<w>zwei Dinge oder Menschen, die zusammengehören<d>pair, couple<t>
 Rest [der, -e]<w>Teil, der übrig bleibt<d>rest, remainder<t>
 Schwäche [die, -n]<w>schwach<r>Mangel an Kraft<d>weakness<t>
@@ -1333,8 +1334,7 @@ Dunkelheit [die, kein Pl.]<w>dunkel<r>Zustand ohne Licht<d>darkness<t>
 Eisen [das, kein Pl.]<w>harter schwerer Stoff, aus dem man Werkzeug macht<d>iron<t>
 Farbe [die, -n]<w>das am Licht, woran das Auge Rot, Grün oder Blau unterscheidet<d>colour<t>
 Feuer [das, -]<w>heiße helle Erscheinung, die Stoff verbrennt<d>fire<t>
-Flüssigkeit [die, -en]<w>fließen<r>Stoff, der fließen kann, z. B. Wasser<d>liquid<t>
-Form [die, -en]<w>die äußere Gestalt eines Dinges<d>form, shape<t>
+Flüssigkeit [die, -en]<w>fließen<r>Stoff wie Wasser oder Milch, den man gießen kann<d>liquid<t>
 Gestalt [die, -en]<w>die Weise, wie etwas von außen aussieht<d>shape, figure<t>
 Glas [das, ¨-er]<w>harter klarer Stoff, durch den Licht geht<d>glass<t>
 Hitze [die, kein Pl.]<w>heiß<r>sehr große Wärme<d>heat<t>
@@ -1347,7 +1347,6 @@ Erkältung [die, -en]<w>Kälte<r>leichte Krankheit mit Husten und laufender Nase
 Kälte [die, kein Pl.]<w>das, was man fühlt, wenn wenig Wärme da ist<d>cold<t>
 Licht [das, -er]<w>das, was Dinge für das Auge sichtbar macht<d>light<t>
 Luft [die, ¨-e]<w>unsichtbarer Stoff um uns, den wir zum Leben in den Körper ziehen<d>air<t>
-Sand [der, kein Pl.]<w>sehr viele kleine harte Körner am Ufer und in der Wüste<d>sand<t>
 Schönheit [die, -en]<w>schön<r>das Angenehme an dem, was man sieht oder hört<d>beauty<t>
 Spitze [die, -n]<w>spitz<r>schmales Ende von etwas; oberste Stelle<d>tip, top<t>
 Stein [der, -e]<w>hartes Stück der Erde<d>stone<t>
@@ -1379,10 +1378,9 @@ Kenntnis [die, -se]<w>kennen<r>Wissen über eine bestimmte Sache<d>knowledge<t>
 Erklärung [die, -en]<w>klar<r>Wörter, die eine Sache verständlich machen<d>explanation<t>
 Klarheit [die, kein Pl.]<w>klar<r>Zustand ohne Zweifel<d>clarity<t>
 Klugheit [die, kein Pl.]<w>klug<r>Fähigkeit, schnell und richtig zu denken<d>cleverness<t>
-Künstler [der, -]<w>Kunst<r>Mensch, der solche Werke schafft<d>artist<t>
+Künstler [der, -]<w>Kunst<r>Mensch, der Bilder, Lieder oder andere schöne Werke schafft<d>artist<t>
 Meinung [die, -en]<w>meinen<r>das, was ein Mensch über eine Sache denkt<d>opinion<t>
 Merkmal [das, -e]<w>merken<r>Zeichen, an dem man eine Sache erkennt<d>feature<t>
-Plan [der, ¨-e]<w>Gedanke darüber, wie man ein Ziel erreichen will<d>plan<t>
 Sicherheit [die, -en]<w>sicher<r>Zustand ohne Gefahr und ohne Zweifel<d>safety, certainty<t>
 Urteil [das, -e]<w>Wort darüber, ob etwas gut oder schlecht, wahr oder falsch ist<d>judgement, verdict<t>
 Vorurteil [das, -e]<w>Urteil<r>feste Meinung über jemanden, die man ohne Kenntnis hat<d>prejudice<t>
@@ -1395,22 +1393,21 @@ Wissenschaft [die, -en]<w>wissen<r>geordnetes Suchen nach den wahren Regeln der 
 Zweifel [der, -]<w>Gefühl, dass etwas nicht sicher wahr ist<d>doubt<t>
 # SUBSTANTIVE — Sprechen und Mitteilen
 Antwort [die, -en]<w>antworten<r>das, was man auf eine Frage sagt<d>answer<t>
-Behauptung [die, -en]<w>Satz, den jemand ohne Beweis für wahr erklärt<d>assertion<t>
+Behauptung [die, -en]<w>behaupten<r>Satz, den jemand ohne Beweis für wahr erklärt<d>assertion<t>
 Bitte [die, -n]<w>bitten<r>freundlich vorgetragener Wunsch<d>request<t>
 Blatt [das, ¨-er]<w>dünnes flaches Stück, auf das man schreiben kann<d>sheet<t>
 Blatt [das, ¨-er]<w>grüner flacher Teil, der an einer Pflanze wächst<d>leaf<t>
 Bote [der, -n]<w>Mensch, der eine Nachricht bringt<d>messenger<t>
-Botschaft [die, -en]<w>Bote<r>Nachricht, die ein Bote bringt<d>message<t>
+Botschaft [die, -en]<w>Bote<r>wichtige Nachricht, die jemand von einem anderen bringt<d>message<t>
 Brief [der, -e]<w>geschriebene Nachricht, die man an einen anderen schickt<d>letter<t>
 Buch [das, ¨-er]<w>viele beschriebene Blätter, die fest verbunden sind<d>book<t>
 Dank [der, kein Pl.]<w>Gefühl und Wort für etwas Gutes, das man bekommen hat<d>thanks, gratitude<t>
-Drohung [die, -en]<w>Wort, das einem anderen Schlimmes ankündigt<d>threat<t>
+Drohung [die, -en]<w>drohen<r>Wort, das einem anderen Schlimmes ankündigt<d>threat<t>
 Erzählung [die, -en]<w>erzählen<r>Werk, das eine Reihe von Ereignissen berichtet<d>story, tale<t>
 Frage [die, -n]<w>fragen<r>Satz, mit dem jemand etwas wissen will<d>question<t>
 Lüge [die, -n]<w>Satz, den jemand sagt, obwohl er weiß, dass er nicht wahr ist<d>lie<t>
 Bemerkung [die, -en]<w>merken<r>kurzes Wort zu einer Sache<d>remark<t>
 Nachricht [die, -en]<w>Wort über etwas Neues, das jemand einem anderen bringt<d>message, news<t>
-Name [der, -n]<w>Wort, mit dem man einen Menschen oder ein Ding ruft<d>name<t>
 Rat [der, ¨-e]<w>raten<r>Wort, das einem anderen den besten Weg zeigt<d>advice<t>
 Rede [die, -n]<w>reden<r>längeres Sprechen vor vielen Menschen<d>speech<t>
 Aussage [die, -n]<w>sagen<r>Satz, in dem jemand etwas über eine Sache festhält<d>statement<t>
@@ -1423,7 +1420,7 @@ Stimme [die, -n]<w>der Ton, den ein Mensch beim Sprechen und Singen macht<d>voic
 Ton [der, ¨-e]<w>Geräusch mit einer festen Höhe<d>tone, sound<t>
 Unterhaltung [die, -en]<w>unterhalten<r>das Reden mit anderen<d>conversation<t>
 Versprechen [das, -]<w>versprechen<r>festes Wort, dass man etwas tun wird<d>promise<t>
-Warnung [die, -en]<w>Wort, das vor einer Gefahr schützen soll<d>warning<t>
+Warnung [die, -en]<w>warnen<r>Wort, das vor einer Gefahr schützen soll<d>warning<t>
 Beweis [der, -e]<w>weisen<r>das, was eine Sache sicher wahr macht<d>proof<t>
 Hinweis [der, -e]<w>weisen<r>kurzes Wort, das auf etwas Wichtiges zeigt<d>hint, pointer<t>
 Wort [das, ¨-er]<w>kleinster Teil der Sprache, der allein einen Sinn hat<d>word<t>
@@ -1447,7 +1444,7 @@ Klage [die, -n]<w>klagen<r>Wort, mit dem jemand sein Leiden zeigt<d>complaint<t>
 Klage [die, -n]<w>klagen<r>Schritt vor Gericht gegen einen anderen<d>lawsuit<t>
 Kummer [der, kein Pl.]<w>stilles schweres Gefühl über eine Sorge<d>grief, worry<t>
 Leid [das, kein Pl.]<w>schweres Gefühl durch Schmerz oder Verlust<d>suffering, sorrow<t>
-Mitleid [das, kein Pl.]<w>Leid<r>Gefühl für das Leid eines anderen<d>compassion, pity<t>
+Mitleid [das, kein Pl.]<w>Leid<r>Gefühl für den Schmerz und die Not eines anderen<d>compassion, pity<t>
 Liebe [die, kein Pl.]<w>lieben<r>sehr starkes gutes Gefühl für einen anderen Menschen<d>love<t>
 Lust [die, ¨-e]<w>Wunsch, etwas Schönes zu tun<d>desire, inclination<t>
 Mut [der, kein Pl.]<w>Kraft, trotz Angst zu handeln<d>courage<t>
@@ -1494,12 +1491,13 @@ Frau [die, -en]<w>erwachsener weiblicher Mensch<d>woman<t>
 Freund [der, -e]<w>Mensch, den man mag und dem man traut<d>friend<t>
 Freundschaft [die, -en]<w>Freund<r>Verhältnis zwischen Menschen, die einander mögen<d>friendship<t>
 Gast [der, ¨-e]<w>Mensch, den man zu sich bittet und bei sich aufnimmt<d>guest<t>
-Geburt [die, -en]<w>der Beginn eines neuen Lebens außerhalb des Mutterleibs<d>birth<t>
+Geburt [die, -en]<w>gebären<r>der Beginn eines neuen Lebens außerhalb des Mutterleibs<d>birth<t>
 Geschlecht [das, -er]<w>eine der zwei Gruppen, in die Lebewesen nach ihrem Körper geteilt werden<d>sex, gender<t>
 Jugend [die, kein Pl.]<w>jung<r>Zeit zwischen Kindheit und dem Erwachsensein<d>youth<t>
 Kind [das, -er]<w>junger Mensch, der noch nicht erwachsen ist<d>child<t>
 Kindheit [die, -en]<w>Kind<r>Zeit, in der ein Mensch noch klein ist<d>childhood<t>
 Leute [Pl.]<w>mehrere Menschen<d>people<t>
+Mann [der, ¨-er]<w>erwachsener Mensch von dem Geschlecht, zu dem Vater und Bruder gehören<d>man<t>
 Mannschaft [die, -en]<w>Gruppe, die zusammen eine Aufgabe erfüllt<d>team, crew<t>
 Mensch [der, -en]<w>lebendes Wesen, das denken und sprechen kann<d>human being, person<t>
 Menschheit [die, kein Pl.]<w>Mensch<r>alle Leute auf der Erde zusammen<d>humankind<t>
@@ -1511,8 +1509,7 @@ Stamm [der, ¨-e]<w>Stamm (Baum)<r>fester hoher Teil eines Baumes<d>trunk<t>
 Stamm [der, ¨-e]<w>Stamm (Volk)<r>Gruppe von Menschen mit gleicher Herkunft<d>tribe<t>
 Vater [der, ¨-]<w>männlicher Teil der Eltern<d>father<t>
 # SUBSTANTIVE — Körper und Gesundheit
-Arm [der, -e]<w>Teil des Körpers zwischen Schulter und Hand<d>arm<t>
-Ärmel [der, -]<w>Arm<r>Teil der Kleidung, der den Arm bedeckt<d>sleeve<t>
+Ärmel [der, -]<w>Arm<r>Teil der Kleidung zwischen Schulter und Hand<d>sleeve<t>
 Arznei [die, -en]<w>Mittel, das ein Kranker nimmt, um gesund zu werden<d>medicine<t>
 Arzt [der, ¨-e]<w>Mensch, dessen Arbeit es ist, Kranke zu heilen<d>doctor<t>
 Atem [der, kein Pl.]<w>die Luft, die aus dem Körper kommt<d>breath<t>
@@ -1525,7 +1522,6 @@ Verband [der, ¨-e]<w>binden<r>Tuch, das man um eine Wunde legt<d>bandage<t>
 Blut [das, kein Pl.]<w>rote Flüssigkeit, die sich im Körper bewegt<d>blood<t>
 Brust [die, ¨-e]<w>vorderer oberer Teil des Rumpfes<d>chest, breast<t>
 Fieber [das, kein Pl.]<w>zu große Wärme des Körpers bei einer Krankheit<d>fever<t>
-Finger [der, -]<w>einer der fünf beweglichen Teile am Ende der Hand<d>finger<t>
 Fuß [der, ¨-e]<w>unterster Teil des Beins<d>foot<t>
 Gehirn [das, -e]<w>Teil im Kopf, mit dem man denkt<d>brain<t>
 Gesicht [das, -er]<w>vordere Seite des Kopfes<d>face<t>
@@ -1533,7 +1529,6 @@ Gesundheit [die, kein Pl.]<w>gesund<r>Zustand des Körpers ohne Krankheit<d>heal
 Gift [das, -e]<w>Stoff, der den Körper krank macht oder tötet<d>poison<t>
 Haar [das, -e]<w>dünner langer Faden, der auf dem Körper wächst<d>hair<t>
 Hals [der, ¨-e]<w>Teil zwischen Kopf und Rumpf<d>neck, throat<t>
-Hand [die, ¨-e]<w>Teil des Körpers am Ende des Arms, mit dem man greift<d>hand<t>
 Behandlung [die, -en]<w>handeln<r>alles, was ein Arzt für einen Kranken tut<d>treatment<t>
 Haut [die, ¨-e]<w>äußere dünne Schicht des Körpers<d>skin<t>
 Haut [die, ¨-e]<w>äußere Schicht von Obst oder Gemüse<d>peel, skin<t>
@@ -1542,8 +1537,8 @@ Herz [das, -en]<w>Teil im Körper, der das Blut bewegt<d>heart<t>
 Knie [das, -]<w>Stelle in der Mitte des Beins, an der es sich biegt<d>knee<t>
 Knochen [der, -]<w>hartes Teil im Körper, das ihn trägt<d>bone<t>
 Kopf [der, ¨-e]<w>oberster Teil des Körpers<d>head<t>
-Krankenhaus [das, ¨-er]<w>Haus, in dem Kranke gepflegt werden<d>hospital<t>
-Krankheit [die, -en]<w>schlechter Zustand des Körpers<d>illness, disease<t>
+Krankenhaus [das, ¨-er]<w>krank<r>großer Bau, in dem Ärzte die Leute heilen und pflegen<d>hospital<t>
+Krankheit [die, -en]<w>krank<r>schlechter Zustand des Körpers<d>illness, disease<t>
 Körper [der, -]<w>alles, woraus ein Mensch oder Tier von außen und innen besteht<d>body<t>
 Erlebnis [das, -se]<w>leben<r>etwas, das jemand selbst mitgemacht hat<d>experience (event)<t>
 Leben [das, -]<w>leben<r>Zeit von der Geburt bis zum Tod<d>life<t>
@@ -1582,7 +1577,6 @@ Frucht [die, ¨-e]<w>süßer Teil einer Pflanze mit den Samen darin<d>fruit<t>
 Futter [das, kein Pl.]<w>Speise für Tiere<d>feed, fodder<t>
 Gericht [das, -e]<w>Gericht (Speise)<r>Speise, die man fertig auf den Tisch bringt<d>dish<t>
 Honig [der, kein Pl.]<w>süße dicke Flüssigkeit, die Bienen schaffen<d>honey<t>
-Hunger [der, kein Pl.]<w>Gefühl, dass man essen muss<d>hunger<t>
 Käse [der, -]<w>feste Speise aus Milch<d>cheese<t>
 Mehl [das, kein Pl.]<w>feiner weißer Stoff aus Korn, aus dem man Brot backt<d>flour<t>
 Milch [die, kein Pl.]<w>weiße Flüssigkeit, die eine Kuh gibt<d>milk<t>
@@ -1593,7 +1587,7 @@ Geschmack [der, ¨-er]<w>schmecken<r>das, was die Zunge wahrnimmt<d>taste, flavo
 Speise [die, -n]<w>alles, was man isst<d>food, dish<t>
 Suppe [die, -n]<w>warme Speise aus Flüssigkeit<d>soup<t>
 Getränk [das, -e]<w>trinken<r>Flüssigkeit für den Durst<d>drink, beverage<t>
-Mahlzeit [die, -en]<w>Zeit<r>Speise, die man zu einer bestimmten Zeit isst<d>meal<t>
+Mahlzeit [die, -en]<w>Zeit<r>Speise, die man zu einer festen Stunde isst<d>meal<t>
 # SUBSTANTIVE — Haus und Alltag
 Abfall [der, ¨-e]<w>alles, was man wegwirft<d>waste, rubbish<t>
 Aufzug [der, ¨-e]<w>Kasten, der Menschen im Haus nach oben und unten bringt<d>lift<t>
@@ -1658,8 +1652,8 @@ Uhr [die, -en]<w>Ding, das die Zeit zeigt<d>clock, watch<t>
 Umzug [der, ¨-e]<w>ziehen<r>Wechsel in eine andere Wohnung<d>move<t>
 Wachs [das, -e]<w>weicher Stoff, den Bienen machen<d>wax<t>
 Wand [die, ¨-e]<w>senkrechte Fläche, die Räume voneinander trennt<d>wall<t>
-Wäsche [die, kein Pl.]<w>waschen<r>Kleidung und Tücher, die gewaschen werden<d>laundry<t>
-Wohnung [die, -en]<w>wohnen<r>Teil eines Hauses, in dem jemand wohnt<d>flat, apartment<t>
+Wäsche [die, kein Pl.]<w>waschen<r>Kleidung und Tücher, die man mit Wasser sauber macht<d>laundry<t>
+Wohnung [die, -en]<w>wohnen<r>Teil eines Hauses, in dem jemand dauernd lebt<d>flat, apartment<t>
 Zaun [der, ¨-e]<w>niedrige Grenze aus Holz oder Draht um ein Stück Land<d>fence<t>
 Zimmer [das, -]<w>Raum in einer Wohnung<d>room<t>
 # SUBSTANTIVE — Kleidung
@@ -1677,7 +1671,7 @@ Schuh [der, -e]<w>Stück Kleidung für den Fuß<d>shoe<t>
 Bauer [der, -n]<w>Mensch, der Feld und Vieh hält<d>farmer<t>
 Baum [der, ¨-e]<w>große Pflanze mit hartem hohem Stamm und Blättern<d>tree<t>
 Berg [der, -e]<w>sehr hoher Teil der Erde<d>mountain<t>
-Blitz [der, -e]<w>helles Licht am Himmel bei einem Sturm<d>lightning<t>
+Blitz [der, -e]<w>helles, sehr kurzes Licht, das bei schwerem Regen aus den Wolken kommt<d>lightning<t>
 Blume [die, -n]<w>kleine Pflanze mit schönen bunten Blättern<d>flower<t>
 Boden [der, ¨-]<w>oberste Schicht der Erde, in der Pflanzen wachsen<d>soil<t>
 Donner [der, -]<w>lautes Geräusch am Himmel nach einem Blitz<d>thunder<t>
@@ -1687,8 +1681,7 @@ Erde [die, kein Pl.]<w>dunkler weicher Stoff, in dem Pflanzen wachsen<d>soil<t>
 Ernte [die, -n]<w>ernten<r>alles, was ein Feld in einem Jahr gibt<d>harvest<t>
 Feld [das, -er]<w>flaches Stück Erde, auf dem etwas wächst<d>field<t>
 Fisch [der, -e]<w>Tier, das im Wasser lebt<d>fish<t>
-Fluss [der, ¨-e]<w>fließen<r>langes Wasser, das zum Meer fließt<d>river<t>
-Frost [der, ¨-e]<w>Kälte, bei der Wasser hart wird<d>frost<t>
+Fluss [der, ¨-e]<w>fließen<r>langes Wasser, das sich zum Meer bewegt<d>river<t>
 Gras [das, ¨-er]<w>niedrige grüne Pflanze, die Vieh frisst<d>grass<t>
 Himmel [der, -]<w>der Raum über uns, den wir von der Erde aus sehen<d>sky<t>
 Hund [der, -e]<w>Tier, das der Mensch als Freund und Wächter hält<d>dog<t>
@@ -1715,13 +1708,11 @@ Wasser [das, kein Pl.]<w>klare Flüssigkeit ohne Farbe und Geschmack, die alle L
 Welt [die, -en]<w>alles, was es gibt; die Erde mit allen Menschen<d>world<t>
 Wetter [das, kein Pl.]<w>Zustand der Luft an einem Ort, z. B. Regen oder Wärme<d>weather<t>
 Wiese [die, -n]<w>Fläche mit Gras<d>meadow<t>
-Wind [der, -e]<w>Luft, die sich bewegt<d>wind<t>
 Wolke [die, -n]<w>weißes oder graues Ding am Himmel aus feinem Wasser<d>cloud<t>
 # SUBSTANTIVE — Werkzeug und Technik
 Draht [der, ¨-e]<w>dünner langer Faden aus Eisen<d>wire<t>
 Glocke [die, -n]<w>Ding aus Eisen, das beim Schlagen einen langen Ton gibt<d>bell<t>
 Griff [der, -e]<w>greifen<r>Teil, an dem man ein Ding hält<d>handle<t>
-Hammer [der, ¨-]<w>Werkzeug zum Schlagen<d>hammer<t>
 Leitung [die, -en]<w>leiten<r>langer Draht oder langes Rohr, durch das etwas geführt wird<d>line, pipe, cable<t>
 Nagel [der, ¨-]<w>kleines spitzes Stück Eisen, das man in Holz schlägt<d>nail<t>
 Rad [das, ¨-er]<w>rundes Ding, das sich dreht und ein Fahrzeug trägt<d>wheel<t>
@@ -1729,7 +1720,7 @@ Rohr [das, -e]<w>langes rundes Ding, durch das Flüssigkeit fließt<d>pipe, tube
 Schere [die, -n]<w>Werkzeug aus zwei scharfen Kanten zum Schneiden<d>scissors<t>
 Seil [das, -e]<w>dickes langes Ding aus Fäden zum Ziehen und Binden<d>rope<t>
 Werk [das, -e]<w>etwas Fertiges, das jemand geschaffen hat<d>work, opus<t>
-Werkstatt [die, ¨-en]<w>Werk<r>Raum, in dem mit Werkzeug gearbeitet wird<d>workshop<t>
+Werkstatt [die, ¨-en]<w>Werk<r>Raum, in dem man Dinge baut und Kaputtes wieder brauchbar macht<d>workshop<t>
 Werkzeug [das, -e]<w>Werk<r>Ding, mit dem man arbeitet<d>tool<t>
 # SUBSTANTIVE — Verkehr und Reise
 Ausflug [der, ¨-e]<w>kurze Reise für einen Tag<d>outing, excursion<t>
@@ -1738,7 +1729,7 @@ Boot [das, -e]<w>kleines Fahrzeug auf dem Wasser<d>boat<t>
 Fahrzeug [das, -e]<w>fahren<r>Ding, mit dem man Menschen oder Waren über Wege bewegt<d>vehicle<t>
 Ferien [Pl.]<w>freie Zeit für Schüler<d>holidays<t>
 Flugzeug [das, -e]<w>fliegen<r>Fahrzeug, das durch die Luft fährt<d>aeroplane<t>
-Haltestelle [die, -n]<w>halten<r>Stelle, an der ein Fahrzeug für die Menschen hält<d>stop<t>
+Haltestelle [die, -n]<w>halten<r>Ort, an dem ein Fahrzeug stehen bleibt, damit die Menschen einsteigen<d>stop<t>
 Karte [die, -n]<w>festes Blatt mit einem Zeichen oder Bild<d>card, ticket, map<t>
 Koffer [der, -]<w>feste Kiste mit Griff für das Gepäck<d>suitcase<t>
 Gepäck [das, kein Pl.]<w>packen<r>alle Sachen, die man auf eine Reise mitnimmt<d>luggage<t>
@@ -1751,10 +1742,10 @@ Ausweis [der, -e]<w>weisen<r>Karte, die zeigt, wer jemand ist<d>ID card<t>
 Zug [der, ¨-e]<w>ziehen<r>Reihe von Wagen, die auf Schienen fährt<d>train<t>
 # SUBSTANTIVE — Arbeit, Handel und Geld
 Amt [das, ¨-er]<w>Stelle, an der jemand für das Volk Dienst tut<d>office, post<t>
-Beamte [der, -n]<w>Amt<r>Mensch, der ein Amt beim Land hat<d>civil servant<t>
+Beamte [der, -n]<w>Amt<r>Mensch, der für eine Behörde arbeitet und dem Land dient<d>civil servant<t>
 Arbeit [die, -en]<w>arbeiten<r>Tätigkeit, mit der man etwas schafft oder Geld erhält<d>work, job<t>
 Zusammenarbeit [die, kein Pl.]<w>arbeiten<r>gemeinsames Schaffen an einem Ziel<d>cooperation<t>
-Armut [die, kein Pl.]<w>Zustand, in dem Geld und Besitz fehlen<d>poverty<t>
+Armut [die, kein Pl.]<w>arm<r>Zustand, in dem Geld und Besitz fehlen<d>poverty<t>
 Aufgabe [die, -n]<w>das, was jemand tun soll<d>task<t>
 Auftrag [der, ¨-e]<w>Wort, mit dem man einem anderen eine Arbeit gibt<d>order, assignment<t>
 Aufwand [der, kein Pl.]<w>alle Kraft, Zeit und Kosten, die eine Sache braucht<d>effort, expenditure<t>
@@ -1778,7 +1769,7 @@ Konto [das, Konten]<w>Stelle bei einer Bank, an der das Geld eines Menschen lieg
 Kosten [Pl.]<w>kosten<r>alles Geld, das man für eine Sache geben muss<d>costs<t>
 Kunde [der, -n]<w>Mensch, der in einem Laden Waren kauft<d>customer<t>
 Kündigung [die, -en]<w>kündigen<r>Wort, mit dem ein Vertrag beendet wird<d>notice<t>
-Lebenslauf [der, ¨-e]<w>laufen<r>Blatt über das eigene Leben und die eigene Arbeit<d>CV<t>
+Lebenslauf [der, ¨-e]<w>laufen<r>Blatt, das zeigt, was jemand gelernt und wo er gearbeitet hat<d>CV<t>
 Leistung [die, -en]<w>leisten<r>das, was jemand durch Arbeit geschafft hat<d>achievement, performance<t>
 Lieferung [die, -en]<w>liefern<r>Waren, die zu jemandem gebracht werden<d>delivery<t>
 Lohn [der, ¨-e]<w>Geld, das jemand für seine Arbeit bekommt<d>wage, pay<t>
@@ -1822,7 +1813,6 @@ Gliederung [die, -en]<w>Glied<r>geordneter Aufbau eines Ganzen<d>structure<t>
 Mitglied [das, -er]<w>Glied<r>Mensch, der zu einem Verein gehört<d>member<t>
 Herr [der, -en]<w>Mensch, der über andere Macht hat<d>lord, master<t>
 Herrschaft [die, -en]<w>Herr<r>Macht über ein Volk<d>rule, dominion<t>
-Land [das, ¨-er]<w>Erde, die nicht von Wasser bedeckt ist<d>land<t>
 Land [das, ¨-er]<w>Gebiet mit eigener Führung, in dem ein Volk lebt<d>country<t>
 Landschaft [die, -en]<w>Land<r>Bild der Erde, wie das Auge es von einem Ort aus sieht<d>landscape<t>
 Macht [die, ¨-e]<w>Kraft, andere Menschen zu führen oder zu zwingen<d>power<t>
@@ -1833,7 +1823,7 @@ Rang [der, ¨-e]<w>Stelle in einer Reihe von oben nach unten<d>rank<t>
 Gerechtigkeit [die, kein Pl.]<w>Recht<r>Zustand, in dem jeder das Seine bekommt<d>justice<t>
 Recht [das, -e]<w>alle Regeln, nach denen ein Volk lebt<d>law<t>
 Recht [das, -e]<w>das, was jemand fordern darf<d>right<t>
-Unrecht [das, kein Pl.]<w>Recht<r>Handlung gegen das Recht<d>injustice, wrong<t>
+Unrecht [das, kein Pl.]<w>Recht<r>schlechte Handlung, durch die ein anderer nicht bekommt, was ihm zusteht<d>injustice, wrong<t>
 Regel [die, -n]<w>Satz, der sagt, wie man etwas machen soll<d>rule<t>
 Regierung [die, -en]<w>regieren<r>Gruppe, die ein Land führt<d>government<t>
 Versammlung [die, -en]<w>sammeln<r>Treffen vieler Menschen, die eine Sache besprechen<d>assembly, meeting<t>
@@ -1868,7 +1858,7 @@ Glaube [der, kein Pl.]<w>glauben<r>festes Halten an etwas, das man nicht wissen 
 Gott [der, ¨-er]<w>höchstes Wesen, an das Menschen glauben<d>god<t>
 Gruß [der, ¨-e]<w>freundliches Wort beim Treffen<d>greeting<t>
 Hölle [die, kein Pl.]<w>Ort, an den nach dem Glauben die Sünder nach dem Tod kommen<d>hell<t>
-Einladung [die, -en]<w>laden<r>Bitte, zu jemandem zu kommen<d>invitation<t>
+Einladung [die, -en]<w>ein/laden<r>Bitte, zu jemandem zu kommen<d>invitation<t>
 Schuld [die, kein Pl.]<w>Schuld (Tat)<r>das Tragen der Folgen für eine schlechte Tat<d>guilt<t>
 Schuld [die, -en]<w>Schuld (Geld)<r>Geld, das jemand einem anderen zurückgeben muss<d>debt<t>
 Seele [die, -n]<w>das Fühlende im Menschen, das nach dem Glauben den Tod übersteht<d>soul<t>
@@ -1898,7 +1888,7 @@ Zeugnis [das, -se]<w>Zeuge<r>Blatt, das zeigt, was jemand geleistet hat<d>certif
 # SUBSTANTIVE — Handeln und Ziel
 Abmachung [die, -en]<w>ab/machen<r>das, was zwei Seiten miteinander festgelegt haben<d>agreement<t>
 Absicht [die, -en]<w>Plan, etwas Bestimmtes zu tun<d>intention<t>
-Änderung [die, -en]<w>anders<r>das, was anders geworden ist<d>change<t>
+Änderung [die, -en]<w>anders<r>das, was nicht mehr so ist wie vorher<d>change<t>
 Angelegenheit [die, -en]<w>Sache, um die sich jemand kümmern muss<d>matter, affair<t>
 Bereitschaft [die, kein Pl.]<w>bereit<r>Wille, etwas zu tun<d>willingness, readiness<t>
 Vorbereitung [die, -en]<w>bereit<r>Arbeit, die vor einer Sache nötig ist<d>preparation<t>
@@ -1910,9 +1900,9 @@ Förderung [die, -en]<w>fördern<r>Hilfe, durch die etwas wächst<d>promotion<t>
 Gemeinschaft [die, -en]<w>gemein<r>Gruppe von Menschen, die zusammenhalten<d>community<t>
 Gewohnheit [die, -en]<w>gewöhnen<r>Handlung, die jemand ohne Nachdenken immer wieder tut<d>habit<t>
 Gruppe [die, -n]<w>mehrere Wesen oder Dinge, die zusammengehören<d>group<t>
-Verbesserung [die, -en]<w>gut<r>Änderung, die etwas besser macht<d>improvement<t>
+Verbesserung [die, -en]<w>gut<r>Änderung, nach der etwas weniger Fehler hat<d>improvement<t>
 Handlung [die, -en]<w>handeln<r>das, was jemand tut<d>action, deed<t>
-Hilfe [die, -n]<w>das, womit man einem anderen die Arbeit leichter macht<d>help<t>
+Hilfe [die, -n]<w>helfen<r>das, womit man einem anderen die Arbeit leichter macht<d>help<t>
 Hindernis [das, -se]<w>hindern<r>Ding, das den Weg schwer macht<d>obstacle<t>
 Lösung [die, -en]<w>lösen<r>Weg, auf dem eine schwere Aufgabe zu Ende kommt<d>solution<t>
 Maßnahme [die, -n]<w>Schritt, den man gegen eine Not oder für ein Ziel tut<d>measure<t>
@@ -1947,7 +1937,7 @@ Ausmaß [das, -e]<w>messen<r>Größe, die eine Sache erreicht<d>extent, scale<t>
 Bereich [der, -e]<w>reichen<r>Teil eines Ganzen, für den etwas Bestimmtes gilt<d>area, field<t>
 Unterschied [der, -e]<w>scheiden<r>das, worin zwei Dinge nicht gleich sind<d>difference<t>
 Fortschritt [der, -e]<w>schreiten<r>Weg hin zu etwas Besserem<d>progress<t>
-Schwierigkeit [die, -en]<w>schwer<r>Sache, die den Weg zum Ziel schwer macht<d>difficulty<t>
+Schwierigkeit [die, -en]<w>schwer<r>Sache, die einem den Weg zum Ziel hart macht<d>difficulty<t>
 Anteil [der, -e]<w>Teil<r>Stück, das auf einen Einzelnen entfällt<d>share, proportion<t>
 Umstand [der, ¨-e]<w>Sache neben dem Hauptgeschehen, die auf dieses wirkt<d>circumstance<t>
 Ursache [die, -n]<w>das, was eine Wirkung erzeugt<d>cause<t>

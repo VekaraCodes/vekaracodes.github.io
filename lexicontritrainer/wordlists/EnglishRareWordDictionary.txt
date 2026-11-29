@@ -10,12 +10,12 @@ petrichor [ˈpɛtrɪkɔː]<w>the pleasant earthy scent that rises when rain fall
 mendacious [mɛnˈdeɪʃəs]<w>in the habit of lying; marked by dishonesty<d>untruthful, deceitful, dishonest, false<t>
 sesquipedalian [ˌsɛskwɪpɪˈdeɪlɪən]<w>given to using long, many-syllabled words; (of speech) overloaded with them<d>long-winded, wordy, grandiose, bombastic<t>
 maunder [ˈmɔːndə]<w>to speak or move along in a rambling, aimless, drifting way<d>ramble, prattle, drift, wander<t>
-saturnine [ˈsætənaɪn]<w>having a gloomy, cold, or sullen disposition; grave and slow to warm<d>morose, dour, sullen, somber<t>
+saturnine [ˈsætənaɪn]<w>having a gloomy, cold, or sullen disposition; grave and slow to warm<d>morose, dour, sullen, sombre<t>
 halcyon [ˈhælsɪən]<w>(of a past time) idyllically calm, peaceful, and happy<d>golden, tranquil, serene, blissful<t>
 mercurial [məˈkjʊərɪəl]<w>prone to sudden, unpredictable shifts of mood or intention<d>volatile, capricious, fickle, changeable<t>
 laconic [ləˈkɒnɪk]<w>expressing much in very few words; sparing of speech<d>terse, concise, curt, brief<t>
 equanimity [ˌɛkwəˈnɪmɪti]<w>steady calmness and composure, especially under stress or hardship<d>composure, poise, level-headedness, serenity<t>
-bloviate [ˈbləʊvɪeɪt]<w>to talk at tedious length in a pompous, empty, self-important way<d>hold forth, pontificate, blather, sermonize<t>
+bloviate [ˈbləʊvɪeɪt]<w>to talk at tedious length in a pompous, empty, self-important way<d>hold forth, pontificate, blather, sermonise<t>
 pulchritude [ˈpʌlkrɪtjuːd]<w>striking physical beauty, especially of a person's appearance<d>loveliness, attractiveness, comeliness, beauty<t>
 eldritch [ˈɛldrɪtʃ]<w>strange and frightening in an otherworldly, ghostly way<d>eerie, uncanny, spooky, sinister<t>
 flummox [ˈflʌməks]<w>to confuse or bewilder someone thoroughly<d>baffle, perplex, confound, stump<t>
@@ -165,7 +165,7 @@ uncouth [ʌnˈkuːθ]<w>lacking grace, refinement, or good manners<d>coarse, cru
 gauche [ɡəʊʃ]<w>awkward, tactless, and lacking social polish<d>clumsy, graceless, maladroit, inept<t>
 obtuse [əbˈtjuːs]<w>annoyingly slow to understand; mentally dull or insensitive<d>slow, dense, dim, thick<t>
 fatuous [ˈfætjʊəs]<w>silly, smug, and pointless in a self-satisfied way<d>inane, foolish, vacuous, mindless<t>
-asinine [ˈæsɪnaɪn]<w>extremely foolish or stupid<d>idiotic, moronic, brainless, half-witted<t>
+asinine [ˈæsɪnaɪn]<w>extremely foolish or stupid<d>idiotic, brainless, senseless, daft<t>
 puerile [ˈpjʊəraɪl]<w>childishly silly and immature<d>juvenile, infantile, babyish, sophomoric<t>
 chicanery [ʃɪˈkeɪnəri]<w>clever trickery and deception used to achieve one's ends<d>trickery, subterfuge, deceit, skulduggery<t>
 skulduggery [skʌlˈdʌɡəri]<w>underhanded, dishonest, or sneaky behaviour<d>trickery, double-dealing, intrigue, chicanery<t>
@@ -192,7 +192,7 @@ raze [reɪz]<w>to tear down or destroy a building or settlement completely<d>dem
 balderdash [ˈbɔːldədæʃ]<w>senseless, foolish talk or writing; utter nonsense<d>rubbish, drivel, twaddle, claptrap<t>
 kerfuffle [kəˈfʌfəl]<w>a commotion or fuss, especially one caused by conflicting views<d>fuss, to-do, commotion, hullabaloo<t>
 gumption [ˈɡʌmpʃən]<w>shrewd, resourceful initiative and the drive to act<d>initiative, enterprise, nerve, get-up-and-go<t>
-magnanimous [maɡˈnænɪməs]<w>generous and forgiving, especially toward a rival or someone less powerful<d>generous, big-hearted, charitable, noble<t>
+magnanimous [mæɡˈnænɪməs]<w>generous and forgiving, especially toward a rival or someone less powerful<d>generous, big-hearted, charitable, noble<t>
 munificent [mjuːˈnɪfɪsənt]<w>extremely generous in giving<d>lavish, openhanded, bountiful, liberal<t>
 beneficent [bɪˈnɛfɪsənt]<w>actively kind and doing good for others<d>kindly, charitable, benign, philanthropic<t>
 avuncular [əˈvʌŋkjʊlə]<w>kind, genial, and tolerant, in the manner of a fond older relative<d>kindly, genial, fatherly, warm<t>
@@ -278,9 +278,9 @@ philistine [ˈfɪlɪstaɪn]<w>indifferent or hostile to culture and the arts<d>u
 fulsome [ˈfʊlsəm]<w>excessive and cloying to the point of seeming insincere, especially of praise<d>excessive, effusive, gushing, overdone<t>
 florid [ˈflɒrɪd]<w>elaborately and excessively ornate in style; flowery<d>ornate, flowery, overwrought, elaborate<t>
 declamatory [dɪˈklæmətəri]<w>given to vehement, rhetorical, or theatrical speech<d>rhetorical, bombastic, oratorical, ranting<t>
-magniloquent [maɡˈnɪləkwənt]<w>speaking in a lofty, grand, and pompous style<d>grandiose, bombastic, highfalutin, pompous<t>
+magniloquent [mæɡˈnɪləkwənt]<w>speaking in a lofty, grand, and pompous style<d>grandiose, bombastic, highfalutin, pompous<t>
 orotund [ˈɒrətʌnd]<w>full, round, and imposing in sound, or pompous in style<d>sonorous, resonant, pompous, grandiose<t>
-sententious [sɛnˈtɛnʃəs]<w>given to pompous moralizing in short, weighty phrases<d>moralizing, preachy, self-righteous, pious<t>
+sententious [sɛnˈtɛnʃəs]<w>given to pompous moralising in short, weighty phrases<d>moralising, preachy, self-righteous, pious<t>
 gnomic [ˈnəʊmɪk]<w>expressed in brief, mysterious, or wise-sounding phrases<d>cryptic, enigmatic, oracular, terse<t>
 oracular [ɒˈrækjʊlə]<w>speaking mysteriously, prophetically, or with weighty authority<d>prophetic, cryptic, enigmatic, sibylline<t>
 brusque [bruːsk]<w>abrupt, blunt, and curt to the point of rudeness<d>abrupt, curt, short, gruff<t>
@@ -308,7 +308,7 @@ droll [drəʊl]<w>amusing in a quaint, odd, or wryly humorous way<d>quirky, comi
 impish [ˈɪmpɪʃ]<w>playfully and harmlessly mischievous<d>mischievous, puckish, roguish, naughty<t>
 puckish [ˈpʌkɪʃ]<w>playful and impishly mischievous<d>impish, mischievous, roguish, elfish<t>
 enraptured [ɪnˈræptʃəd]<w>filled with intense delight and overwhelming joy<d>entranced, enthralled, delighted, captivated<t>
-enthralled [ɪnˈθrɔːld]<w>captivated and held spellbound by something fascinating<d>captivated, gripped, rapt, mesmerized<t>
+enthralled [ɪnˈθrɔːld]<w>captivated and held spellbound by something fascinating<d>captivated, gripped, rapt, mesmerised<t>
 complacent [kəmˈpleɪsənt]<w>smugly self-satisfied and unaware of possible dangers<d>smug, self-satisfied, untroubled, contented<t>
 trepidatious [ˌtrɛpɪˈdeɪʃəs]<w>feeling nervous, fearful, or full of apprehension<d>nervous, anxious, fearful, jittery<t>
 nervy [ˈnɜːvi]<w>easily agitated and on edge; tense and anxious<d>jumpy, edgy, jittery, tense<t>
@@ -345,7 +345,7 @@ russet [ˈrʌsɪt]<w>of a reddish-brown colour<d>reddish-brown, chestnut, auburn
 flaxen [ˈflæksən]<w>of a pale yellow colour, especially of hair<d>pale gold, blond, straw-coloured, fair<t>
 ashen [ˈæʃən]<w>drained of colour from shock, fear, or illness; grey and pale<d>pallid, grey, wan, colourless<t>
 leaden [ˈlɛdən]<w>dull greyish in colour, or oppressively heavy and lifeless<d>grey, dull, heavy, lifeless<t>
-swarthy [ˈswɔːði]<w>having a dark complexion or skin<d>dark-skinned, dusky, tanned, olive<t>
+swarthy [ˈswɔːði]<w>having a dark or weathered complexion (dated; may give offence when used of a person's ethnicity)<d>tanned, olive, weather-beaten, sunburnt<t>
 dusky [ˈdʌski]<w>darkish in colour, or dim with the failing light of evening<d>shadowy, dim, shaded, twilit<t>
 sallow [ˈsæləʊ]<w>of an unhealthy yellowish or pale brown colour<d>pale, pasty, jaundiced, washed-out<t>
 waxen [ˈwæksən]<w>pale, smooth, and lifeless-looking<d>pale, pallid, wan, colourless<t>
@@ -356,11 +356,11 @@ reverberant [rɪˈvɜːbərənt]<w>tending to echo and resound<d>echoing, resoun
 clamorous [ˈklæmərəs]<w>loud, insistent, and full of confused noise<d>noisy, vociferous, strident, uproarious<t>
 tumultuous [tjuːˈmʌltjʊəs]<w>loud, excited, and disorderly; full of commotion<d>turbulent, riotous, boisterous, stormy<t>
 vociferous [vəˈsɪfərəs]<w>loud, forceful, and insistent in expressing opinions<d>strident, clamorous, outspoken, emphatic<t>
-uproarious [ʌpˈrɔːrɪəs]<w>characterized by loud noise, commotion, or laughter<d>boisterous, rowdy, riotous, raucous<t>
-sibilant [ˈsɪbɪlənt]<w>making or characterized by a soft hissing sound<d>hissing, whispering, susurrant, whistling<t>
+uproarious [ʌpˈrɔːrɪəs]<w>characterised by loud noise, commotion, or laughter<d>boisterous, rowdy, riotous, raucous<t>
+sibilant [ˈsɪbɪlənt]<w>making or characterised by a soft hissing sound<d>hissing, whispering, susurrant, whistling<t>
 murmurous [ˈmɜːmərəs]<w>full of low, soft, continuous sounds<d>humming, droning, whispering, rustling<t>
 quavering [ˈkweɪvərɪŋ]<w>(of a voice or sound) trembling, often from emotion or age<d>shaking, wavering, faltering, unsteady<t>
-warbling [ˈwɔːblɪŋ]<w>singing or sounding with a gentle trilling, melodious quality<d>trilling, chirping, caroling, lilting<t>
+warbling [ˈwɔːblɪŋ]<w>singing or sounding with a gentle trilling, melodious quality<d>trilling, chirping, carolling, lilting<t>
 caterwauling [ˈkætəwɔːlɪŋ]<w>making a shrill, harsh, wailing cry like a distressed cat<d>yowling, screeching, wailing, howling<t>
 keening [ˈkiːnɪŋ]<w>wailing in grief, especially in a high, mournful tone<d>wailing, lamenting, moaning, crying<t>
 guttural [ˈɡʌtərəl]<w>produced harshly in the throat; rough and rasping<d>throaty, harsh, gravelly, rasping<t>
@@ -369,7 +369,7 @@ lilting [ˈlɪltɪŋ]<w>having a pleasant, gentle rise and fall in sound or rhyt
 clangorous [ˈklæŋɡərəs]<w>full of loud, resounding, metallic ringing<d>clanging, jangling, resounding, deafening<t>
 sashay [ˈsæʃeɪ]<w>to walk or move in an ostentatious, gliding, confident manner<d>strut, glide, parade, swish<t>
 prance [prɑːns]<w>to move with high, springy, showy steps<d>strut, cavort, swagger, bound<t>
-mince [mɪns]<w>to walk with short, dainty, affected steps<d>trip, sashay, tiptoe, prink<t>
+mince [mɪns]<w>to walk with short, dainty, affected steps (often used mockingly)<d>trip, sashay, tiptoe, flounce<t>
 flounce [flaʊns]<w>to move with exaggerated, attention-seeking motions, often in annoyance<d>storm, bounce, sweep, swish<t>
 totter [ˈtɒtə]<w>to move or stand unsteadily, as if about to fall<d>stagger, wobble, sway, teeter<t>
 teeter [ˈtiːtə]<w>to move or balance unsteadily on the verge of falling<d>wobble, totter, sway, waver<t>
@@ -387,7 +387,7 @@ profusion [prəˈfjuːʒən]<w>a very large or plentiful quantity<d>abundance, w
 cornucopia [ˌkɔːnjʊˈkəʊpɪə]<w>an abundant, overflowing supply of good things<d>abundance, wealth, plenty, bounty<t>
 superfluity [ˌsuːpəˈfluːɪti]<w>an excessive amount beyond what is needed or wanted<d>surplus, excess, glut, overabundance<t>
 plenitude [ˈplɛnɪtjuːd]<w>an abundance or full, complete supply of something<d>abundance, profusion, wealth, fullness<t>
-myriad [ˈmɪrɪəd]<w>an extremely large, countless number of things<d>countless, innumerable, multitudinous, numberless<t>
+myriad [ˈmɪrɪəd]<w>countless or extremely great in number<d>countless, innumerable, multitudinous, numberless<t>
 welter [ˈwɛltə]<w>a large, confused, or disordered mass or jumble<d>jumble, tangle, profusion, mass<t>
 exiguous [ɪɡˈzɪɡjʊəs]<w>very small in amount; scanty and meagre<d>meagre, scant, sparse, paltry<t>
 paltry [ˈpɔːltri]<w>ridiculously or insultingly small in amount or worth<d>meagre, trifling, measly, derisory<t>
@@ -447,11 +447,11 @@ reprove [rɪˈpruːv]<w>to gently but firmly express disapproval of someone<d>ad
 chasten [ˈtʃeɪsən]<w>to subdue or humble, especially through reproof or punishment<d>humble, subdue, discipline, rebuke<t>
 chastise [tʃæˈstaɪz]<w>to rebuke or punish severely<d>scold, reprimand, censure, discipline<t>
 censure [ˈsɛnʃə]<w>to express formal, severe disapproval of someone or something<d>condemn, reproach, denounce, rebuke<t>
-lambaste [læmˈbeɪst]<w>to criticize harshly and at length<d>berate, castigate, excoriate, flay<t>
+lambaste [læmˈbeɪst]<w>to criticise harshly and at length<d>berate, castigate, excoriate, flay<t>
 pillory [ˈpɪləri]<w>to hold up to public ridicule, scorn, or abuse<d>ridicule, mock, denounce, deride<t>
-lampoon [læmˈpuːn]<w>to mock or ridicule someone with biting satire<d>satirize, parody, mock, caricature<t>
-flay [fleɪ]<w>to criticize or attack with savage harshness<d>excoriate, lambaste, savage, lash<t>
-decry [dɪˈkraɪ]<w>to publicly denounce or express strong disapproval of<d>condemn, denounce, disparage, criticize<t>
+lampoon [læmˈpuːn]<w>to mock or ridicule someone with biting satire<d>satirise, parody, mock, caricature<t>
+flay [fleɪ]<w>to criticise or attack with savage harshness<d>excoriate, lambaste, savage, lash<t>
+decry [dɪˈkraɪ]<w>to publicly denounce or express strong disapproval of<d>condemn, denounce, disparage, criticise<t>
 deride [dɪˈraɪd]<w>to express contempt for; to mock and ridicule<d>mock, ridicule, scorn, taunt<t>
 gibe [dʒaɪb]<w>to make taunting, mocking, or sarcastic remarks<d>taunt, jeer, mock, sneer<t>
 goad [ɡəʊd]<w>to provoke or prod someone into action, often through irritation<d>provoke, spur, incite, prod<t>
@@ -476,7 +476,7 @@ desecrate [ˈdɛsɪkreɪt]<w>to violate or treat the sacredness of something wit
 profane [prəˈfeɪn]<w>to treat something sacred with irreverence or disrespect<d>desecrate, violate, defile, debase<t>
 adulterate [əˈdʌltəreɪt]<w>to make something poorer in quality by adding inferior substances<d>dilute, contaminate, debase, water down<t>
 debase [dɪˈbeɪs]<w>to lower the quality, value, or dignity of something<d>degrade, cheapen, devalue, corrupt<t>
-subvert [səbˈvɜːt]<w>to undermine the power or authority of an established system<d>undermine, sabotage, destabilize, overturn<t>
+subvert [səbˈvɜːt]<w>to undermine the power or authority of an established system<d>undermine, sabotage, destabilise, overturn<t>
 scupper [ˈskʌpə]<w>to thwart, ruin, or put an end to a plan or hope<d>wreck, thwart, foil, sabotage<t>
 scotch [skɒtʃ]<w>to decisively put an end to or suppress something<d>quash, squash, stamp out, halt<t>
 quash [kwɒʃ]<w>to suppress or forcibly put an end to something<d>suppress, crush, quell, squash<t>
@@ -507,7 +507,7 @@ abet [əˈbɛt]<w>to encourage or assist someone, especially in wrongdoing<d>ass
 expedite [ˈɛkspɪdaɪt]<w>to make a process happen more quickly; to speed up<d>accelerate, hasten, hurry, advance<t>
 foment [fəˈmɛnt]<w>to instigate or stir up trouble, discontent, or rebellion<d>incite, provoke, stir up, agitate<t>
 kindle [ˈkɪndəl]<w>to arouse or inspire an emotion, interest, or situation<d>arouse, spark, ignite, stir<t>
-galvanize [ˈɡælvənaɪz]<w>to shock or rouse someone into sudden, decisive action<d>spur, stir, rouse, electrify<t>
+galvanise [ˈɡælvənaɪz]<w>to shock or rouse someone into sudden, decisive action<d>spur, stir, rouse, electrify<t>
 impel [ɪmˈpɛl]<w>to drive, force, or urge someone to act<d>drive, compel, push, prompt<t>
 precipitate [prɪˈsɪpɪteɪt]<w>to cause something to happen suddenly or prematurely<d>trigger, hasten, provoke, bring on<t>
 engender [ɪnˈdʒɛndə]<w>to give rise to or bring about a feeling, situation, or condition<d>produce, create, generate, foster<t>
@@ -538,7 +538,7 @@ hiatus [haɪˈeɪtəs]<w>a pause or gap in continuity; a temporary break<d>break
 respite [ˈrɛspaɪt]<w>a short period of rest or relief from something difficult<d>break, rest, breather, lull<t>
 interregnum [ˌɪntəˈrɛɡnəm]<w>a pause or gap between two periods of authority or activity<d>interlude, interval, hiatus, gap<t>
 bucolic [bjuːˈkɒlɪk]<w>relating to the pleasant aspects of the countryside and rural life<d>pastoral, rural, rustic, idyllic<t>
-pastoral [ˈpɑːstərəl]<w>portraying or relating to country life in an idealized way<d>rural, rustic, bucolic, idyllic<t>
+pastoral [ˈpɑːstərəl]<w>portraying or relating to country life in an idealised way<d>rural, rustic, bucolic, idyllic<t>
 sylvan [ˈsɪlvən]<w>relating to or characteristic of woods and forests<d>wooded, forested, leafy, woodland<t>
 arcadian [ɑːˈkeɪdɪən]<w>idyllically simple, peaceful, and rural<d>idyllic, pastoral, rustic, unspoilt<t>
 bosky [ˈbɒski]<w>covered with trees, bushes, or undergrowth; wooded<d>wooded, leafy, shady, forested<t>
@@ -553,7 +553,7 @@ undulating [ˈʌndjʊleɪtɪŋ]<w>having a gently rising and falling, wavelike f
 serpentine [ˈsɜːpəntaɪn]<w>winding and twisting like a snake<d>winding, sinuous, meandering, twisting<t>
 roiling [ˈrɔɪlɪŋ]<w>moving in a turbulent, churning, agitated manner<d>churning, seething, swirling, turbulent<t>
 tempestuous [tɛmˈpɛstjʊəs]<w>stormy, turbulent, and full of violent commotion<d>stormy, turbulent, wild, volatile<t>
-blustery [ˈblʌstəri]<w>characterized by strong, gusty winds<d>windy, gusty, squally, stormy<t>
+blustery [ˈblʌstəri]<w>characterised by strong, gusty winds<d>windy, gusty, squally, stormy<t>
 balmy [ˈbɑːmi]<w>(of weather) pleasantly warm, mild, and soothing<d>mild, warm, gentle, temperate<t>
 clement [ˈklɛmənt]<w>(of weather) mild, pleasant, and merciful<d>mild, fair, temperate, gentle<t>
 sultry [ˈsʌltri]<w>hot, humid, and oppressively still<d>muggy, humid, sweltering, close<t>
@@ -575,7 +575,7 @@ astringent [əˈstrɪndʒənt]<w>sharp, harsh, or puckering in taste; severe in 
 cloying [ˈklɔɪɪŋ]<w>excessively sweet, rich, or sentimental to the point of distaste<d>sickly, saccharine, syrupy, mawkish<t>
 saccharine [ˈsækəriːn]<w>excessively sweet or sentimental in a cloying way<d>sugary, sickly, syrupy, mawkish<t>
 luscious [ˈlʌʃəs]<w>richly sweet, juicy, and delicious to taste<d>delicious, succulent, mouth-watering, lush<t>
-toothsome [ˈtuːθsəm]<w>pleasing to the taste; appetizing and delicious<d>tasty, delicious, appetizing, palatable<t>
+toothsome [ˈtuːθsəm]<w>pleasing to the taste; appetising and delicious<d>tasty, delicious, appetising, palatable<t>
 ambrosial [æmˈbrəʊzɪəl]<w>exceptionally pleasing to taste or smell; divinely delicious<d>delicious, heavenly, fragrant, succulent<t>
 downy [ˈdaʊni]<w>covered with or resembling soft, fine, fluffy hair or feathers<d>fluffy, soft, fuzzy, velvety<t>
 pliant [ˈplaɪənt]<w>easily bent or flexible; readily adaptable or yielding<d>supple, flexible, pliable, springy<t>
@@ -637,7 +637,7 @@ verve [vɜːv]<w>energy, enthusiasm, and spirited liveliness<d>vigour, vitality,
 moxie [ˈmɒksi]<w>courage, determination, and spirited nerve<d>nerve, pluck, grit, spirit<t>
 mettle [ˈmɛtəl]<w>a person's courage, spirit, and ability to cope with difficulties<d>courage, spirit, fortitude, grit<t>
 pluck [plʌk]<w>spirited courage and determination in the face of difficulty<d>nerve, mettle, grit, bravery<t>
-shilly-shally [ˈʃɪlɪʃæli]<w>to be indecisive and hesitate over a decision<d>dither, vacillate, waver, dawdle<t>
+shilly-shally [ˈʃɪlɪʃæli]<w>to be indecisive and hesitate over a decision<d>dither, vacillate, waver, hum and haw<t>
 pussyfoot [ˈpʊsɪfʊt]<w>to act cautiously, evasively, or noncommittally<d>equivocate, hedge, tiptoe, prevaricate<t>
 canoodle [kəˈnuːdəl]<w>to kiss and cuddle affectionately<d>cuddle, embrace, snuggle, nuzzle<t>
 mooch [muːtʃ]<w>to loiter idly or obtain things by scrounging<d>loaf, loiter, scrounge, sponge<t>
@@ -726,18 +726,18 @@ gainsay [ɡeɪnˈseɪ]<w>to deny, contradict, or speak against something<d>contr
 refute [rɪˈfjuːt]<w>to prove a statement or argument to be wrong<d>disprove, rebut, discredit, debunk<t>
 rebut [rɪˈbʌt]<w>to argue against and try to disprove a claim or accusation<d>refute, counter, contradict, dispute<t>
 impugn [ɪmˈpjuːn]<w>to challenge or call into question the truth or integrity of something<d>challenge, dispute, question, attack<t>
-discern [dɪˈsɜːn]<w>to perceive, recognize, or distinguish something with effort<d>perceive, detect, make out, distinguish<t>
+discern [dɪˈsɜːn]<w>to perceive, recognise, or distinguish something with effort<d>perceive, detect, make out, distinguish<t>
 descry [dɪˈskraɪ]<w>to catch sight of something distant or hard to see<d>spot, glimpse, espy, make out<t>
-scrutinize [ˈskruːtɪnaɪz]<w>to examine something closely, critically, and in detail<d>examine, inspect, study, pore over<t>
-peruse [pəˈruːz]<w>to read or examine something thoroughly and carefully<d>study, read, scan, scrutinize<t>
+scrutinise [ˈskruːtɪnaɪz]<w>to examine something closely, critically, and in detail<d>examine, inspect, study, pore over<t>
+peruse [pəˈruːz]<w>to read or examine something thoroughly and carefully<d>study, read, scan, scrutinise<t>
 appraise [əˈpreɪz]<w>to assess the value, quality, or nature of something<d>assess, evaluate, gauge, judge<t>
 gauge [ɡeɪdʒ]<w>to estimate, judge, or measure something<d>estimate, assess, judge, measure<t>
 fathom [ˈfæðəm]<w>to understand something deeply after careful thought<d>comprehend, grasp, understand, work out<t>
 ruminate [ˈruːmɪneɪt]<w>to think over something repeatedly and thoughtfully<d>ponder, mull over, contemplate, brood<t>
 mull [mʌl]<w>to think over and consider something at length<d>ponder, weigh, contemplate, deliberate<t>
 muse [mjuːz]<w>to reflect or ponder dreamily and thoughtfully<d>ponder, reflect, meditate, contemplate<t>
-brood [bruːd]<w>to dwell moodily and persistently on a worry or grievance<d>mope, fret, agonize, dwell<t>
-woolgather [ˈwʊlɡæðə]<w>to indulge in aimless daydreaming or absent-minded fancy<d>daydream, muse, fantasize, drift<t>
+brood [bruːd]<w>to dwell moodily and persistently on a worry or grievance<d>mope, fret, agonise, dwell<t>
+woolgather [ˈwʊlɡæðə]<w>to indulge in aimless daydreaming or absent-minded fancy<d>daydream, muse, fantasise, drift<t>
 reminisce [ˌrɛmɪˈnɪs]<w>to recall and dwell fondly on past experiences<d>recollect, remember, look back, recall<t>
 winnow [ˈwɪnəʊ]<w>to sift through in order to separate the valuable from the worthless<d>sift, sort, filter, separate<t>
 burgeon [ˈbɜːdʒən]<w>to grow or flourish rapidly and abundantly<d>flourish, thrive, expand, mushroom<t>

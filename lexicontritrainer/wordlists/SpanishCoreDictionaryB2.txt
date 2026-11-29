@@ -3,9 +3,11 @@
 # Sin <r> = la palabra es su propia raíz.
 # [m] [f] = género, solo cuando NO se deduce de la terminación
 #   (se dan por sabidos: -o = m, -a / -ción / -sión / -dad / -tad / -tud = f).
+#   [m pl] [f pl] = sustantivo que se usa en plural.
 # [de] [a] [con] = preposición que rige el verbo.
 # Los cognados transparentes (información, importante, decidir...) se omiten como
 # entradas, pero pueden usarse en las definiciones.
+# Es el español de España (vosotros, ordenador, coche, piso, nevera...).
 # Orden: primero la clase de palabra (verbos, adjetivos, sustantivos, otras),
 # dentro de cada clase por grupos lógicos, y dentro de cada grupo por utilidad.
 
@@ -16,7 +18,7 @@
 # --- Ser, estar, tener: existencia, estado y posesión ---
 ser<w>tener tal o cual cualidad de manera duradera<d>to be<t>
 ser [de]<w>haber nacido en tal lugar o estar hecho de tal materia<d>to be from, to be made of<t>
-estar<w>tener tal o cual estado que puede cambiar<d>to be (state)<t>
+estar<w>encontrarse de tal o cual manera que puede cambiar<d>to be (state)<t>
 estar [en]<w>encontrarse en tal o cual lugar<d>to be (located)<t>
 haber [hay]<w>existir algo en un lugar<d>there to be<t>
 tener<w>contar con algo como propio o llevarlo consigo<d>to have<t>
@@ -68,19 +70,16 @@ merecer<w>tener derecho a algo bueno o malo por lo que se ha hecho<d>to deserve<
 evitar<w>hacer lo posible para que algo no pase<d>to avoid<t>
 impedir<w>hacer que algo no se pueda llevar a cabo<d>to prevent, to stop<t>
 dejar<w>dar permiso a alguien para algo<d>to let, to allow<t>
-esforzarse [en] [por]<w>fuerza<r>poner mucha fuerza del cuerpo o de la mente en algo<d>to make an effort<t>
+esforzarse [en] [por]<w>fuerza<r>poner todo lo que uno puede, con el cuerpo o con la mente, en algo<d>to make an effort<t>
 rendirse<w>dejar de luchar y darse por vencido<d>to give up, to surrender<t>
 cumplir<w>hacer lo que se debe o lo que se ha dicho<d>to fulfil, to keep (a promise)<t>
 
 # --- Movimiento ---
 perder<w>llegar tarde y no poder subir a un vehículo<d>to miss<t>
 hundirse<w>irse hacia abajo dentro de algo blando o del agua<d>to sink, to give way<t>
-caída<w>caer<r>golpe que se da uno al llegar al suelo sin querer<d>fall<t>
 pasar<w>llegar a ser cierto un hecho<d>to happen<t>
 pasar<w>ir de un lugar a otro por delante o a través de algo<d>to pass, to go by<t>
 perderse<w>perder<r>no saber dónde se está ni por dónde ir<d>to get lost<t>
-vuelta<w>volver<r>giro completo de algo sobre sí mismo<d>turn, lap<t>
-paso<w>pasar<r>cada uno de los movimientos que se hacen al andar<d>step<t>
 ir [a]<w>moverse hacia otro lugar<d>to go<t>
 ir [a + inf]<w>hacer algo dentro de poco tiempo<d>to be going to<t>
 irse [de]<w>ir<r>dejar el lugar donde uno está<d>to leave, to go away<t>
@@ -113,24 +112,22 @@ volar<w>moverse por el aire<d>to fly<t>
 nadar<w>moverse por dentro del agua sin tocar el suelo<d>to swim<t>
 saltar<w>levantar el cuerpo del suelo con fuerza<d>to jump<t>
 huir [de]<w>irse deprisa de un lugar por miedo<d>to flee, to run away<t>
-perseguir<w>seguir<r>ir detrás de alguien para cogerlo<d>to chase<t>
+perseguir<w>seguir<r>ir detrás de alguien para alcanzarlo<d>to chase<t>
 alcanzar<w>llegar hasta algo que estaba lejos o alto<d>to reach, to catch up with<t>
 quedarse [en]<w>quedar<r>no irse de un lugar<d>to stay<t>
 
-# --- Las manos: coger, poner, mover cosas ---
+# --- Las manos: tomar, poner, mover cosas ---
 rodear<w>estar o ponerse alrededor de algo<d>to surround<t>
 añadir<w>poner algo más a lo que ya hay<d>to add<t>
 apoyar<w>poner algo sobre otra cosa para que no caiga<d>to lean, to rest on<t>
-tapa<w>tapar<r>pieza que cierra una caja por arriba<d>lid, top<t>
-búsqueda<w>buscar<r>lo que se hace para dar con algo o alguien<d>search<t>
 poner<w>hacer que algo pase a estar en tal lugar<d>to put<t>
 quitar<w>hacer que algo deje de estar donde estaba<d>to take away, to remove<t>
 sacar<w>hacer que algo salga de donde estaba<d>to take out<t>
 sacar<w>conseguir una nota o un papel tras una prueba<d>to get (a mark, a ticket)<t>
 meter [en]<w>hacer que algo entre en un espacio cerrado<d>to put in<t>
 dar<w>hacer que algo pase a manos de otro<d>to give<t>
-tomar<w>coger algo y pasarlo a uno mismo o a su cuerpo<d>to take<t>
-coger<w>tomar algo con la mano<d>to take, to pick up, to catch<t>
+tomar<w>poner algo en la mano y pasarlo a uno mismo o a su cuerpo<d>to take<t>
+coger<w>tomar algo con la mano (en gran parte de América tiene un sentido feo; allí se usa tomar)<d>to take, to pick up, to catch<t>
 dejar<w>poner algo en un lugar y no llevarlo consigo<d>to leave<t>
 llevar<w>tomar algo consigo de un lugar a otro<d>to take, to carry<t>
 traer<w>tomar algo y ponerlo donde está quien habla<d>to bring<t>
@@ -147,8 +144,8 @@ tirar<w>echar algo con fuerza por el aire<d>to throw<t>
 tirar [de]<w>hacer fuerza para traer algo hacia uno<d>to pull<t>
 empujar<w>hacer fuerza sobre algo para moverlo hacia delante<d>to push<t>
 apretar<w>hacer fuerza sobre algo con la mano o el cuerpo<d>to press, to squeeze<t>
-soltar<w>dejar de tener algo cogido<d>to let go, to release<t>
-sujetar<w>tener algo cogido para que no se mueva ni caiga<d>to hold, to fasten<t>
+soltar<w>dejar de tener algo sujeto<d>to let go, to release<t>
+sujetar<w>tener algo en la mano o apretado para que no se mueva ni caiga<d>to hold, to fasten<t>
 atar<w>unir dos cosas con una cuerda<d>to tie<t>
 doblar<w>hacer que algo deje de estar derecho<d>to bend, to fold<t>
 torcer<w>doblar algo dando vueltas sobre sí mismo<d>to twist<t>
@@ -174,14 +171,11 @@ borrar<w>hacer que algo escrito o guardado deje de verse<d>to erase, to delete<t
 # --- Limpiar, lavar, mojar ---
 lavar<w>quitar la suciedad con agua<d>to wash<t>
 limpiar<w>limpio<r>quitar de algo lo que lo ensucia<d>to clean<t>
-ensuciar<w>sucio<r>dejar algo sucio<d>to make dirty<t>
+ensuciar<w>sucio<r>poner sobre algo lo que hay que quitar con agua<d>to make dirty<t>
 secar<w>seco<r>quitar el agua de algo<d>to dry<t>
 mojar<w>poner agua sobre algo<d>to wet<t>
 
 # --- Los sentidos ---
-sonido<w>sonar<r>lo que llega a los oídos<d>sound<t>
-olor<w>oler<r>lo que las cosas dejan en el aire y llega a la nariz<d>smell<t>
-ruido<w>sonido fuerte que molesta<d>noise<t>
 ver<w>tomar con los ojos la imagen de algo<d>to see<t>
 mirar<w>poner los ojos en algo con atención<d>to look at, to watch<t>
 oír<w>tomar con los oídos lo que suena<d>to hear<t>
@@ -191,7 +185,7 @@ sonar<w>producir algo que se pueda oír<d>to sound, to ring<t>
 sentir<w>tener una sensación en el cuerpo o en el ánimo<d>to feel<t>
 probar<w>tomar un poco de comida para ver a qué sabe<d>to taste<t>
 saber [a]<w>dejar tal o cual sabor en la lengua<d>to taste of<t>
-saborear<w>sabor<r>tomar poco a poco el sabor de algo<d>to savour<t>
+saborear<w>sabor<r>comer o beber algo poco a poco para disfrutar de lo que deja en la lengua<d>to savour<t>
 
 # --- La mente: saber, pensar, recordar ---
 saber<w>tener algo en la mente como cierto<d>to know<t>
@@ -219,7 +213,6 @@ soñar [con]<w>sueño<r>tener imágenes en la mente mientras se duerme<d>to drea
 # --- Sentimientos ---
 animar [a]<w>ánimo<r>dar fuerzas a alguien para que haga algo<d>to encourage<t>
 enfadar<w>hacer que alguien pierda la calma por algo que le parece mal<d>to make angry<t>
-cuidado<w>cuidar<r>atención que se pone para que no pase nada malo<d>care, caution<t>
 gustar<w>hacer que alguien sienta atracción por algo<d>to like<t>
 agradar<w>producir en alguien una sensación buena<d>to please<t>
 querer [a]<w>sentir cariño por alguien<d>to love<t>
@@ -246,7 +239,6 @@ sentir<w>tener pena por algo malo que ha pasado<d>to be sorry<t>
 esperar<w>creer que algo bueno va a pasar<d>to hope, to expect<t>
 
 # --- Hablar y comunicar ---
-adiós<w>lo que se dice al despedirse<d>goodbye<t>
 callar<w>no decir nada<d>to keep quiet<t>
 callarse<w>callar<r>dejar de hablar<d>to be quiet, to shut up<t>
 acordar<w>decidir algo junto con otra persona<d>to agree on, to arrange<t>
@@ -262,7 +254,6 @@ llamarse<w>llamar<r>tener tal nombre<d>to be called<t>
 gritar<w>hablar muy alto para que se oiga de lejos<d>to shout<t>
 charlar [con]<w>hablar por gusto de cosas de poco peso<d>to chat<t>
 saludar<w>decir o hacer algo al ver a alguien que se conoce<d>to greet<t>
-gracias<w>palabra que se dice a quien ha hecho algo bueno por uno<d>thank you<t>
 agradecer<w>gracias<r>decir a alguien que se valora lo que ha hecho por uno<d>to thank<t>
 disculpar<w>culpa<r>no tener en cuenta la falta de alguien<d>to excuse, to forgive<t>
 disculparse [por]<w>culpa<r>decir a alguien que uno siente lo que ha hecho mal<d>to apologise<t>
@@ -288,11 +279,6 @@ tener razón<w>razón<r>decir lo que es cierto<d>to be right<t>
 salir [con]<w>verse dos personas por amor<d>to date, to go out with<t>
 tratar [a]<w>obrar con alguien de tal o cual manera<d>to treat<t>
 apoyar<w>estar de parte de alguien y darle fuerzas<d>to support, to back<t>
-abrazo<w>abrazar<r>gesto de rodear a alguien con los brazos<d>hug<t>
-beso<w>besar<r>toque con los labios como muestra de cariño<d>kiss<t>
-regalo<w>regalar<r>lo que se da a alguien sin pedir nada a cambio<d>present, gift<t>
-respeto<w>trato bueno que se da a quien se tiene por encima o igual<d>respect<t>
-amistad<w>amigo<r>relación de cariño y confianza entre personas que no son de la misma familia<d>friendship<t>
 echar<w>hacer que algo caiga o entre en un lugar<d>to throw, to pour, to put in<t>
 echar<w>hacer que alguien salga de un lugar contra su gusto<d>to throw out, to kick out<t>
 ayudar [a]<w>hacer algo para que a otra persona le resulte más fácil<d>to help<t>
@@ -318,7 +304,7 @@ despedirse [de]<w>despedir<r>decir adiós antes de irse<d>to say goodbye<t>
 conocer<w>ver y tratar a alguien por primera vez<d>to meet<t>
 llevarse [con]<w>llevar<r>tener buen o mal trato con alguien<d>to get on with<t>
 caer bien<w>caer<r>agradar una persona a otra<d>to like (a person)<t>
-enamorarse [de]<w>amor<r>empezar a sentir amor por alguien<d>to fall in love<t>
+enamorarse [de]<w>amor<r>empezar a sentir un cariño muy fuerte por alguien<d>to fall in love<t>
 pelearse [con]<w>luchar con alguien con palabras o con las manos<d>to fight, to quarrel<t>
 regañar<w>decir a alguien con enfado que ha obrado mal<d>to tell off<t>
 jurar<w>decir que algo es cierto poniendo por delante lo que uno más quiere<d>to swear<t>
@@ -328,8 +314,6 @@ salir<w>acabar algo de tal o cual manera<d>to turn out<t>
 tocar [a]<w>llegarle a alguien la vez de hacer algo<d>to be one's turn<t>
 curar<w>hacer que alguien recobre la salud<d>to cure, to heal<t>
 pasar<w>vivir un tiempo de tal o cual manera<d>to spend (time)<t>
-descanso<w>descansar<r>tiempo en que uno para para volver a tener fuerzas<d>rest, break<t>
-espera<w>esperar<r>tiempo que pasa hasta que algo llega<d>wait<t>
 esperar<w>quedarse en un lugar hasta que algo llegue o pase<d>to wait<t>
 empezar [a]<w>dar el primer paso de algo<d>to start, to begin<t>
 acabar [con]<w>hacer que algo llegue a su fin<d>to finish, to end<t>
@@ -345,7 +329,7 @@ crecer<w>hacerse más grande con el paso del tiempo<d>to grow<t>
 aumentar<w>hacer que algo sea mayor en número o en tamaño<d>to increase, to rise<t>
 desarrollar<w>hacer que algo crezca y llegue a ser mayor y mejor<d>to develop<t>
 mejorar<w>mejor<r>hacer que algo pase a estar bien o casi bien<d>to improve<t>
-empeorar<w>peor<r>hacer que algo pase a estar peor<d>to make worse<t>
+empeorar<w>peor<r>hacer que algo pase a estar más mal que antes<d>to make worse<t>
 conseguir<w>llegar a tener lo que se busca<d>to get, to achieve<t>
 fallar<w>no salir algo como se esperaba<d>to fail, to go wrong<t>
 aprobar<w>llegar a la nota necesaria en un examen<d>to pass<t>
@@ -357,7 +341,7 @@ acostumbrarse [a]<w>costumbre<r>llegar a sentir como normal algo que era nuevo<d
 destacar<w>verse mejor que todo lo que hay alrededor<d>to stand out<t>
 nacer<w>salir a la vida<d>to be born<t>
 morir<w>dejar de tener vida<d>to die<t>
-vivir<w>tener vida<d>to live<t>
+vivir<w>estar en el mundo, no estar muerto<d>to live<t>
 jubilarse<w>dejar el trabajo para siempre por la edad<d>to retire<t>
 mudarse [a]<w>irse a vivir a otra casa<d>to move house<t>
 
@@ -367,9 +351,6 @@ quedar<w>irle bien o mal una prenda a alguien<d>to suit, to fit<t>
 abrigar<w>cubrir a alguien o algo para protegerlo del frío<d>to wrap up, to keep warm<t>
 calentar<w>calor<r>hacer que algo suba de temperatura<d>to heat up, to warm up<t>
 enfriar<w>frío<r>hacer que algo baje de temperatura<d>to cool down<t>
-baile [m]<w>bailar<r>movimiento del cuerpo al ritmo de la música<d>dance<t>
-canción<w>cantar<r>obra corta de música con palabras para la voz<d>song<t>
-dibujo<w>dibujar<r>figura hecha con líneas<d>drawing<t>
 comer<w>tomar por la boca lo que da fuerzas al cuerpo<d>to eat<t>
 beber<w>tomar un líquido por la boca<d>to drink<t>
 cenar<w>tomar la comida de la noche<d>to have dinner<t>
@@ -381,7 +362,7 @@ freír<w>hacer algo en aceite muy caliente<d>to fry<t>
 moler<w>hacer polvo de algo duro<d>to grind<t>
 tragar<w>hacer que la comida pase de la boca hacia dentro<d>to swallow<t>
 dormir<w>estar sin conocimiento y con los ojos cerrados para volver a tener fuerzas<d>to sleep<t>
-dormirse<w>dormir<r>empezar a dormir<d>to fall asleep<t>
+dormirse<w>dormir<r>pasar a estar sin conocimiento y con los ojos cerrados<d>to fall asleep<t>
 despertar<w>hacer que alguien deje de dormir<d>to wake<t>
 despertarse<w>despertar<r>dejar de dormir<d>to wake up<t>
 acostar<w>poner a alguien en la cama<d>to put to bed<t>
@@ -422,10 +403,6 @@ contar [con]<w>tener a alguien o algo por seguro para lo que se quiere hacer<d>t
 despedir<w>quitar el trabajo a quien lo tenía<d>to fire, to dismiss<t>
 
 # --- Lucha, daño y ley ---
-daño<w>mal que sufre una persona o una cosa<d>harm, damage<t>
-golpe [m]<w>lo que da un cuerpo al llegar contra otro con fuerza<d>blow, knock<t>
-salto<w>saltar<r>movimiento del cuerpo que lo levanta del suelo<d>jump<t>
-abogado<w>persona que defiende a otra ante un juez<d>lawyer<t>
 luchar [contra] [por]<w>hacer fuerza contra alguien para quedar por encima<d>to fight<t>
 vencer<w>quedar por encima del otro en una lucha<d>to defeat, to overcome<t>
 matar<w>quitar la vida a alguien<d>to kill<t>
@@ -441,16 +418,16 @@ llover<w>caer agua del cielo<d>to rain<t>
 arder<w>estar algo en el fuego y dar luz y calor<d>to burn<t>
 brillar<w>echar luz propia o devolver la que llega<d>to shine<t>
 respirar<w>tomar aire y echarlo fuera<d>to breathe<t>
-sangrar<w>sangre<r>salir sangre del cuerpo<d>to bleed<t>
+sangrar<w>sangre<r>perder el líquido rojo del cuerpo por una herida<d>to bleed<t>
 toser<w>tos<r>echar aire de dentro con un ruido fuerte y seco<d>to cough<t>
 picar<w>hacer un daño pequeño en la piel, como una abeja<d>to sting, to itch<t>
-morder<w>coger o partir algo con los dientes<d>to bite<t>
+morder<w>sujetar o partir algo con los dientes<d>to bite<t>
 ladrar<w>hacer el perro el sonido que le es propio<d>to bark<t>
 reír<w>mostrar alegría con la boca y con sonidos cortos<d>to laugh<t>
 sonreír<w>reír<r>abrir un poco los labios para mostrar alegría, sin sonido<d>to smile<t>
 llorar<w>echar agua por los ojos por pena o por dolor<d>to cry, to weep<t>
 pescar<w>sacar peces del agua<d>to fish<t>
-cazar<w>seguir a un animal para cogerlo o matarlo<d>to hunt<t>
+cazar<w>seguir a un animal para sujetarlo o matarlo<d>to hunt<t>
 rezar<w>hablar con dios<d>to pray<t>
 encontrarse<w>encontrar<r>estar de tal o cual manera de salud<d>to feel<t>
 obrar<w>hacer las cosas de tal o cual manera<d>to act, to behave<t>
@@ -476,7 +453,7 @@ pesado<w>pesar<r>que cuesta levantar<d>heavy<t>
 ligero<w>que se levanta sin esfuerzo<d>light<t>
 entero<w>al que no le falta ninguna parte<d>whole, entire<t>
 mayor<w>más grande o de más edad<d>bigger, older<t>
-menor<w>más pequeño o de menos edad<d>smaller, younger<t>
+menor<w>más pequeño o más joven<d>smaller, younger<t>
 
 # --- Forma y estado de las cosas ---
 redondo<w>que tiene la línea de fuera igual por todos los lados<d>round<t>
@@ -509,7 +486,7 @@ frío<w>lo que se siente cuando la temperatura es baja<d>cold<t>
 # --- Sabor y comida ---
 dulce<w>que sabe como la miel<d>sweet<t>
 amargo<w>que sabe como el café sin azúcar<d>bitter<t>
-salado<w>sal<r>que tiene mucha sal<d>salty<t>
+salado<w>sal<r>que tiene el sabor del agua del mar<d>salty<t>
 picante<w>picar<r>que deja un calor fuerte en la lengua<d>spicy, hot<t>
 rico<w>que sabe muy bien<d>tasty<t>
 crudo<w>que no se ha puesto al fuego<d>raw<t>
@@ -522,7 +499,7 @@ rojo<w>del color de la sangre<d>red<t>
 verde<w>del color de las hojas de los árboles<d>green<t>
 azul<w>del color del cielo sin nubes<d>blue<t>
 amarillo<w>del color del sol<d>yellow<t>
-gris [m]<w>del color que queda entre el blanco y el negro<d>grey<t>
+gris<w>del color que queda entre el blanco y el negro<d>grey<t>
 rubio<w>que tiene el pelo del color del sol<d>blond<t>
 moreno<w>que tiene el pelo o la piel oscuros<d>dark-haired, tanned<t>
 
@@ -533,7 +510,7 @@ listo<w>que aprende y entiende deprisa<d>clever, smart<t>
 tonto<w>que no entiende lo que debería<d>silly, stupid<t>
 torpe<w>que hace las cosas mal con las manos o con el cuerpo<d>clumsy<t>
 vago<w>que no quiere trabajar<d>lazy<t>
-trabajador<w>trabajar<r>que trabaja mucho y con ganas<d>hard-working<t>
+trabajador<w>trabajar<r>que pone mucho esfuerzo y ganas en lo que hace<d>hard-working<t>
 amable<w>amar<r>que trata bien a los demás<d>kind, friendly<t>
 simpático<w>que agrada a los demás al tratar con ellos<d>likeable, friendly<t>
 educado<w>que trata a los demás con buenas maneras<d>polite<t>
@@ -550,14 +527,14 @@ alegre<w>que siente o muestra gozo<d>cheerful, happy<t>
 feliz<w>que siente un gozo grande y duradero<d>happy<t>
 triste<w>que siente pena<d>sad<t>
 aburrido<w>aburrir<r>que no tiene ningún interés; que ha perdido las ganas de seguir<d>boring, bored<t>
-cansado<w>cansar<r>que ya no tiene fuerzas y necesita descansar<d>tired<t>
+cansado<w>cansar<r>que ya no tiene fuerzas y necesita parar<d>tired<t>
 ocupado<w>que tiene mucho que hacer<d>busy<t>
 harto [de]<w>que ya no aguanta más algo<d>fed up<t>
 dispuesto [a]<w>que tiene ganas de algo y está listo para ello<d>willing<t>
 seguro [de]<w>que no tiene dudas<d>sure<t>
 enfadado [con]<w>enfadar<r>que ha perdido la calma por algo que le parece mal<d>angry<t>
 preocupado [por]<w>preocupar<r>que ha perdido la calma por algo que puede salir mal<d>worried<t>
-enamorado [de]<w>amor<r>que siente amor por alguien<d>in love<t>
+enamorado [de]<w>amor<r>que siente un cariño muy fuerte por alguien<d>in love<t>
 perdido<w>perder<r>que no sabe dónde está o no se encuentra<d>lost<t>
 
 # --- El cuerpo y la salud ---
@@ -574,12 +551,12 @@ ciego<w>que no puede ver<d>blind<t>
 sordo<w>que no puede oír<d>deaf<t>
 embarazada<w>mujer que va a tener un hijo<d>pregnant<t>
 muerto<w>morir<r>que ya no tiene vida<d>dead<t>
-vivo<w>vivir<r>que tiene vida<d>alive<t>
-dormido<w>dormir<r>que está durmiendo<d>asleep<t>
+vivo<w>vivir<r>que no está muerto<d>alive<t>
+dormido<w>dormir<r>que tiene los ojos cerrados y está sin conocimiento para descansar<d>asleep<t>
 despierto<w>despertar<r>que no duerme<d>awake<t>
 sentado<w>sentar<r>que tiene el cuerpo sobre una silla o el suelo<d>sitting, seated<t>
 borracho<w>que ha bebido tanto que ya no se maneja bien<d>drunk<t>
-fuerte<w>fuerza<r>que tiene mucha fuerza<d>strong<t>
+fuerte<w>fuerza<r>que puede levantar o mover cosas pesadas<d>strong<t>
 débil<w>que tiene poca fuerza<d>weak<t>
 
 # --- Valoración ---
@@ -603,10 +580,11 @@ listo<w>que ya tiene todo hecho para salir o para empezar<d>ready<t>
 cualquiera<w>uno de ellos, sin importar cuál<d>any, whichever<t>
 mismo<w>que no es otro<d>same<t>
 otro<w>que no es este, sino distinto<d>other, another<t>
+extraño<w>que no es como suele ser<d>strange, odd<t>
 divertido<w>que hace pasar un rato alegre<d>fun, enjoyable<t>
 gracioso<w>que hace reír<d>funny<t>
 
-# --- Tiempo y orden ---
+# --- Tiempo, orden y lugar ---
 primero<w>que va delante de todos los demás<d>first<t>
 último<w>que va detrás de todos los demás<d>last<t>
 siguiente<w>seguir<r>que viene justo después<d>next, following<t>
@@ -614,6 +592,7 @@ pasado<w>pasar<r>que ya ha sido y ya no es<d>past, last<t>
 lento<w>que va a poca velocidad<d>slow<t>
 lejano<w>lejos<r>que está a mucha distancia<d>distant, far-off<t>
 cercano [a]<w>cerca<r>que está a poca distancia<d>nearby<t>
+derecho<w>derecha<r>que está en el lado contrario al del corazón<d>right<t>
 casado [con]<w>casar<r>que tiene marido o mujer<d>married<t>
 soltero<w>que no se ha casado<d>single, unmarried<t>
 actual<w>que es de este momento<d>current, present-day<t>
@@ -625,7 +604,7 @@ actual<w>que es de este momento<d>current, present-day<t>
 
 # --- Personas y familia ---
 persona<w>cada uno de los seres humanos<d>person<t>
-gente<w>conjunto de personas<d>people<t>
+gente [f]<w>conjunto de personas<d>people<t>
 hombre<w>persona de sexo masculino<d>man<t>
 mujer [f]<w>persona de sexo femenino<d>woman<t>
 mujer [f]<w>persona con la que un hombre se ha casado<d>wife<t>
@@ -646,24 +625,24 @@ amigo<w>persona con la que se tiene cariño y confianza<d>friend<t>
 vecino<w>persona que vive al lado<d>neighbour<t>
 señor<w>hombre al que se trata con respeto<d>sir, gentleman, Mr<t>
 rey [m]<w>hombre que manda en un país por ser hijo de quien mandaba antes<d>king<t>
-extraño<w>que no es como suele ser<d>strange, odd<t>
 extraño<w>persona a la que no se conoce<d>stranger<t>
 dueño<w>persona a la que algo pertenece<d>owner<t>
 jefe<w>persona que manda en un trabajo<d>boss<t>
 enfermera<w>enfermo<r>persona que cuida a los que no tienen salud<d>nurse<t>
 camarero<w>persona que sirve la comida y la bebida en un lugar público<d>waiter<t>
+abogado<w>persona que defiende a otra ante un juez<d>lawyer<t>
 ladrón [m]<w>persona que toma lo que es de otro<d>thief<t>
 juez [m]<w>persona que dice quién tiene razón ante la ley<d>judge<t>
 dios<w>ser al que muchos rezan y al que dan el poder sobre el mundo<d>god<t>
 ser [m]<w>todo aquello que tiene vida<d>being<t>
-jugador<w>jugar<r>persona que juega<d>player<t>
-cantante<w>cantar<r>persona que canta<d>singer<t>
-vendedor<w>vender<r>persona que vende en una tienda<d>seller, shop assistant<t>
+jugador<w>jugar<r>persona que toma parte en un partido o un deporte<d>player<t>
+cantante<w>cantar<r>persona que hace música con la voz<d>singer<t>
+vendedor<w>vender<r>persona que da cosas a cambio de dinero en una tienda<d>seller, shop assistant<t>
 ganador<w>ganar<r>persona que ha quedado por encima de las demás<d>winner<t>
 conocido<w>conocer<r>persona a la que se trata poco<d>acquaintance<t>
 
 # --- El cuerpo ---
-oído<w>oír<r>parte de dentro de la oreja con la que se oye<d>hearing, inner ear<t>
+oído<w>oír<r>parte de dentro de la oreja por la que llegan los sonidos<d>hearing, inner ear<t>
 cuerpo<w>conjunto de las partes de una persona o de un animal<d>body<t>
 cabeza<w>parte más alta del cuerpo, donde están los ojos y la boca<d>head<t>
 cara<w>parte delantera de la cabeza<d>face<t>
@@ -693,6 +672,11 @@ hueso<w>cada una de las piezas duras que sujetan el cuerpo<d>bone<t>
 sangre [f]<w>líquido rojo que corre por dentro del cuerpo<d>blood<t>
 corazón [m]<w>parte del cuerpo que mueve la sangre<d>heart<t>
 
+# --- Los sentidos ---
+sonido<w>sonar<r>lo que llega a los oídos<d>sound<t>
+olor [m]<w>oler<r>lo que las cosas dejan en el aire y llega a la nariz<d>smell<t>
+ruido<w>sonido fuerte que molesta<d>noise<t>
+
 # --- Salud y enfermedad ---
 salud [f]<w>estado del cuerpo cuando nada le duele<d>health<t>
 enfermedad<w>enfermo<r>mal del cuerpo que quita la salud<d>illness, disease<t>
@@ -704,8 +688,8 @@ sueño<w>ganas de dormir<d>sleepiness<t>
 hambre [f, el ~]<w>ganas de comer<d>hunger<t>
 sed [f]<w>ganas de beber<d>thirst<t>
 fuerza<w>lo que permite mover o levantar cosas pesadas<d>strength, force<t>
-esfuerzo<w>fuerza<r>uso de mucha fuerza del cuerpo o de la mente<d>effort<t>
-muerte<w>morir<r>fin de la vida<d>death<t>
+esfuerzo<w>fuerza<r>uso de todo lo que uno puede dar con el cuerpo o con la mente<d>effort<t>
+muerte [f]<w>morir<r>fin de la vida<d>death<t>
 nacimiento<w>nacer<r>momento en que alguien sale a la vida<d>birth<t>
 vida<w>vivir<r>tiempo que va del nacimiento a la muerte<d>life<t>
 pastilla<w>pieza pequeña y dura que se traga contra una enfermedad<d>pill<t>
@@ -726,32 +710,39 @@ amor [m]<w>amar<r>sentimiento muy fuerte de cariño hacia alguien<d>love<t>
 cariño<w>sentimiento bueno hacia alguien cercano<d>affection<t>
 vergüenza<w>lo que se siente cuando uno queda mal ante los demás<d>shame, embarrassment<t>
 orgullo<w>lo que se siente por algo bueno propio<d>pride<t>
-celos [m]<w>pena que se siente cuando alguien querido quiere a otro<d>jealousy<t>
+celos [m pl]<w>pena que se siente cuando alguien querido quiere a otro<d>jealousy<t>
 envidia<w>pena que se siente por lo bueno que tiene otro<d>envy<t>
 esperanza<w>esperar<r>lo que tiene quien cree que algo bueno va a llegar<d>hope<t>
 confianza<w>confiar<r>seguridad que se tiene en alguien<d>trust<t>
 duda<w>dudar<r>falta de seguridad sobre algo<d>doubt<t>
 calma<w>estado de quien no siente miedo ni prisa<d>calm<t>
 valor [m]<w>valer<r>fuerza del ánimo ante el peligro<d>courage<t>
+cuidado<w>cuidar<r>atención que se pone para que no pase nada malo<d>care, caution<t>
 sueño<w>imágenes que pasan por la mente mientras se duerme<d>dream<t>
 conocimiento<w>conocer<r>lo que una persona tiene en la mente por haberlo aprendido<d>knowledge<t>
 risa<w>reír<r>sonidos que se hacen al mostrar alegría<d>laughter<t>
 sonrisa<w>reír<r>gesto de abrir un poco los labios para mostrar alegría<d>smile<t>
 grito<w>gritar<r>voz muy alta y corta<d>shout, scream<t>
 
+# --- Trato con los demás ---
+abrazo<w>abrazar<r>gesto de rodear a alguien con los brazos<d>hug<t>
+beso<w>besar<r>toque con los labios como muestra de cariño<d>kiss<t>
+regalo<w>regalar<r>lo que se da a alguien sin pedir nada a cambio<d>present, gift<t>
+respeto<w>trato bueno que se da a quien se tiene por encima o igual<d>respect<t>
+amistad<w>amigo<r>relación de cariño y confianza entre personas que no son de la misma familia<d>friendship<t>
+
 # --- Lengua y comunicación ---
 palabra<w>cada uno de los sonidos con sentido que se dicen o escriben<d>word<t>
-nombre<w>palabra con que se llama a alguien o algo<d>name<t>
+nombre [m]<w>palabra con que se llama a alguien o algo<d>name<t>
 letra<w>cada uno de los signos con que se escriben las palabras<d>letter<t>
 cifra<w>cada uno de los signos con que se escriben los números<d>digit, figure<t>
-número<w>palabra o signo que dice cuántas cosas hay<d>number<t>
 lengua<w>conjunto de palabras y reglas con que habla un pueblo<d>language<t>
-voz<w>sonido que sale de la boca al hablar<d>voice<t>
+voz [f]<w>sonido que sale de la boca al hablar<d>voice<t>
 pregunta<w>preguntar<r>lo que se dice para saber algo de otro<d>question<t>
 respuesta<w>lo que se dice a quien ha preguntado<d>answer, reply<t>
 verdad<w>lo que es cierto<d>truth<t>
 mentira<w>mentir<r>lo que se dice sabiendo que no es cierto<d>lie<t>
-razón<w>lo que hace que algo pase o se haga<d>reason<t>
+razón [f]<w>lo que hace que algo pase o se haga<d>reason<t>
 consejo<w>lo que se dice a alguien sobre lo que le sería bueno hacer<d>advice<t>
 noticia<w>lo que se cuenta de algo que acaba de pasar<d>news<t>
 periódico<w>hojas con noticias que salen cada día<d>newspaper<t>
@@ -759,10 +750,9 @@ libro<w>hojas de papel unidas con palabras escritas<d>book<t>
 papel [m]<w>hoja fina sobre la que se escribe<d>paper<t>
 hoja<w>cada una de las partes planas y finas de papel de un libro<d>sheet<t>
 carta<w>papel escrito que una persona envía a otra<d>letter<t>
-cuento<w>contar<r>historia corta que se cuenta o se escribe<d>story, tale<t>
+cuento<w>contar<r>historia corta, a veces para niños, que se dice o se escribe<d>story, tale<t>
 broma<w>lo que se dice o se hace para hacer reír<d>joke, prank<t>
-señal<w>lo que se pone o se hace para dar a saber algo<d>sign, signal<t>
-nota<w>lo que se escribe en pocas palabras para no olvidarlo<d>note<t>
+señal [f]<w>lo que se pone o se hace para dar a saber algo<d>sign, signal<t>
 nota<w>número o letra que dice cómo de bien se ha hecho algo<d>mark, grade<t>
 escrito<w>escribir<r>papel con palabras puestas sobre él<d>written text, document<t>
 llamada<w>llamar<r>lo que se hace al hablar con alguien por teléfono<d>call<t>
@@ -770,15 +760,20 @@ correo<w>conjunto de cartas y mensajes que se envían<d>mail, email<t>
 película<w>historia que se ve en una pantalla<d>film, movie<t>
 aviso<w>avisar<r>lo que se dice para dar a saber algo antes<d>warning, notice<t>
 
+# --- Música, baile y dibujo ---
+canción<w>cantar<r>obra corta de música con palabras para la voz<d>song<t>
+baile [m]<w>bailar<r>movimiento del cuerpo al ritmo de la música<d>dance<t>
+dibujo<w>dibujar<r>figura hecha con líneas<d>drawing<t>
+
 # --- Tiempo ---
 tiempo<w>lo que pasa sin parar y se mide en horas, días y años<d>time<t>
-vez<w>cada uno de los momentos en que algo pasa<d>time, occasion<t>
+vez [f]<w>cada uno de los momentos en que algo pasa<d>time, occasion<t>
 hora<w>cada una de las veinticuatro partes del día<d>hour, time<t>
 día [m]<w>tiempo de veinticuatro horas<d>day<t>
 día [m]<w>tiempo en que hay luz del sol<d>daytime<t>
 mañana<w>primera parte del día, hasta la comida<d>morning<t>
-tarde<w>parte del día entre la comida y la noche<d>afternoon, evening<t>
-noche<w>parte del día en que no hay luz del sol<d>night<t>
+tarde [f]<w>parte del día entre la comida y la noche<d>afternoon, evening<t>
+noche [f]<w>parte del día en que no hay luz del sol<d>night<t>
 semana<w>tiempo de siete días<d>week<t>
 mes [m]<w>cada una de las doce partes del año<d>month<t>
 año<w>tiempo de doce meses<d>year<t>
@@ -787,8 +782,10 @@ fecha<w>día del mes y del año en que algo pasa<d>date<t>
 rato<w>tiempo corto<d>while, short time<t>
 principio<w>primera parte de algo<d>beginning<t>
 fin [m]<w>punto en que algo deja de ser o de pasar<d>end<t>
-fin de semana<w>fin<r>los dos últimos días de la semana, en que no se trabaja<d>weekend<t>
+fin de semana<w>fin<r>el sábado y el domingo, en que muchos no trabajan<d>weekend<t>
 prisa<w>necesidad de hacer algo en muy poco tiempo<d>hurry, rush<t>
+espera<w>esperar<r>tiempo que pasa hasta que algo llega<d>wait<t>
+descanso<w>descansar<r>tiempo en que uno para para volver a tener fuerzas<d>rest, break<t>
 cumpleaños [m]<w>cumplir<r>día en que se recuerda el nacimiento de alguien<d>birthday<t>
 fiesta<w>reunión de gente para disfrutar y celebrar algo<d>party, celebration<t>
 boda<w>fiesta en la que dos personas se casan<d>wedding<t>
@@ -803,7 +800,7 @@ primavera<w>tiempo del año en que las plantas echan hojas y flores<d>spring<t>
 verano<w>tiempo del año en que hace más calor<d>summer<t>
 otoño<w>tiempo del año en que caen las hojas<d>autumn, fall<t>
 invierno<w>tiempo del año en que hace más frío<d>winter<t>
-horario<w>hora<r>papel que dice a qué hora pasa cada cosa<d>timetable<t>
+horario<w>hora<r>papel que dice en qué momento pasa cada cosa<d>timetable<t>
 cita<w>hora y lugar acordados para verse<d>appointment, date<t>
 
 # --- Cantidad, medida y partes ---
@@ -813,7 +810,7 @@ altura<w>alto<r>medida de algo desde el suelo hasta su punto más elevado<d>heig
 peso<w>pesar<r>fuerza con que un cuerpo tira hacia el suelo<d>weight<t>
 medida<w>medir<r>lo que dice cuánto tiene algo<d>measurement<t>
 aumento<w>aumentar<r>paso a una cantidad mayor<d>increase, rise<t>
-parte<w>cada uno de los trozos en que algo se puede dividir<d>part<t>
+parte [f]<w>cada uno de los trozos en que algo se puede dividir<d>part<t>
 trozo<w>parte pequeña que se corta o se parte de algo<d>piece, bit<t>
 pieza<w>cada una de las partes de que se hace una cosa<d>piece, part<t>
 mitad<w>cada una de las dos partes iguales de algo<d>half<t>
@@ -821,7 +818,6 @@ conjunto<w>todas las cosas o personas que van juntas<d>set, whole<t>
 montón [m]<w>gran cantidad de cosas puestas unas sobre otras<d>pile, heap<t>
 fila<w>conjunto de personas o cosas puestas una tras otra<d>row, line, queue<t>
 cola<w>fila de gente que espera<d>queue<t>
-serie<w>conjunto de cosas que van una tras otra<d>series<t>
 grado<w>cada uno de los puntos de una serie que va de menos a más<d>degree<t>
 punto<w>lugar exacto en que algo está o pasa<d>point, spot<t>
 lado<w>cada una de las partes de fuera de algo<d>side<t>
@@ -833,7 +829,7 @@ esquina<w>punto donde se juntan dos calles o dos paredes<d>corner<t>
 
 # --- La casa y las cosas ---
 escalera<w>pieza larga con partes planas que se apoya en la pared para subir<d>ladder<t>
-asiento<w>sentar<r>lo que sirve para sentarse<d>seat<t>
+asiento<w>sentar<r>mueble o lugar donde uno pone el cuerpo para descansar<d>seat<t>
 casa<w>lugar donde vive una persona o una familia<d>house, home<t>
 piso<w>casa dentro de un edificio de muchas<d>flat, apartment<t>
 piso<w>cada una de las partes de un edificio, unas sobre otras<d>floor, storey<t>
@@ -858,27 +854,28 @@ pantalla<w>parte plana donde se ven las imágenes<d>screen<t>
 reloj [m]<w>lo que dice la hora<d>clock, watch<t>
 bolsa<w>objeto de tela, papel o plástico que sirve para llevar cosas<d>bag<t>
 caja<w>objeto hueco con tapa que sirve para guardar cosas<d>box<t>
+tapa<w>tapar<r>pieza que cierra una caja por arriba<d>lid, top<t>
 manta<w>prenda gruesa que cubre a quien está en la cama<d>blanket<t>
 toalla<w>tela que sirve para quitar el agua del cuerpo<d>towel<t>
 jabón [m]<w>lo que se pone en las manos con agua para limpiarlas<d>soap<t>
 ducha<w>agua que cae desde arriba para lavar el cuerpo<d>shower<t>
 basura<w>lo que se tira porque ya no sirve<d>rubbish, garbage<t>
 pata<w>cada una de las partes sobre las que se apoya un mueble o anda un animal<d>leg<t>
-asa [f, el ~]<w>parte por la que se coge algo con la mano<d>handle<t>
+asa [f, el ~]<w>parte por la que se sujeta algo con la mano<d>handle<t>
 cuerda<w>hilo grueso y fuerte<d>rope, string<t>
 hilo<w>parte muy fina y larga de tela o de otra materia<d>thread<t>
 tela<w>materia fina y blanda con la que se hace la ropa<d>cloth, fabric<t>
 cristal [m]<w>materia dura y clara por la que pasa la luz<d>glass<t>
 madera<w>materia dura que se saca de los árboles<d>wood<t>
-herramienta<w>pieza que se coge con la mano para hacer un trabajo<d>tool<t>
+herramienta<w>pieza que se tiene en la mano para hacer un trabajo<d>tool<t>
 plato<w>pieza redonda y plana donde se pone la comida<d>plate<t>
 vaso<w>pieza hueca que sirve para beber<d>glass<t>
 taza<w>pieza hueca por la que se bebe lo caliente<d>cup<t>
 cuchara<w>pieza pequeña y hueca con la que se toma lo líquido<d>spoon<t>
-tenedor [m]<w>pieza con puntas que sirve para coger la comida<d>fork<t>
+tenedor [m]<w>pieza con puntas que sirve para tomar la comida<d>fork<t>
 cuchillo<w>pieza con filo que sirve para cortar<d>knife<t>
 ordenador [m]<w>orden<r>máquina que guarda y trabaja con gran cantidad de datos<d>computer<t>
-lavadora<w>lavar<r>máquina que lava la ropa<d>washing machine<t>
+lavadora<w>lavar<r>máquina que limpia la ropa con agua<d>washing machine<t>
 ascensor [m]<w>máquina que sube y baja a la gente dentro de un edificio<d>lift, elevator<t>
 cuadro<w>obra hecha con colores sobre tela o papel que se cuelga en la pared<d>painting, picture<t>
 
@@ -894,7 +891,7 @@ zapato<w>prenda dura que cubre el pie<d>shoe<t>
 calcetín [m]<w>prenda fina que cubre el pie dentro del zapato<d>sock<t>
 sombrero<w>prenda que cubre la cabeza<d>hat<t>
 abrigo<w>abrigar<r>prenda larga y gruesa que se pone sobre la ropa contra el frío<d>coat<t>
-gafas [f]<w>dos piezas de cristal que se ponen ante los ojos para ver mejor<d>glasses<t>
+gafas [f pl]<w>dos piezas de cristal que se ponen ante los ojos para ver mejor<d>glasses<t>
 anillo<w>objeto redondo y pequeño que se lleva en el dedo<d>ring<t>
 maleta<w>caja con asa donde se lleva la ropa de viaje<d>suitcase<t>
 
@@ -951,7 +948,6 @@ ola<w>cada uno de los movimientos del agua del mar que llega a la playa<d>wave<t
 mar [m]<w>gran cantidad de agua salada<d>sea<t>
 río<w>agua que corre por la tierra hacia el mar<d>river<t>
 lago<w>agua que queda en un hueco de la tierra sin correr al mar<d>lake<t>
-montaña<w>parte de la tierra que se levanta mucho sobre el suelo<d>mountain<t>
 bosque [m]<w>lugar con muchos árboles juntos<d>forest, wood<t>
 campo<w>tierra fuera de la ciudad donde se trabaja la tierra<d>countryside, field<t>
 arena<w>polvo grueso de piedra que cubre la playa<d>sand<t>
@@ -964,7 +960,6 @@ niebla<w>nube que llega hasta el suelo y no deja ver lejos<d>fog<t>
 
 # --- Animales y plantas ---
 hoja<w>cada una de las partes verdes y planas que salen de las ramas<d>leaf<t>
-planta<w>ser vivo que crece en la tierra y no se mueve<d>plant<t>
 árbol [m]<w>planta grande de tronco duro y ramas altas<d>tree<t>
 rama<w>cada una de las partes que salen del tronco de un árbol<d>branch<t>
 tronco<w>parte gruesa y dura de la que salen las ramas<d>trunk<t>
@@ -987,6 +982,12 @@ abeja<w>animal pequeño con alas que pica y vive en grupo<d>bee<t>
 mosca<w>animal muy pequeño con alas que vuela cerca de la comida<d>fly<t>
 cola<w>parte larga que sale del final del cuerpo de un animal<d>tail<t>
 
+# --- Movimiento ---
+paso<w>pasar<r>cada uno de los movimientos que se hacen al andar<d>step<t>
+salto<w>saltar<r>movimiento del cuerpo que lo levanta del suelo<d>jump<t>
+caída<w>caer<r>golpe que se da uno al llegar al suelo sin querer<d>fall<t>
+vuelta<w>volver<r>giro completo de algo sobre sí mismo<d>turn, lap<t>
+
 # --- Lugares, ciudad y viaje ---
 lugar [m]<w>parte del espacio que algo ocupa<d>place<t>
 ciudad [f]<w>lugar grande con muchas casas y mucha gente<d>city, town<t>
@@ -1006,11 +1007,11 @@ colegio<w>lugar donde los niños aprenden<d>school<t>
 biblioteca<w>lugar donde se guardan libros para leerlos<d>library<t>
 banco<w>asiento largo para varias personas<d>bench<t>
 playa<w>tierra de arena al lado del mar<d>beach<t>
-parada<w>parar<r>lugar donde el vehículo se para para que suba la gente<d>stop<t>
+parada<w>parar<r>lugar donde el vehículo deja de moverse para que suba la gente<d>stop<t>
 entrada<w>entrar<r>lugar por donde se pasa a un lugar<d>entrance, way in<t>
 entrada<w>entrar<r>papel que da derecho a pasar a un espectáculo<d>ticket<t>
-salida<w>salir<r>lugar por donde se sale<d>exit, way out<t>
-llegada<w>llegar<r>momento en que alguien o algo llega<d>arrival<t>
+salida<w>salir<r>lugar por donde se pasa de dentro a fuera<d>exit, way out<t>
+llegada<w>llegar<r>momento en que alguien o algo alcanza el lugar al que iba<d>arrival<t>
 viaje [m]<w>viajar<r>ida a un lugar lejano<d>trip, journey<t>
 vuelo<w>volar<r>viaje por el aire<d>flight<t>
 paseo<w>pasear<r>camino que se anda por gusto<d>walk, stroll<t>
@@ -1020,7 +1021,6 @@ coche [m]<w>vehículo de cuatro ruedas para ir por la calle<d>car<t>
 tren [m]<w>vehículo largo que va sobre dos líneas de hierro<d>train<t>
 avión [m]<w>vehículo con alas que lleva gente por el aire<d>plane<t>
 barco<w>vehículo que va por el agua<d>ship, boat<t>
-vehículo<w>lo que sirve para llevar gente o cosas de un lugar a otro<d>vehicle<t>
 rueda<w>pieza redonda que da vueltas y hace que algo se mueva<d>wheel<t>
 escalera<w>serie de partes planas puestas una sobre otra para subir y bajar dentro de un edificio<d>stairs<t>
 cárcel [f]<w>lugar cerrado donde se mete a quien ha obrado contra la ley<d>prison<t>
@@ -1038,7 +1038,7 @@ cuenta<w>contar<r>papel que dice cuánto dinero hay que pagar<d>bill, check<t>
 deuda<w>deber<r>dinero que uno tiene que dar a otro<d>debt<t>
 ahorro<w>ahorrar<r>dinero guardado para más tarde<d>saving, savings<t>
 premio<w>lo que se da a quien ha ganado o ha obrado bien<d>prize, award<t>
-deberes [m]<w>deber<r>trabajo que el niño lleva del colegio a casa<d>homework<t>
+deberes [m pl]<w>deber<r>trabajo que el niño lleva del colegio a casa<d>homework<t>
 empresa<w>conjunto de personas y medios que trabajan juntos para ganar dinero<d>company, firm<t>
 moneda<w>pieza redonda de metal que vale como dinero<d>coin<t>
 tarjeta<w>pieza pequeña y plana que sirve para pagar<d>card<t>
@@ -1060,6 +1060,8 @@ poder [m]<w>fuerza para mandar sobre otros<d>power<t>
 guerra<w>lucha con armas entre países o pueblos<d>war<t>
 paz [f]<w>estado en que no hay lucha<d>peace<t>
 arma [f, el ~]<w>cosa que sirve para hacer daño en una lucha<d>weapon<t>
+daño<w>mal que sufre una persona o una cosa<d>harm, damage<t>
+golpe [m]<w>lo que da un cuerpo al llegar contra otro con fuerza<d>blow, knock<t>
 deporte [m]<w>juego con reglas en que se mueve el cuerpo<d>sport<t>
 juego<w>jugar<r>lo que se hace por gusto siguiendo reglas<d>game<t>
 partido<w>partir<r>juego entre dos equipos<d>match, game<t>
@@ -1068,13 +1070,12 @@ pelota<w>cosa redonda con la que se juega<d>ball<t>
 robo<w>robar<r>lo que se hace al tomar lo que es de otro<d>robbery, theft<t>
 
 # --- Ideas ---
-papel<w>parte que hace alguien en una obra o en un hecho<d>role, part<t>
+papel [m]<w>parte que hace alguien en una obra o en un hecho<d>role, part<t>
 prueba<w>probar<r>lo que se hace para saber si algo o alguien vale<d>test, proof<t>
 obra<w>lugar donde se levanta o se arregla un edificio<d>building site, roadworks<t>
 trato<w>tratar<r>manera de obrar con los demás<d>treatment, manner<t>
 costumbre [f]<w>lo que se hace siempre de la misma manera<d>habit, custom<t>
 deber [m]<w>lo que hay que hacer aunque no se quiera<d>duty<t>
-derecho<w>derecha<r>que está en ese lado del cuerpo<d>right<t>
 derecho<w>lo que la ley permite pedir o tener<d>right, entitlement<t>
 receta<w>papel donde se escribe lo que hay que tomar para curarse<d>prescription<t>
 tiempo<w>estado del aire: lluvia, sol, frío o viento<d>weather<t>
@@ -1087,6 +1088,7 @@ acuerdo<w>acordar<r>decisión tomada entre varias personas<d>agreement, deal<t>
 desarrollo<w>desarrollar<r>paso de algo a un estado mayor y mejor<d>development<t>
 apoyo<w>apoyar<r>lo que se da a alguien para que pueda seguir<d>support<t>
 ayuda<w>ayudar<r>lo que se hace para que otro consiga lo que quiere<d>help, aid<t>
+búsqueda<w>buscar<r>lo que se hace para dar con algo o alguien<d>search<t>
 falta<w>faltar<r>lo que se necesita y no hay<d>lack, shortage<t>
 falta<w>faltar<r>error que se comete contra una regla<d>mistake, foul<t>
 éxito<w>buen resultado de algo que se buscaba<d>success<t>
@@ -1094,7 +1096,7 @@ suerte [f]<w>lo que pasa a uno sin que pueda hacer nada por ello<d>luck<t>
 peligro<w>lo que puede hacer daño<d>danger<t>
 amenaza<w>amenazar<r>lo que se dice para dar a saber que se va a hacer daño<d>threat<t>
 abertura<w>abrir<r>hueco que se hace en algo cerrado<d>opening<t>
-suciedad<w>sucio<r>lo que ensucia y hay que quitar<d>dirt<t>
+suciedad<w>sucio<r>lo que se pone encima de las cosas y hay que quitar con agua<d>dirt<t>
 vista<w>ver<r>lo que los ojos alcanzan<d>sight, view<t>
 muestra<w>mostrar<r>lo que se enseña para dar a saber cómo es todo lo demás<d>sample, sign<t>
 
@@ -1103,10 +1105,14 @@ muestra<w>mostrar<r>lo que se enseña para dar a saber cómo es todo lo demás<d
 ### OTRAS PALABRAS
 ######################################################################
 
+# --- Saludos y cortesía ---
+adiós<w>lo que se dice al despedirse<d>goodbye<t>
+gracias<w>palabra que se dice a quien ha hecho algo bueno por uno<d>thank you<t>
+
 # --- Lugar y dirección ---
 aquí<w>en este lugar<d>here<t>
 arriba<w>en la parte más alta de algo o hacia ella<d>up, above, upstairs<t>
-abajo<w>bajo<r>en la parte más baja de algo o hacia ella<d>down, below, downstairs<t>
+abajo<w>bajo<r>en la parte que está más cerca del suelo, o hacia ella<d>down, below, downstairs<t>
 delante [de]<w>en la parte hacia la que se mira<d>in front of<t>
 detrás [de]<w>en la parte contraria a la que se mira<d>behind<t>
 dentro [de]<w>en la parte interior de un espacio<d>inside, within<t>
@@ -1115,12 +1121,12 @@ encima [de]<w>en la parte de arriba de algo, tocándolo<d>on top of<t>
 cerca [de]<w>a poca distancia<d>near, close<t>
 lejos [de]<w>a mucha distancia<d>far<t>
 alrededor [de]<w>en el espacio que rodea a una cosa<d>around<t>
-adelante<w>delante<r>hacia la parte de delante<d>forward, ahead<t>
+adelante<w>delante<r>en la dirección en la que se mira<d>forward, ahead<t>
 atrás<w>en la parte de detrás o hacia ella<d>back, backwards<t>
 derecha<w>lado del cuerpo donde está la mano con la que escribe la mayoría<d>right side<t>
 izquierda<w>lado del cuerpo donde está el corazón<d>left<t>
 allí<w>en aquel lugar<d>there<t>
-debajo [de]<w>bajo<r>en la parte de abajo de algo<d>under, below<t>
+debajo [de]<w>bajo<r>en un lugar que tiene otra cosa encima<d>under, below<t>
 
 # --- Tiempo ---
 hoy<w>el día en que se está<d>today<t>
@@ -1133,7 +1139,7 @@ luego<w>más tarde<d>later, then<t>
 pronto<w>dentro de poco tiempo<d>soon<t>
 tarde<w>después de la hora que se esperaba<d>late<t>
 temprano<w>antes de la hora que se esperaba<d>early<t>
-antes [de]<w>en un momento anterior<d>before<t>
+antes [de]<w>en un momento más temprano que otro<d>before<t>
 después [de]<w>más tarde que otra cosa<d>after, afterwards<t>
 mientras<w>en el mismo tiempo en que pasa otra cosa<d>while<t>
 siempre<w>en todos los momentos<d>always<t>
@@ -1146,8 +1152,8 @@ deprisa<w>prisa<r>a gran velocidad<d>quickly, fast<t>
 # --- Cantidad y grado ---
 muy<w>en alto grado<d>very<t>
 más<w>en mayor cantidad o grado<d>more<t>
-menos<w>en menor cantidad o grado<d>less, fewer<t>
-por lo menos<w>menos<r>no menos de lo que se dice<d>at least<t>
+menos<w>en cantidad o grado más pequeño<d>less, fewer<t>
+por lo menos<w>menos<r>no en cantidad más pequeña de lo que se dice<d>at least<t>
 mucho<w>en gran cantidad<d>a lot, much, many<t>
 poco<w>en pequeña cantidad<d>little, few<t>
 bastante<w>bastar<r>en cantidad suficiente o algo mayor<d>enough, quite a lot<t>
@@ -1178,16 +1184,18 @@ cómo<w>palabra con que se pregunta por la manera<d>how<t>
 cuánto<w>palabra con que se pregunta por la cantidad<d>how much, how many<t>
 cuándo<w>palabra con que se pregunta por el momento<d>when<t>
 dónde<w>palabra con que se pregunta por el lugar<d>where<t>
-por qué<w>palabra con que se pregunta por la razón<d>why<t>
+por qué<w>palabras con que se pide la razón de algo<d>why<t>
 como<w>de la misma manera que<d>like, as<t>
 
 # --- Pronombres ---
 yo<w>la persona que habla<d>I<t>
 tú<w>la persona con la que se habla<d>you<t>
+usted<w>la persona con la que se habla, cuando se la trata con respeto<d>you (formal)<t>
 él<w>la persona o la cosa de la que se habla<d>he, it<t>
 ella<w>la mujer o la cosa de la que se habla<d>she, it<t>
 nosotros<w>yo y los demás<d>we<t>
 vosotros<w>tú y los demás<d>you (plural)<t>
+ustedes<w>usted<r>las personas con las que se habla, cuando se las trata con respeto (en América, siempre)<d>you (plural; formal in Spain)<t>
 ellos<w>las personas o las cosas de las que se habla<d>they<t>
 este<w>lo que está cerca de quien habla<d>this<t>
 ese<w>lo que está algo lejos de quien habla<d>that<t>
