@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="LexiconTriTrainer is a local-first Android vocabulary trainer with crosswords, flashcards, written recall, and spaced repetition." name="description"/>
+<meta content="LexiconTriTrainer is an offline Android vocabulary trainer with flashcards, multiple-choice questions, crosswords, custom wordlists, and spaced repetition." name="description"/>
 <meta content="#e1efd9" name="theme-color"/>
 <title>LexiconTriTrainer — Make new words stick</title>
 <link href="./assets/site.css?v=7" rel="stylesheet"/>
@@ -64,6 +64,48 @@
   letter-spacing: 0.015em;
   opacity: 0.8;
 }
+.hero-graphic {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid rgba(23, 55, 34, 0.14);
+  border-radius: 26px;
+  box-shadow: 0 18px 38px rgba(22, 48, 30, 0.16);
+  overflow: hidden;
+}
+.hero-graphic img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero-graphic figcaption {
+  padding: 0.85rem 1rem 1rem;
+  font-size: 0.93rem;
+  color: rgba(26, 49, 35, 0.82);
+  background: #f8fbf5;
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.4rem);
+  margin-top: 1.8rem;
+}
+.info-card {
+  padding: 1.25rem 1.2rem;
+  border: 1px solid rgba(23, 55, 34, 0.12);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 26px rgba(22, 48, 30, 0.08);
+}
+.info-card h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.1rem;
+}
+.info-card p {
+  margin: 0;
+}
+.section-copy {
+  max-width: 52rem;
+}
 @media (max-width: 850px) {
   #features .screenshot-features { grid-template-columns: 1fr; }
   #features .mode-card {
@@ -74,6 +116,7 @@
   }
   #features .mode-preview { margin-top: 0; padding-top: 0; }
   #features .mode-screenshot { max-width: 245px; }
+  .info-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
   #features .mode-card { display: flex; }
@@ -106,27 +149,19 @@
 <section aria-labelledby="hero-title" class="hero">
 <div class="shell hero-grid">
 <div>
-<span class="eyebrow">A thoughtful way to learn vocabulary</span>
+<span class="eyebrow">Not just for polyglots</span>
 <h1 id="hero-title">Make new words <em>stick.</em></h1>
-<p class="lede">A focused Android vocabulary trainer that turns your own wordlists into crosswords, multiple-choice flashcards, and written recall practice.</p>
+<p class="lede">You do not have to be a naturally gifted polyglot to use LexiconTriTrainer. It turns your own wordlists into written recall practice, multiple-choice training, and crosswords, helping make vocabulary study a little easier and a lot more engaging.</p>
 <div class="hero-actions">
 <a class="button button-primary" href="#features">Explore the app <span aria-hidden="true">↗</span></a>
 <a class="button button-secondary" href="wordlists/">Browse wordlists <span aria-hidden="true">→</span></a>
 </div>
-<p class="hero-note">Built for offline study · No account required · Your progress stays on your device*</p>
+<p class="hero-note">Built for offline study · No account required · No ads or subscriptions · Your progress stays on your device*</p>
 </div>
-<div aria-label="Illustration of a crossword puzzle with green letter tiles spelling words and a row of letter choices. This is a stylized illustration, not an app screenshot." class="hero-art" role="img">
-<div aria-hidden="true" class="art-head"><span>YOUR DAILY WORD PRACTICE</span><span class="art-dots"><i></i><i></i><i></i></span></div>
-<div aria-hidden="true" class="art-grid">
-<span class="cell transparent"></span><span class="cell transparent"></span><span class="cell soft">T</span><span class="cell transparent"></span><span class="cell transparent"></span><span class="cell transparent"></span><span class="cell transparent"></span>
-<span class="cell transparent"></span><span class="cell transparent"></span><span class="cell soft">R</span><span class="cell transparent"></span><span class="cell transparent"></span><span class="cell transparent"></span><span class="cell transparent"></span>
-<span class="cell">L</span><span class="cell">E</span><span class="cell soft">A</span><span class="cell">R</span><span class="cell">N</span><span class="cell transparent"></span><span class="cell transparent"></span>
-<span class="cell transparent"></span><span class="cell transparent"></span><span class="cell soft">I</span><span class="cell transparent"></span><span class="cell transparent"></span><span class="cell transparent"></span><span class="cell transparent"></span>
-<span class="cell transparent"></span><span class="cell transparent"></span><span class="cell soft">N</span><span class="cell outline"></span><span class="cell outline"></span><span class="cell outline"></span><span class="cell transparent"></span>
-</div>
-<div aria-hidden="true" class="art-answer"><span>A</span><span>R</span><span>E</span><span>N</span><span>L</span></div>
-<p aria-hidden="true" class="art-caption">A little practice, a lot of progress.</p>
-</div>
+<figure class="hero-graphic">
+<img src="./assets/lexicontritrainer-feature-graphic.png" width="1024" height="500" loading="eager" decoding="async" alt="Feature graphic showing the LexiconTriTrainer name as crossword-style tiles, the phrase Not just for polyglots, and the three training modes: Flashcards, Multiple Choice, and Crosswords."/>
+<figcaption>Three trainers, one vocabulary: switch between flashcards, multiple-choice questions, and crosswords without losing your learning progress.</figcaption>
+</figure>
 </div>
 </section>
 <section aria-labelledby="features-title" class="section" id="features">
@@ -140,7 +175,7 @@
 <article class="feature-card mode-card">
 <div class="mode-copy">
 <div aria-hidden="true" class="feature-icon">✎</div>
-<h3>Flashcard Trainer</h3>
+<h3>Written recall</h3>
 <p>Read a translation or definition, then type the word from memory. Choose fixed, adaptive, or random practice, with optional spaced repetition.</p>
 </div>
 <a class="mode-preview" href="./assets/screenshots/written-recall.png" target="_blank" rel="noopener noreferrer" aria-label="View the written recall screenshot at full size">
@@ -151,7 +186,7 @@
 <article class="feature-card mode-card">
 <div class="mode-copy">
 <div aria-hidden="true" class="feature-icon">☷</div>
-<h3>Multiple-choice Questions</h3>
+<h3>Multiple-choice cards</h3>
 <p>Match a word with its meaning, or reverse the question. Change the difficulty and practise with similar-looking answer choices.</p>
 </div>
 <a class="mode-preview" href="./assets/screenshots/multiple-choice.png" target="_blank" rel="noopener noreferrer" aria-label="View the multiple-choice screenshot at full size">
@@ -173,17 +208,40 @@
 </div>
 </div>
 </section>
+<section aria-labelledby="benefits-title" class="section">
+<div class="shell">
+<div class="section-heading section-copy">
+<span class="eyebrow">Why it helps</span>
+<h2 id="benefits-title">More than one way to remember.</h2>
+<p>LexiconTriTrainer combines playful practice with structured repetition. The aim is not only to memorise isolated words, but to build a vocabulary that becomes easier to recognise, spell, and use over time.</p>
+</div>
+<div class="info-grid">
+<article class="info-card">
+<h3>Intelligent repetition</h3>
+<p>Looping algorithms repeat words until they are learned, while a modified Leitner spaced-repetition system brings them back for review at progressively longer intervals. Difficult words are reviewed more often, so your effort stays focused where it matters most.</p>
+</article>
+<article class="info-card">
+<h3>Learning through context</h3>
+<p>The included core dictionaries are designed to be self-contained. Words are explained in the language being learned, and the words used in those definitions are themselves explained elsewhere in the same file, helping you gradually think in the language rather than translate from it.</p>
+</article>
+<article class="info-card">
+<h3>Your vocabulary, your choice</h3>
+<p>Bring your own plain-text wordlists, tailor study material to your interests or profession, or use AI-assisted wordlist creation to build focused vocabulary lists for your goals.</p>
+</article>
+</div>
+</div>
+</section>
 <section aria-labelledby="why-title" class="section">
 <div class="shell">
 <div class="banner">
-<div><span class="eyebrow" style="color:#c5ff93">Your words, your pace</span><h2 id="why-title">A library that grows with you.</h2><p>Bring your own plain-text wordlists, review them with optional spaced repetition, or start with the example collections bundled with the app. Additional lists will be published in the wordlist library.</p></div>
+<div><span class="eyebrow" style="color:#c5ff93">Your words, your pace</span><h2 id="why-title">A library that grows with you.</h2><p>Start with the bundled example dictionaries, download additional collections from the wordlist library, or build your own custom files. The app uses a simple text format, making it easy to create lists for everyday language, specialised subjects, or vocabulary generated with AI.</p></div>
 <a class="button" href="wordlists/">Explore wordlists <span aria-hidden="true">→</span></a>
 </div>
 </div>
 </section>
 <section aria-labelledby="privacy-title" class="section">
 <div class="shell">
-<div class="section-heading"><span class="eyebrow">Privacy by design</span><h2 id="privacy-title">Study without creating an account.</h2><p>The app is built around on-device vocabulary, preferences, and study history. No accounts, ads, or in-app analytics are part of the reviewed app code. Read the full policy for details about Android backups, file transfers, and this website.</p><a class="button button-secondary" href="privacy-policy.html">Read the privacy policy <span aria-hidden="true">→</span></a></div>
+<div class="section-heading"><span class="eyebrow">No unnecessary distractions</span><h2 id="privacy-title">Study without creating an account.</h2><p>LexiconTriTrainer is completely free and works offline. No advertisements, subscriptions, or in-app purchases are part of the reviewed app code, and your vocabulary files, preferences, and learning progress stay on your device. Read the full policy for details about Android backups, file transfers, and this website.</p><a class="button button-secondary" href="privacy-policy.html">Read the privacy policy <span aria-hidden="true">→</span></a></div>
 <p class="small">* Device backups are controlled separately by Android and your device's backup settings.</p>
 </div>
 </section>
@@ -194,7 +252,7 @@
 <div class="maker-copy">
 <span class="eyebrow">A VekaraCodes project</span>
 <h2 id="maker-title">Made with curiosity.</h2>
-<p>LexiconTriTrainer is developed by VekaraCodes, with a focus on flexible, distraction-free vocabulary practice.</p>
+<p>LexiconTriTrainer is developed by VekaraCodes, with a focus on flexible, distraction-free vocabulary practice. You still have to bring your own motivation and patience, but the app is designed to make the rest a little easier — and hopefully more enjoyable.</p>
 
 </div>
 </div>
