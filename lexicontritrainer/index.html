@@ -83,6 +83,12 @@
   #features .mode-screenshot { transition: none; }
   #features .mode-preview:hover .mode-screenshot { transform: none; }
 }
+
+/* AI wordlist instructions */
+#ai-wordlists .ai-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+#ai-wordlists button { font: inherit; cursor: pointer; }
+#ai-wordlists pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.65; color: inherit; }
+#ai-wordlists #copy-ai-status { font-size: .85rem; }
 </style>
 </head>
 <body class="lt-home wl-v5">
@@ -97,6 +103,7 @@
 <a aria-current="page" href="./">Home</a>
 <a href="./#features">Features</a>
 <a href="./wordlists/">Wordlists</a>
+<a href="#ai-wordlists">Create wordlists</a>
 <a href="./privacy-policy.html">Privacy Policy</a>
 
 </nav>
@@ -181,6 +188,51 @@
 </div>
 </div>
 </section>
+<section aria-labelledby="ai-wordlists-title" class="section" id="ai-wordlists">
+<div class="shell">
+<div class="section-heading">
+<span class="eyebrow">Create your own wordlists</span>
+<h2 id="ai-wordlists-title">AI-assisted wordlist creation.</h2>
+<p>Use the following instructions as a prompt for an AI assistant when creating custom dictionaries for LexiconTriTrainer.</p>
+</div>
+<div class="feature-card ai-instructions">
+<div class="ai-actions">
+<button class="button button-secondary" type="button" id="copy-ai-instructions">Copy instructions</button>
+<a class="button button-secondary" href="wordlist-ai-instructions.txt" download>Download instructions (.txt)</a>
+<span id="copy-ai-status" role="status" aria-live="polite"></span>
+</div>
+<pre id="ai-instructions-text">CUSTOM DICTIONARY FILES
+
+A dictionary is a plain-text file (.txt, UTF-8) with one entry per line.
+Each field is followed by its tag:
+
+  word &lt;w&gt;   definition &lt;d&gt;   translations &lt;t&gt;   root &lt;r&gt;
+
+Fields can be in any order, and spaces around tags don&#x27;t matter.
+Each line needs a word plus a definition, translations, or both. The root is optional.
+
+Examples:
+  esperar &lt;w&gt; quedarse en un lugar hasta que algo ocurra &lt;d&gt; to wait, to await &lt;t&gt;
+  espera &lt;w&gt; esperar &lt;r&gt; tiempo que pasa hasta que algo ocurra &lt;d&gt; wait, waiting &lt;t&gt;
+  Haus [das] &lt;w&gt; Gebäude, in dem man wohnt &lt;d&gt; house, home &lt;t&gt;
+
+Rules
+- Translations: separate them with commas. A single translation can&#x27;t contain a comma.
+- Meanings: write one line per meaning. Lines with the same word are shown together.
+- Root: give related words the same root, usually the base word. A line without &lt;r&gt;
+  is its own root. Roots match regardless of capital letters and ignore ( ) and [ ].
+- Extra information: (text) is shown with the question, [text] only after answering.
+  Both are ignored when checking the answer.
+- Articles: count as part of the answer unless placed in ( ) or [ ], as in Haus [das].
+- Accents: required when part of the spelling (é, ü, ñ). Stress marks, as in
+  Russian вода́, can be included but aren&#x27;t checked.
+- Comments: lines starting with # are ignored.
+
+Creating a file with AI: give it these instructions, the language, level, topic and
+number of words, and ask for entry lines only, with no other text.</pre>
+</div>
+</div>
+</section>
 <section aria-labelledby="privacy-title" class="section">
 <div class="shell">
 <div class="section-heading"><span class="eyebrow">Privacy by design</span><h2 id="privacy-title">Study without creating an account.</h2><p>The app is built around on-device vocabulary, preferences, and study history. No accounts, ads, or in-app analytics are part of the reviewed app code. Read the full policy for details about Android backups, file transfers, and this website.</p><a class="button button-secondary" href="privacy-policy.html">Read the privacy policy <span aria-hidden="true">→</span></a></div>
@@ -202,5 +254,22 @@
 </section>
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><div class="footer-attribution"><span class="footer-logo-link"><img alt="VekaraCodes brush-stroke logo" decoding="async" height="74" loading="lazy" src="assets/vekaracodes-logo.webp" width="74"/></span><span>© 2026 VekaraCodes<br/><small>LexiconTriTrainer</small></span></div><nav aria-label="Footer navigation" class="footer-links"><a href="wordlists/">Wordlists</a><a href="privacy-policy.html">Privacy policy</a></nav></div></footer>
+<script>
+document.getElementById('copy-ai-instructions').addEventListener('click', async function () {
+  const content = document.getElementById('ai-instructions-text');
+  const status = document.getElementById('copy-ai-status');
+  try {
+    await navigator.clipboard.writeText(content.textContent);
+    status.textContent = 'Instructions copied.';
+  } catch (error) {
+    const range = document.createRange();
+    range.selectNodeContents(content);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent = 'Instructions selected. Copy them manually.';
+  }
+});
+</script>
 </body>
 </html>

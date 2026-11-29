@@ -1,0 +1,29 @@
+CUSTOM DICTIONARY FILES
+
+A dictionary is a plain-text file (.txt, UTF-8) with one entry per line.
+Each field is followed by its tag:
+
+  word <w>   definition <d>   translations <t>   root <r>
+
+Fields can be in any order, and spaces around tags don't matter.
+Each line needs a word plus a definition, translations, or both. The root is optional.
+
+Examples:
+  esperar <w> quedarse en un lugar hasta que algo ocurra <d> to wait, to await <t>
+  espera <w> esperar <r> tiempo que pasa hasta que algo ocurra <d> wait, waiting <t>
+  Haus [das] <w> Gebäude, in dem man wohnt <d> house, home <t>
+
+Rules
+- Translations: separate them with commas. A single translation can't contain a comma.
+- Meanings: write one line per meaning. Lines with the same word are shown together.
+- Root: give related words the same root, usually the base word. A line without <r>
+  is its own root. Roots match regardless of capital letters and ignore ( ) and [ ].
+- Extra information: (text) is shown with the question, [text] only after answering.
+  Both are ignored when checking the answer.
+- Articles: count as part of the answer unless placed in ( ) or [ ], as in Haus [das].
+- Accents: required when part of the spelling (é, ü, ñ). Stress marks, as in
+  Russian вода́, can be included but aren't checked.
+- Comments: lines starting with # are ignored.
+
+Creating a file with AI: give it these instructions, the language, level, topic and
+number of words, and ask for entry lines only, with no other text.
