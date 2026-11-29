@@ -14,6 +14,9 @@
 .wl-format-panel h3 { margin: 1.5rem 0 0.6rem; font-size: 1.12rem; }
 .wl-format-panel .wl-code { overflow-x: auto; }
 .wl-format-panel .wl-tag-list span { overflow-wrap: anywhere; }
+#ai-instructions .wl-code { white-space: pre-wrap; overflow-wrap: anywhere; }
+#copy-ai-instructions { font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 8px; padding: .45rem .75rem; cursor: pointer; }
+#ai-copy-status { font-size: .9em; }
 </style>
 </head>
 <body class="lt-wordlists wl-v5">
@@ -87,6 +90,45 @@ pensador [m]&lt;w&gt;pensar&lt;r&gt;persona que reflexiona&lt;d&gt;thinker&lt;t&
 <a download="" href="wordlist-template.txt">Download starter template <span aria-hidden="true">↓</span></a>
 </div>
 </section>
+
+<section aria-labelledby="ai-title" class="wl-format-panel" id="ai-instructions">
+<div class="wl-section-top"><div><h2 id="ai-title">AI-assisted wordlist creation</h2></div></div>
+<p>Copy the instructions below into an AI assistant to create a custom dictionary compatible with LexiconTriTrainer.</p>
+<div class="wl-resource-links">
+<a download href="wordlist-ai-instructions.txt">Download AI instructions (.txt) <span aria-hidden="true">↓</span></a>
+<button type="button" id="copy-ai-instructions">Copy instructions</button>
+<span id="ai-copy-status" role="status" aria-live="polite"></span>
+</div>
+<pre class="wl-code" id="ai-instructions-text"><code>CUSTOM DICTIONARY FILES
+
+A dictionary is a plain-text file (.txt, UTF-8) with one entry per line.
+Each field is followed by its tag:
+
+  word &lt;w&gt;   definition &lt;d&gt;   translations &lt;t&gt;   root &lt;r&gt;
+
+Fields can be in any order, and spaces around tags don&#x27;t matter.
+Each line needs a word plus a definition, translations, or both. The root is optional.
+
+Examples:
+  esperar &lt;w&gt; quedarse en un lugar hasta que algo ocurra &lt;d&gt; to wait, to await &lt;t&gt;
+  espera &lt;w&gt; esperar &lt;r&gt; tiempo que pasa hasta que algo ocurra &lt;d&gt; wait, waiting &lt;t&gt;
+  Haus [das] &lt;w&gt; Gebäude, in dem man wohnt &lt;d&gt; house, home &lt;t&gt;
+
+Rules
+- Translations: separate them with commas. A single translation can&#x27;t contain a comma.
+- Meanings: write one line per meaning. Lines with the same word are shown together.
+- Root: give related words the same root, usually the base word. A line without &lt;r&gt;
+  is its own root. Roots match regardless of capital letters and ignore ( ) and [ ].
+- Extra information: (text) is shown with the question, [text] only after answering.
+  Both are ignored when checking the answer.
+- Articles: count as part of the answer unless placed in ( ) or [ ], as in Haus [das].
+- Accents: required when part of the spelling (é, ü, ñ). Stress marks, as in
+  Russian вода́, can be included but aren&#x27;t checked.
+- Comments: lines starting with # are ignored.
+
+Creating a file with AI: give it these instructions, the language, level, topic and
+number of words, and ask for entry lines only, with no other text.</code></pre>
+</section>
 </div>
 <aside aria-labelledby="wl-library-title" class="wl-library">
 <div class="wl-library-header">
@@ -148,5 +190,25 @@ pensador [m]&lt;w&gt;pensar&lt;r&gt;persona que reflexiona&lt;d&gt;thinker&lt;t&
 <div class="footer-attribution"><span class="footer-logo-link"><img alt="VekaraCodes brushstroke logo" height="74" loading="lazy" src="../assets/vekaracodes-logo.webp" width="74"/></span><span>© 2026 VekaraCodes<br/><small>LexiconTriTrainer</small></span></div>
 <nav aria-label="Footer navigation" class="footer-links"><a href="../">Home</a><a href="../privacy-policy.html">Privacy Policy</a><a href="../">LexiconTriTrainer</a></nav>
 </div></footer>
+<script>
+(() => {
+  const button = document.getElementById('copy-ai-instructions');
+  const status = document.getElementById('ai-copy-status');
+  const instructions = document.querySelector('#ai-instructions-text code');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(instructions.textContent);
+      status.textContent = 'Copied!';
+    } catch (error) {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(instructions);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Instructions selected. Copy them manually.';
+    }
+  });
+})();
+</script>
 </body>
 </html>
