@@ -126,6 +126,43 @@
   #features .mode-screenshot { transition: none; }
   #features .mode-preview:hover .mode-screenshot { transform: none; }
 }
+/* Closed testing announcement */
+.testing-notice {
+  padding: 1.25rem 0 0;
+}
+.testing-notice .testing-panel {
+  box-sizing: border-box;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid rgba(23, 55, 34, 0.22);
+  border-left: 4px solid #1b8f61;
+  border-radius: 16px;
+  background: #e1efd9;
+  color: #173722;
+}
+.testing-notice h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  line-height: 1.3;
+}
+.testing-notice p {
+  margin: 0.5rem 0 0;
+}
+.testing-notice a:not(.button) {
+  color: #175c3c;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+.testing-notice .testing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.25rem;
+  margin-top: 0.9rem;
+}
+.testing-notice .testing-actions p {
+  margin: 0;
+  font-size: 0.93rem;
+}
 </style>
 </head>
 <body class="lt-home wl-v5">
@@ -146,6 +183,18 @@
 </div>
 </header>
 <main id="main">
+<section class="testing-notice" aria-labelledby="testing-title">
+<div class="shell">
+<div class="testing-panel">
+<h2 id="testing-title">The test version is now available for download!</h2>
+<p>LexiconTriTrainer is now available through Google Play closed testing. To become a tester, join the <a href="https://groups.google.com/g/lexicontritrainer-testers">lexicontritrainer-testers</a> Google Group and follow the instructions there to download and install the app safely from the official Google Play Store. Please use the same Google account for joining the group and opting in to the test.</p>
+<div class="testing-actions">
+<a class="button button-primary" href="https://groups.google.com/g/lexicontritrainer-testers">Join the testing group <span aria-hidden="true">→</span></a>
+<p>Further questions? Contact <a href="mailto:vekaracodes@gmail.com">vekaracodes@gmail.com</a>.</p>
+</div>
+</div>
+</div>
+</section>
 <section aria-labelledby="hero-title" class="hero">
 <div class="shell hero-grid">
 <div>
