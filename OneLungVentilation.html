@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One-Lung Ventilation Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE clinical work: anaesthesia workstation in theatre, calm until it alarms
+   IDEA the anaesthesia machine screen beside the patient monitor: sweeping Paw, flow and CO2 curves, numerics, settings knobs, rotameters
+   PICTURE live lungs: trachea and tube, four lobes sized by volume, atelectasis shaded, perfusion arrows, isolated side and shunt
+   COLOUR fixed monitor night: ground #090c0c, ink #e9f1ef; Paw orange, flow sky, CO2 yellow, SpO2 cyan, HR green, ABP red
+   TYPE Barlow Semi Condensed for numerics and headings, Barlow for text
+   LAYOUT laptop: ventilator 8 | monitor 4; settings 8 | lungs 4; gas | interventions | loops; trends 8 | events 4. Phone: sticky vitals strip, then stacked */
+:root{color-scheme:dark;--bg:#090c0c;--panel:#0f1515;--panel2:#152020;--line:#233434;--ink:#e9f1ef;--mute:#9fb3ae;--paw:#ff9f5a;--flow:#5ad1ff;--co2:#f6e05e;--spo2:#3fe0d0;--hr:#6ee06e;--abp:#ff6b6b;--warn:#ffb020;--red:#ff5a5f;--good:#5fe08a;--num:'Barlow Semi Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden}
+button,select,input,output{font:inherit;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px}
+h1{font:700 clamp(28px,3.6vw,42px)/1.05 var(--num);letter-spacing:-.02em;margin:0}
+.sub{margin:6px 0 0;color:var(--mute)}
+h2{font:600 19px/1.2 var(--num);margin:0}
+h3{font:600 15px/1.2 var(--num);margin:0;color:var(--mute)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--ink);font:600 16px var(--num);cursor:pointer;-webkit-appearance:none;appearance:none}
+.btn:hover{border-color:#3e5b58}
+.btn[aria-pressed=true]{background:#1f4a44;border-color:#3d8f86}
+.btn.pri{background:#1f3d39;border-color:#2f5a55}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--spo2);outline-offset:2px}
+.seg{display:flex;gap:3px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{flex:1 1 0;min-height:40px;min-width:44px;border:0;border-radius:7px;background:none;color:var(--mute);font:600 16px var(--num);cursor:pointer;padding:2px 10px;-webkit-appearance:none;appearance:none}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:#21403c;color:var(--ink)}
+.case{display:grid;grid-template-columns:auto minmax(0,19em) auto minmax(0,1fr);gap:10px 14px;align-items:center;margin:14px 0;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.lab{color:var(--mute);font-size:15px}
+select{min-height:44px;width:100%;font:500 16px Barlow,sans-serif;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:0 10px}
+.badge{font:600 15px var(--num);padding:3px 11px;border-radius:99px;white-space:nowrap;background:#1f3d39}
+.lv1{background:#3d3312;color:#ffd77a}.lv2{background:#4a2a12;color:#ffb27a}.lv3{background:#33204f;color:#d4bcff}
+.desc{margin:0;color:var(--mute);font-size:15px;line-height:1.4}
+.free{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.free select{width:auto;min-width:12em}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.c8{grid-column:span 8}.c4{grid-column:span 4}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;margin-bottom:8px}
+.hint{color:var(--mute);font-size:13px}
+.alarms{display:flex;flex-wrap:wrap;gap:6px;min-height:30px;align-items:center;margin-bottom:8px}
+.al{font:600 14px var(--num);padding:3px 10px;border-radius:6px;background:#3d3312;color:#ffd77a}
+.al.hi{background:#5a1418;color:#ffd0d1}
+.al.none{background:none;color:var(--mute);font-weight:500;padding-left:0}
+.wrow{display:grid;grid-template-columns:minmax(0,1fr) 196px;gap:10px;border-top:1px solid var(--line);padding:8px 0}
+.wrow:first-of-type{border-top:0}
+.wbox{position:relative;height:118px}
+.wbox canvas,.cbox canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 10px;align-content:center}
+.wn .t{grid-column:1/-1;font:600 15px var(--num);color:var(--c)}
+.n{display:flex;flex-direction:column;line-height:1.1}
+.n span{font-size:13px;color:var(--mute)}
+.n b{font:600 24px/1.05 var(--num);color:var(--c);font-variant-numeric:tabular-nums;white-space:nowrap}
+.n b small{font:500 13px var(--num);color:var(--mute);margin-left:3px}
+.mon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-content:start}
+.tile{display:flex;flex-direction:column;gap:2px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--ink);text-align:left}
+button.tile{cursor:pointer;-webkit-appearance:none;appearance:none}
+.tile .l{font-size:14px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.tile .v{font:600 clamp(26px,2.6vw,36px)/1 var(--num);color:var(--c,var(--ink));font-variant-numeric:tabular-nums;white-space:nowrap}
+.tile .v small{font:500 14px var(--num);color:var(--mute);margin-left:4px}
+.tile.big{grid-column:1/-1}
+.tile.big .v{font-size:clamp(44px,5vw,64px)}
+.tile.f1{border-color:#7a5a12;background:#1a1609}.tile.f2{border-color:#a3262b;background:#230d0f}
+.abg{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.abg h3{grid-column:1/-1}
+.abg .n b{font-size:20px;color:var(--ink)}
+.abg .n.lo b{color:#ffb3b5}.abg .n.hi b{color:#ffd77a}
+.modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.modes .seg{flex:1 1 300px}
+.sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+.set{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:6px 8px 2px;transition:opacity .2s}
+.set.off{opacity:.45}
+.set .sh2{display:flex;justify-content:space-between;gap:4px;font-size:13px;color:var(--mute);white-space:nowrap}
+.set .sh2 span:last-child{overflow:hidden;text-overflow:ellipsis}
+.sv{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;align-items:center;gap:2px}
+.sv output{text-align:center;font:600 26px/1.1 var(--num);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sv output small{font:500 13px var(--num);color:var(--mute);margin-left:2px}
+.st{height:36px;border:1px solid var(--line);border-radius:8px;background:#1b2a2a;font:600 20px/1 var(--num);cursor:pointer;-webkit-appearance:none;appearance:none;padding:0}
+.st:hover{background:#243838}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#2b4242}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--ink);border:3px solid #3d8f86;margin-top:-7px}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:#2b4242}
+input[type=range]::-moz-range-thumb{width:13px;height:13px;border-radius:50%;background:var(--ink);border:3px solid #3d8f86}
+.holds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:#3d8f86;margin:0}
+.lbox{position:relative;height:330px}
+.lbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.gas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end}
+.rot{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tube{position:relative;width:34px;height:150px;border:1px solid #3a5654;border-radius:17px 17px 6px 6px;background:linear-gradient(90deg,#0b1414,#172626 40%,#0b1414);overflow:hidden}
+.tube::before{content:'';position:absolute;inset:6px 0;background:repeating-linear-gradient(to top,transparent 0 13px,#37504e 13px 14px)}
+.bob{position:absolute;left:5px;right:5px;height:12px;border-radius:6px 6px 3px 3px;background:var(--c);border:1px solid #9fb3ae;bottom:2px;box-shadow:0 0 0 1px #0008}
+.rot .n{align-items:center}
+.rot .n b{font-size:20px}
+.rb{display:flex;gap:4px}
+.rb .st{width:44px;height:36px}
+.bag{position:relative;width:46px;height:150px;border:1px solid #3a5654;border-radius:20px;background:#0b1414;overflow:hidden}
+.bag i{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#5d7d7a,#2f4746);height:60%}
+.abs{position:relative;width:40px;height:150px;border:1px solid #3a5654;border-radius:6px;background:#0b1414;overflow:hidden}
+.abs i{position:absolute;left:0;right:0;top:0;background:#8a5cd6;height:5%}
+.abs::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,#ffffff10 0 4px,transparent 4px 8px)}
+.gasline{margin:10px 0 0;font-size:15px;color:var(--mute)}
+.gasline b{color:var(--ink);font-weight:600;white-space:nowrap}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:6px}
+.acts h3{grid-column:1/-1;margin-top:6px}
+.acts .btn{font-size:15px;min-height:42px;padding:0 8px;line-height:1.1}
+.loops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cbox{position:relative;height:200px;background:#0b1111;border-radius:8px}
+.trbox{position:relative;height:300px}
+.trbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.logp{display:flex;flex-direction:column}
+#log{list-style:none;margin:6px 0 0;padding:0;overflow-y:auto;flex:1 1 0;min-height:200px;font-size:15px}
+#log li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:8px;padding:5px 0;border-bottom:1px solid #1a2727;line-height:1.35}
+#log time{font:500 15px var(--num);color:var(--mute);font-variant-numeric:tabular-nums}
+#log .alarm span{color:#ff8a8e}#log .good span{color:var(--good)}#log .warn span{color:var(--warn)}#log .tx span{color:#7fe6da}
+.strip{display:none}
+details.panel{margin-top:14px}
+summary{cursor:pointer;font:600 19px var(--num);min-height:44px;display:flex;align-items:center}
+.prm{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px 18px;margin:8px 0 12px}
+.prm label{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.prm label b{color:var(--ink);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:500}
+.cols{columns:2 22em;column-gap:32px;font-size:15px;color:#cbd8d5}
+.cols h3{color:var(--ink);font-size:17px;margin:12px 0 4px;break-after:avoid}
+.cols p{margin:0 0 8px}
+code{font-size:14px;overflow-wrap:anywhere}
+.modal{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:16px;background:rgba(4,6,6,.74)}
+.card{width:min(560px,100%);max-height:calc(100% - 32px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h2{font-size:34px;line-height:1.05}
+.card.arrest h2{color:var(--red)}
+.card p{color:var(--mute);margin:8px 0 0}
+.card table{margin:12px 0 16px;font-size:15px}
+.card td{padding:6px 0;text-align:left;white-space:normal}.card td:last-child{text-align:right;padding-left:12px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.ovl{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:rgba(9,12,12,.55);pointer-events:none;border-radius:8px}
+.ovl b{font:700 40px/1 var(--num);color:var(--warn)}
+@media(max-width:1100px){.c8,.c4{grid-column:1/-1}.c4g{grid-column:span 6}.mon{grid-template-columns:repeat(4,minmax(0,1fr))}.tile.big{grid-column:span 2}.abg{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:900px){.case{grid-template-columns:auto minmax(0,1fr) auto}.desc{grid-column:1/-1}.c4g{grid-column:1/-1}.abg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){
+.grid{gap:10px}
+.strip{display:grid;position:sticky;top:0;z-index:8;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--bg);padding:6px 0;margin:0 0 6px}
+.strip .tile{padding:4px 8px;border-radius:8px}.strip .tile .l{font-size:13px}.strip .tile .v{font-size:22px}
+.wrow{grid-template-columns:minmax(0,1fr)}
+.wn{grid-template-columns:repeat(4,minmax(0,1fr))}
+.wn .t{display:none}
+.n b{font-size:20px}
+.wbox{height:96px}
+.mon{grid-template-columns:repeat(2,minmax(0,1fr))}.tile.big{grid-column:1/-1}
+.abg{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gas{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+.lbox{height:290px}
+.top .ctl{width:100%}.top .seg{flex:1 1 100%}.top .btn{flex:1}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div><h1>One-lung ventilation simulator</h1><p class="sub">Ventilator, gas exchange and circulation for thoracic anaesthesia teaching</p></div>
+  <div class="ctl">
+    <div class="seg" id="spd" role="group" aria-label="Simulation speed"></div>
+    <button class="btn" id="pause" type="button">Pause</button>
+    <button class="btn" id="new" type="button">New run</button>
+    <button class="btn" id="rep" type="button" title="Same random event times again">Replay</button>
+  </div>
+</header>
+
+<div class="case">
+  <label class="lab" for="case">Case</label>
+  <select id="case"></select>
+  <span class="badge" id="lvl"></span>
+  <p class="desc" id="desc"></p>
+  <div class="free" id="free">
+    <label class="lab" for="pat">Patient</label><select id="pat"></select>
+    <div class="seg" id="relax" role="group" aria-label="Muscle relaxation"><button type="button" data-r="1">Relaxed</button><button type="button" data-r="0">Breathing</button></div>
+  </div>
+</div>
+
+<div class="strip" id="strip" aria-hidden="true">
+  <button class="tile" type="button" id="x-time"><span class="l">Time</span><span class="v" id="xv-time">00:00</span></button>
+  <div class="tile" style="--c:var(--spo2)"><span class="l">SpO2</span><span class="v" id="xv-spo2">–</span></div>
+  <div class="tile" style="--c:var(--co2)"><span class="l">etCO2</span><span class="v" id="xv-et">–</span></div>
+  <div class="tile" style="--c:var(--paw)"><span class="l">Ppeak</span><span class="v" id="xv-pk">–</span></div>
+  <div class="tile" style="--c:var(--abp)"><span class="l">MAP</span><span class="v" id="xv-map">–</span></div>
+  <div class="tile" style="--c:var(--hr)"><span class="l">HR</span><span class="v" id="xv-hr">–</span></div>
+</div>
+
+<main class="grid">
+  <section class="panel c8" aria-label="Ventilator">
+    <div class="ph"><h2>Ventilator</h2><label class="chk" for="trig"><input type="checkbox" id="trig"> Show breath triggers</label></div>
+    <div class="alarms" id="alarms"></div>
+    <div class="wrow"><div class="wbox"><canvas id="wp" aria-label="Airway pressure curve"></canvas><div class="ovl" id="paused" hidden><b>Paused</b></div></div>
+      <div class="wn" style="--c:var(--paw)"><span class="t">Paw cmH2O</span>
+        <div class="n"><span>Ppeak</span><b id="n-pk">–</b></div><div class="n"><span>Pplat</span><b id="n-pl">–</b></div>
+        <div class="n"><span>PEEP</span><b id="n-pe">–</b></div><div class="n"><span id="n-cl">Cdyn</span><b id="n-c">–</b></div></div></div>
+    <div class="wrow"><div class="wbox"><canvas id="wf" aria-label="Flow curve"></canvas></div>
+      <div class="wn" style="--c:var(--flow)"><span class="t">Flow l/min</span>
+        <div class="n"><span>VTi ml</span><b id="n-vti">–</b></div><div class="n"><span>VTe ml</span><b id="n-vte">–</b></div>
+        <div class="n"><span>MV l/min</span><b id="n-mv">–</b></div><div class="n"><span>RR /min</span><b id="n-rr">–</b></div></div></div>
+    <div class="wrow"><div class="wbox"><canvas id="wc" aria-label="Capnogram"></canvas></div>
+      <div class="wn" style="--c:var(--co2)"><span class="t">CO2 kPa</span>
+        <div class="n"><span>etCO2</span><b id="n-et">–</b></div><div class="n"><span>FiCO2</span><b id="n-fic">–</b></div>
+        <div class="n"><span>FiO2 %</span><b id="n-fio">–</b></div><div class="n"><span>etO2 %</span><b id="n-eto">–</b></div></div></div>
+  </section>
+
+  <section class="panel c4" aria-label="Patient monitor">
+    <div class="ph"><h2>Patient</h2><span class="hint" id="patname"></span></div>
+    <div class="mon">
+      <button class="tile" type="button" id="t-time"><span class="l">Time</span><span class="v" id="v-time">00:00</span></button>
+      <div class="tile" id="t-temp"><span class="l">Temp</span><span class="v"><span id="v-temp">36.6</span><small>°C</small></span></div>
+      <div class="tile big" id="t-spo2" style="--c:var(--spo2)"><span class="l">SpO2 %</span><span class="v" id="v-spo2">–</span></div>
+      <div class="tile" id="t-hr" style="--c:var(--hr)"><span class="l">HR /min</span><span class="v" id="v-hr">–</span></div>
+      <div class="tile" id="t-abp" style="--c:var(--abp)"><span class="l">ABP mmHg</span><span class="v"><span id="v-abp">–</span><small id="v-map"></small></span></div>
+      <div class="abg"><h3>Arterial and mixed venous blood</h3>
+        <div class="n" id="g-ph"><span>pH</span><b>–</b></div><div class="n" id="g-pao2"><span>PaO2 kPa</span><b>–</b></div>
+        <div class="n" id="g-paco2"><span>PaCO2 kPa</span><b>–</b></div><div class="n" id="g-be"><span>BE</span><b>–</b></div>
+        <div class="n" id="g-sao2"><span>SaO2 %</span><b>–</b></div><div class="n" id="g-svo2"><span>SvO2 %</span><b>–</b></div>
+        <div class="n" id="g-hco3"><span>HCO3</span><b>–</b></div><div class="n" id="g-lac"><span>Lactate</span><b>–</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel c8" aria-label="Ventilator settings">
+    <div class="ph"><h2>Settings</h2><span class="hint">Keys: m v p g mode, a PSV, s SIMV, 1 lung isolation, Enter pause</span></div>
+    <div class="modes">
+      <div class="seg" id="mode" role="group" aria-label="Ventilation mode"></div>
+      <button class="btn" type="button" id="psv" aria-pressed="false">PSV</button>
+      <button class="btn" type="button" id="simv" aria-pressed="false">SIMV</button>
+    </div>
+    <div class="sets" id="sets"></div>
+    <div class="holds"><button class="btn" type="button" id="ihold">Insp. hold</button><button class="btn" type="button" id="ehold">Exp. hold</button><span class="hint" id="holdres"></span></div>
+  </section>
+
+  <section class="panel c4" aria-label="Lungs">
+    <div class="ph"><h2>Lungs</h2><span class="hint" id="lunghint"></span></div>
+    <div class="lbox"><canvas id="lungs" role="img" aria-label="Lungs diagram with volume, collapse and perfusion"></canvas></div>
+  </section>
+
+  <section class="panel c4 c4g" aria-label="Fresh gas and circle system">
+    <div class="ph"><h2>Fresh gas</h2><button class="btn" type="button" id="flush">O2 flush</button></div>
+    <div class="gas">
+      <div class="rot"><div class="tube"><i class="bob" id="bob-o2" style="--c:#e9f1ef"></i></div><div class="n"><span>O2 l/min</span><b id="fg-o2">0.5</b></div><div class="rb"><button class="st" type="button" data-g="o2" data-d="-1" aria-label="Less oxygen">−</button><button class="st" type="button" data-g="o2" data-d="1" aria-label="More oxygen">+</button></div></div>
+      <div class="rot"><div class="tube"><i class="bob" id="bob-air" style="--c:linear-gradient(90deg,#e9f1ef 50%,#1b1b1b 50%)"></i></div><div class="n"><span>Air l/min</span><b id="fg-air">1.0</b></div><div class="rb"><button class="st" type="button" data-g="air" data-d="-1" aria-label="Less air">−</button><button class="st" type="button" data-g="air" data-d="1" aria-label="More air">+</button></div></div>
+      <div class="rot"><div class="bag"><i id="bag"></i></div><div class="n"><span>Circle</span><b id="fg-bag">4.0 L</b></div></div>
+      <div class="rot"><div class="abs"><i id="absf"></i></div><div class="n"><span>Absorber</span><b id="fg-abs">ok</b></div></div>
+    </div>
+    <p class="gasline" id="gasline"></p>
+  </section>
+
+  <section class="panel c4 c4g" aria-label="Interventions">
+    <div class="ph"><h2>Interventions</h2></div>
+    <div class="acts" id="acts"></div>
+  </section>
+
+  <section class="panel c4 c4g" aria-label="Loops">
+    <div class="ph"><h2>Loops</h2><span class="hint">Last breath bright, previous dim</span></div>
+    <div class="loops"><div class="cbox"><canvas id="lpv" aria-label="Pressure volume loop"></canvas></div><div class="cbox"><canvas id="lfv" aria-label="Flow volume loop"></canvas></div></div>
+    <p class="hint" id="loophint" style="margin:8px 0 0"></p>
+  </section>
+
+  <section class="panel c8" aria-label="Trends">
+    <div class="ph"><h2>Trends</h2><span class="hint">Vertical lines mark events</span></div>
+    <div class="trbox"><canvas id="trend" aria-label="Trend strips"></canvas></div>
+  </section>
+
+  <section class="panel c4 logp" aria-label="Events"><h2>Events</h2><ol id="log"></ol></section>
+</main>
+
+<details class="panel" id="params">
+  <summary>Patient and model parameters</summary>
+  <p class="hint">Instructor controls; the '.' key opens this panel. Changes act on the running patient.</p>
+  <div class="prm" id="prm"></div>
+  <div class="scroll"><table><thead><tr><th>Lobe</th><th>Volume ml</th><th>Open %</th><th>Palv cmH2O</th><th>PAO2 kPa</th><th>PACO2 kPa</th><th>Perfusion %</th><th>HPV</th><th>VT ml</th></tr></thead><tbody id="units"></tbody></table></div>
+</details>
+
+<details class="panel">
+  <summary>Model notes</summary>
+  <div class="cols">
+    <h3>Lungs</h3><p>Four lobes (right and left, upper and lower), each with a sigmoid pressure–volume curve (Venegas), its own airway resistance with expiratory flow limitation, and a recruited fraction that opens and closes according to distributed opening and closing pressures. Closed lobes keep their perfusion as shunt; gas trapped behind a closed airway is absorbed.</p>
+    <h3>Airways and tube</h3><p>Single-lumen tube or double-lumen tube with flow-dependent (Rohrer) resistance, bronchi, and a 150 ml plug-flow dead space that shapes the capnogram. During one-lung ventilation the operated lung is open to air, on CPAP, or clamped.</p>
+    <h3>Gas exchange</h3><p>Alveolar O2, CO2 and N2 for every lobe; end-capillary O2 with diffusion limitation; Severinghaus dissociation with Bohr shift; the original CO2 curve with a Haldane effect; tissue CO2 and N2 stores; acid–base from Van Slyke; lactate from oxygen debt.</p>
+    <h3>Perfusion</h3><p>Distribution by lobe size, gravity in the lateral position, hypoxic pulmonary vasoconstriction (stimulus PAO2^0.62·PvO2^0.38, onset over minutes) and compression of capillaries by high alveolar pressure.</p>
+    <h3>Circle system</h3><p>Fresh gas from O2 and air rotameters, rebreathing, CO2 absorber with a colour-changing indicator, reservoir volume and venting. Low flows let the inspired oxygen drift.</p>
+    <h3>Circulation</h3><p>Cardiac output from venous return against intrathoracic pressure, myocardial oxygen and acidosis effects, and baroreflex. Gas trapping and tension pneumothorax lower blood pressure; sustained hypotension starts ischaemia. Arrest when MAP stays below 25 mmHg, SaO2 below 40 %, pH below 6.8 or temperature above 42.5 °C for 45 s.</p>
+    <h3>Time</h3><p>Fixed 5 ms steps. The original ran at about 4× real time, which is the default speed here.</p>
+  </div>
+</details>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="card" id="mcard" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <h2 id="mt"></h2><p id="mp"></p>
+    <table><tbody id="mtab"></tbody></table>
+    <div class="btns"><button class="btn" id="mr" type="button">Replay</button><button class="btn" id="mn" type="button">New run</button><button class="btn pri" id="mc" type="button">Continue</button></div>
+  </div>
+</div>
+
+<script>
+(()=>{'use strict';
+/* ================= One-lung ventilation simulator: physiology engine =================
+   Units: pressure cmH2O (mechanics) and kPa (gases), volume ml, flow ml/s, time s, content ml/l. */
+const PDRY=95.0, DT=0.005, NSLOW=10, DTS=DT*NSLOW, NCELL=15;
+const AIR=[0.2095,0,0.7905], OXY=[1,0,0];
+const UIDS=['R1','R2','L1','L2'];
+const TUBES={ett:{K1:2.5,K2:4.5},dlt:{K1:3.2,K2:6},dlt1:{K1:4.5,K2:11}};
+const RB=0.6;
+let W=null,PEND=null;
+
+// ---------- random, maths
+function rnd(){let t=(W.rs=(W.rs+0x6D2B79F5)>>>0);t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}
+const U=(a,b)=>a+(b-a)*rnd();
+const clamp=(x,a,b)=>x<a?a:x>b?b:x;
+function erf(x){const s=x<0?-1:1;x=Math.abs(x);const t=1/(1+0.3275911*x);return s*(1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-x*x))}
+const Phi=z=>0.5*(1+erf(z*0.7071067811865476));
+
+// ---------- blood gas chemistry
+function bohrF(pH,T,pco2){return Math.pow(10,0.024*(37-T)+0.40*(pH-7.40)+0.06*Math.log10(5.33/Math.max(0.3,pco2)))}
+function sat(p,f){const x=Math.max(0,p*7.5*f);return 1/(23400/(x*x*x+150*x+1e-6)+1)}          // Severinghaus
+function o2C(p,f){return 1.34*W.pt.Hb*sat(p,f)+0.225*Math.max(0,p)}                          // ml/l
+function o2P(C,f){let lo=0,hi=150;for(let i=0;i<30;i++){const m=0.5*(lo+hi);if(o2C(m,f)<C)lo=m;else hi=m}return 0.5*(lo+hi)}
+function co2C(p,S){return Math.pow(Math.max(0.05,p)*7.5/0.005,0.4347826)*10*(1+0.06*(1-S))}  // original curve + Haldane
+function co2P(C,S){const c=Math.max(1,C)/(10*(1+0.06*(1-S)));return 0.005*Math.pow(c,2.3)/7.5}
+function phOf(pco2,be){let lo=6.3,hi=8.0;const pm=Math.max(0.5,pco2)*7.5;for(let i=0;i<24;i++){const ph=0.5*(lo+hi),h=0.0307*pm*Math.pow(10,ph-6.1);if(0.93*(h-24.4+14.8*(ph-7.4))<be)lo=ph;else hi=ph}return 0.5*(lo+hi)}
+const hco3Of=(pco2,ph)=>0.0307*pco2*7.5*Math.pow(10,ph-6.1);
+
+// ---------- patients (70 kg adult). mech: whole respiratory system sigmoid V = a + b/(1+exp(-(P-c)/d))
+const BASE={name:'Normal',Hb:135,CO:5.0,VO2:230,RQ:0.8,be:0,lac:1.0,mech:{a:1390,b:2600,c:13,d:11},R:[6,6],kexp:[1,1],perf:[0.45,0.55],
+  Pc:[[-8,3],[-4,2.5]],Po:[20,6],tder:150,DL:25,qs:0.02,Vd:150,drive:1,co2set:5.3,r0:[1,1],T:36.6};
+const PATS={
+  normal:{...BASE},
+  asthma:{...BASE,name:'Asthma',R:[55,95],kexp:[1.8,2.8],perf:[0.5,0.5],Vd:160},
+  copd:{...BASE,name:'COPD',Hb:148,CO:4.5,VO2:220,be:5,mech:{a:1900,b:3300,c:8,d:12},R:[12,50],kexp:[1.6,4.8],perf:[0.76,0.24],
+    Pc:[[-6,3],[-3,3]],Po:[18,6],DL:11,qs:0.04,Vd:175,drive:0.6,co2set:6.3},
+  fibrosis:{...BASE,name:'Pulmonary fibrosis',mech:{a:700,b:1200,c:8,d:9},R:[7,7],Pc:[[-6,3],[-2,3]],Po:[24,6],tder:120,DL:6,qs:0.06,Vd:140,drive:1.2,co2set:5.0,VO2:240},
+  ards:{...BASE,name:'ARDS',Hb:100,CO:6.5,VO2:280,be:-4,lac:2.5,mech:{a:650,b:2000,c:15,d:9},R:[12,14],kexp:[1.2,1.3],perf:[0.4,0.6],
+    Pc:[[2,3],[10,4]],Po:[28,7],tder:25,DL:10,qs:0.05,drive:1.3,r0:[0.85,0.45],T:38.4},
+  pe:{...BASE,name:'Pulmonary embolism'},
+  mh:{...BASE,name:'Malignant hyperthermia'}
+};
+
+// ---------- default ventilator, fresh gas
+const VSET={VT:500,Pinsp:15,RR:12,PEEP:4,PS:8,IE:0.5,Pmax:40,pause:20,trig:2};
+
+// ---------- scenario helpers
+function log(msg,lvl){W.log.push({t:Math.round(W.t),msg,lvl:lvl||'info'})}
+function once(k,cond,msg,lvl){if(cond&&!W.sc.done[k]){W.sc.done[k]=1;if(msg)log(msg,lvl);return true}return false}
+const unit=id=>W.units.find(u=>u.id===id);
+
+function mkUnit(pt,id,lateral,dep){
+  const side=id[0],j=+id[1]-1,share=(side==='R'?0.55:0.45)*0.5,isDep=lateral&&side===dep;
+  return {id,side,j,share,a:pt.mech.a*share,b:pt.mech.b*share*(isDep?0.85:1),c:pt.mech.c,d:pt.mech.d,
+    Rb:pt.R[j],kexp:pt.kexp[j],rf:1,plug:1,perf:(side==='R'?0.55:0.45)*pt.perf[j],pe:1,
+    pc:pt.Pc[j][0]+(isDep?6:0),sc:pt.Pc[j][1],po:pt.Po[0]+(isDep?6:0),so:pt.Po[1],tder:pt.tder,
+    r:pt.r0[j],O2:0,CO2:0,N2:0,V:0,q:0,h:1,pm:5,Q:0,E:0.05,Pel:0,PA:0,Ru:10,chest:0,up:0}
+}
+function pelU(u,V){
+  const r=Math.max(0.01,u.r),x=V/r,b=u.b,z0=0.02,z1=0.98,z=(x-u.a)/b;let P,E;
+  if(z<z0){const s=u.d/(b*z0*(1-z0));P=u.c-u.d*Math.log(1/z0-1)-(z0-z)*b*s;E=s}
+  else if(z>z1){const s=u.d/(b*z1*(1-z1));P=u.c-u.d*Math.log(1/z1-1)+(z-z1)*b*s;E=s}
+  else{P=u.c-u.d*Math.log(1/z-1);E=u.d/(b*z*(1-z))}
+  u.E=E/r;return P+u.chest;
+}
+const volAt=(u,P)=>u.r*(u.a+u.b/(1+Math.exp(-(P-u.chest-u.c)/u.d)));
+
+// ---------- reset
+function reset(key,seed,keep){
+  const sc=SC[key],pkey=(keep&&keep.patient)||sc.patient||'normal',pt={...PATS[pkey]};
+  if(sc.mod)Object.assign(pt,sc.mod);
+  const old=W||{};
+  const thoracic=!!sc.thoracic, lateral=thoracic;
+  const op=sc.op||'R';
+  W={key,pkey,seed,rs:seed>>>0,t:0,k:0,paused:false,speed:old.speed||4,pt,thoracic,lateral,opSide:op,dep:op==='R'?'L':'R',
+    tube:thoracic?'dlt':'ett',olv:false,iso:'vent',cpapP:5,chestOpen:false,paClamp:0,relaxed:keep&&keep.relaxed!=null?keep.relaxed:sc.relaxed!==false,
+    disc:0,discT:0,secr:0,o2fail:false,qsx:0,
+    vent:{mode:sc.mode||'VCV',psv:false,simv:false,set:{...VSET,...(sc.vset||{})},phase:'exp',t:0,since:0,Ti:1.6,tf:1.3,tp:20,pc:4,pi:15,vgP:15,vti:0,qpk:0,ihold:false,ehold:false,plat:null,vgLim:false,kind:''},
+    fgf:{o2:0.5,air:1.0,flush:0,...(sc.fgf||{})},
+    circ:{O2:0,CO2:0,N2:0,Vmin:1200,Vmax:4500,abs:sc.abs!=null?sc.abs:90000,abs0:90000},
+    col:[],units:[],
+    bl:{Va:1000,Vv:3200,CaO2:185,CaCO2:490,CaN2:0,CvO2:140,CvCO2:530,CvN2:0,PvN2:60,St:0,Ct:400,Nt:0,CtN:15,lac:pt.lac*15,
+      PaO2:13,SaO2:0.98,PaCO2:5.3,pHa:7.4,PvO2:5.3,SvO2:0.75,PvCO2:6,pHv:7.37,fa:1,fv:1,CvO2min:30,be:pt.be,hco3:24,spo2:98},
+    cv:{CO:pt.CO,HR:70,MAP:80,PP:42,pit:7,rapX:0,contract:1,fluid:0,bleed:0,svrX:1,isch:0},
+    mh:{on:pkey==='mh',level:0},T:pt.T,metab:{VO2:pt.VO2,RQ:pt.RQ},
+    drug:{bd:0,vaso:0,dant:-1},mod:{bs:1,bsBase:1,bsResp:1,hpvInh:0,dl:1},
+    ptx:{R:{P:0,tens:false},L:{P:0,tens:false}},
+    act:{rm:0,scope:0,suction:0,flush:0,clampT:0},
+    sp:{t:0,Tc:5,Ti:1.4,A:6,vt:0,start:false},
+    qy:0,paw:4,cap:{c:0,o:0.4},
+    m:{st:'exp',vi:0,ve:0,pk:0,pee:4,etc:0,fic:9,fio:0,fion:0,eto:0,last:0,br:[],
+       ppeak:0,pplat:null,peep:4,vti:0,vte:0,mv:0,rr:0,etco2:0,fico2:0,fio2:0,eto2:0,cdyn:0,cstat:null,peepTot:null,peepTotT:-1,pplatHold:null,lim:false},
+    wave:{t:new Float32Array(16000),p:new Float32Array(16000),f:new Float32Array(16000),c:new Float32Array(16000),n:0,last:-1},
+    loop:{cur:[],prev:[],vol:0},marks:[],
+    al:{},alarms:[],log:[],tr:[],nextTr:0,sc:{done:{},p:{}},
+    st:{spo2:100,tLow:0,paco2:0,ph:8,map:300,ppeak:0,dp:0,peepi:0},crit:0,arrested:false,ended:false
+  };
+  const f=sc.fgf||{};
+  // units at PEEP, composition for current FiO2
+  const fgO2=(W.fgf.o2+0.21*W.fgf.air)/Math.max(0.1,W.fgf.o2+W.fgf.air);
+  W.units=UIDS.map(id=>mkUnit(pt,id,lateral,W.dep));
+  const FAO=Math.max(0.12,fgO2-0.07),FAC=5.3/PDRY,FAN=1-FAO-FAC;
+  for(const u of W.units){const V=volAt(u,W.vent.set.PEEP);u.O2=V*FAO;u.CO2=V*FAC;u.N2=V*FAN}
+  for(let i=0;i<NCELL;i++)W.col.push([FAO,FAC,FAN]);
+  if(pkey==='pe')peOn();
+  W.vdCell=pt.Vd/NCELL;
+  const cv=4000;W.circ.O2=cv*fgO2;W.circ.N2=cv*(1-fgO2);W.circ.CO2=0;
+  const B=W.bl;B.PvN2=FAN*PDRY;B.CaN2=0.13*B.PvN2;B.CvN2=B.CaN2;B.Nt=B.CtN*B.PvN2;B.St=B.Ct*6.0;
+  B.CaO2=o2C(FAO*PDRY-1,1);B.CvO2=B.CaO2-pt.VO2/60/(pt.CO*1000/60)*1000;
+  B.CaCO2=co2C(5.3,0.98);B.CvCO2=co2C(6.0,0.75);
+  // settle physiology before the clock starts
+  if(sc.pre)sc.pre();
+  const save=W.log;W.log=[];
+  for(let i=0;i<Math.round((sc.settle||150)/DT);i++)step(true);
+  W.log=save;W.t=0;W.k=0;W.m.last=0;W.m.st='exp';W.wave.n=0;W.tr=[];W.nextTr=0;W.marks=[];W.m.br=[];W.al={};
+  W.st={spo2:100,tLow:0,paco2:0,ph:8,map:300,ppeak:0,dp:0,peepi:0};W.crit=0;
+  if(sc.init)sc.init();
+  sample();PEND=null;
+}
+
+// ---------- airway network: trunk (Rohrer) -> per side bronchus -> units
+function solve(us,src,K1,K2){
+  const sides={};for(const u of us)(sides[u.side]||(sides[u.side]={us:[]})).us.push(u);
+  let G=0,S=0;const sl=Object.values(sides);
+  for(const s of sl){s.G=0;s.S=0;for(const u of s.us){const g=1/u.Ru;s.G+=g;s.S+=u.PA*g}s.Peq=s.S/s.G;s.Req=RB+1/s.G;G+=1/s.Req;S+=s.Peq/s.Req}
+  const Peq=S/G,Rp=1/G;let Pao,x,sg;
+  if(src.type==='Z'){Pao=Peq;x=0;sg=0}
+  else if(src.type==='P'){const dP=src.P-Peq;sg=Math.sign(dP);const B=K1+Rp,C=Math.abs(dP);x=K2>0?(-B+Math.sqrt(B*B+4*K2*C))/(2*K2):C/B;Pao=src.P}
+  else{x=Math.abs(src.Q)/1000;sg=Math.sign(src.Q);Pao=Peq+sg*(K1*x+K2*x*x+Rp*x)}
+  const PT=Pao-sg*(K1*x+K2*x*x);
+  for(const s of sl){const Qs=(PT-s.Peq)/s.Req,PS=PT-Qs*RB;for(const u of s.us)u.q=(PS-u.PA)/u.Ru*1000}
+  return {Pao,Q:sg*x*1000};
+}
+function advect(col,dV,Fin,dir){
+  const N=col.length,Vc=W.vdCell,out=[0,0,0];let rem=dV;
+  while(rem>1e-9){const d=Math.min(rem,Vc),a=d/Vc;
+    if(dir>0){const l=col[N-1];out[0]+=l[0]*d;out[1]+=l[1]*d;out[2]+=l[2]*d;
+      for(let i=N-1;i>0;i--){const c=col[i],p=col[i-1];c[0]+=(p[0]-c[0])*a;c[1]+=(p[1]-c[1])*a;c[2]+=(p[2]-c[2])*a}
+      const c=col[0];c[0]+=(Fin[0]-c[0])*a;c[1]+=(Fin[1]-c[1])*a;c[2]+=(Fin[2]-c[2])*a}
+    else{const f=col[0];out[0]+=f[0]*d;out[1]+=f[1]*d;out[2]+=f[2]*d;
+      for(let i=0;i<N-1;i++){const c=col[i],p=col[i+1];c[0]+=(p[0]-c[0])*a;c[1]+=(p[1]-c[1])*a;c[2]+=(p[2]-c[2])*a}
+      const c=col[N-1];c[0]+=(Fin[0]-c[0])*a;c[1]+=(Fin[1]-c[1])*a;c[2]+=(Fin[2]-c[2])*a}
+    rem-=d}
+  return out;
+}
+function transport(us,Qn,Fin,col){
+  let pO=0,pC=0,pN=0,inT=0,exh=null;
+  for(const u of us){
+    if(u.q<0){const V=Math.max(1e-6,u.V),dv=Math.min(-u.q*DT,0.5*V),fo=u.O2/V,fc=u.CO2/V,fn=u.N2/V;
+      u.O2-=fo*dv;u.CO2-=fc*dv;u.N2-=fn*dv;pO+=fo*dv;pC+=fc*dv;pN+=fn*dv}
+    else inT+=u.q*DT}
+  if(Qn>0){const dv=Qn*DT;if(col){const g=advect(col,dv,Fin,1);pO+=g[0];pC+=g[1];pN+=g[2]}else{pO+=Fin[0]*dv;pC+=Fin[1]*dv;pN+=Fin[2]*dv}}
+  else if(Qn<0){const dv=-Qn*DT,pt=pO+pC+pN;if(pt>1e-9){const k=Math.min(1,dv/pt),F=[pO/pt,pC/pt,pN/pt];
+    exh=col?advect(col,dv*k,F,-1):[F[0]*dv*k,F[1]*dv*k,F[2]*dv*k];pO*=1-k;pC*=1-k;pN*=1-k}}
+  if(inT>0){for(const u of us)if(u.q>0){const w=u.q*DT/inT;u.O2+=pO*w;u.CO2+=pC*w;u.N2+=pN*w}}
+  return exh;
+}
+function Rof(u){
+  const bs=1+(W.mod.bs-1)*(u.j?1.25:0.75);
+  return u.Rb*u.rf*u.plug*bs*(u.q<0?u.kexp:1)+1000*u.E*DT;
+}
+
+// ---------- ventilator
+function startMand(){
+  const v=W.vent,s=v.set,Tc=60/s.RR;
+  v.phase=v.mode==='VCV'?'flow':'pinsp';v.t=0;v.since=0;v.Ti=Tc*s.IE/(1+s.IE);v.tf=v.Ti*(1-s.pause/100);v.tp=s.pause;v.pc=s.PEEP;
+  v.pi=v.mode==='PCVVG'?v.vgP:s.Pinsp;v.vti=0;v.kind='M';newBreath();W.marks.push([W.t,v.simv?'SIMV':v.mode==='PCVVG'?'VG':v.mode]);
+}
+function startPS(){const v=W.vent;v.phase='ps';v.t=0;v.pc=v.set.PEEP;v.qpk=0;v.vti=0;v.kind='S';newBreath();W.marks.push([W.t,'PS'])}
+function endInsp(){
+  const v=W.vent,s=v.set;
+  if(v.kind==='M'&&v.mode==='PCVVG'){const C=v.vti/Math.max(1,v.pi);v.vgP=clamp(v.vgP+clamp((s.VT-v.vti)/Math.max(5,C),-3,3),3,Math.max(3,s.Pmax-s.PEEP));
+    v.vgLim=v.vgP>=s.Pmax-s.PEEP-0.1&&v.vti<0.9*s.VT}
+  v.phase='exp';v.t=0;v.kind='';
+}
+function ventCmd(){
+  const v=W.vent,s=v.set,P0=s.PEEP,Tc=60/s.RR;
+  v.t+=DT;v.since+=DT;
+  if(W.act.rm>0){W.act.rm-=DT;const el=12-W.act.rm,Pt=Math.min(40,s.Pmax),P=el<2?P0+(Pt-P0)*el/2:Pt;if(W.act.rm<=0){v.phase='exp';v.t=0;v.since=0}return{type:'P',P}}
+  const on=v.mode!=='OFF',trig=v.phase==='exp'&&v.t>0.35&&W.qy>s.trig*1000/60&&!W.disc;
+  if(v.phase==='exp'){
+    if(on){let due=v.since>=Tc;if(v.simv&&trig&&v.since>=0.6*Tc)due=true;else if(trig&&v.psv&&!due)startPS();
+      if(due&&v.phase==='exp'){if(v.ehold){v.ehold=false;v.phase='ehold';v.t=0}else startMand()}}
+    else if(trig&&v.psv)startPS();
+  }
+  if(v.phase==='flow'&&v.t>=v.tf)v.phase=v.tp>0?'pause':'expS';
+  if(v.phase==='pause'&&v.t>=v.Ti){v.plat=W.paw;v.phase=v.ihold?'ihold':'expS';v.ihold=false}
+  if(v.phase==='pinsp'&&v.t>=v.Ti){v.phase=v.ihold?'ihold':'expS';v.ihold=false}
+  if(v.phase==='ps'&&((v.t>0.25&&W.qy<0.25*v.qpk)||v.t>3))v.phase='expS';
+  if(v.phase==='ihold'&&v.t>=v.Ti+2){W.m.pplatHold=W.paw;v.plat=W.paw;log(`Inspiratory hold: Pplat ${W.paw.toFixed(0)} cmH2O`,'tx');v.phase='expS'}
+  if(v.phase==='ehold'&&v.t>=3){W.m.peepTot=W.paw;W.m.peepTotT=W.t;log(`Expiratory hold: total PEEP ${W.paw.toFixed(0)}, intrinsic ${Math.max(0,W.paw-P0).toFixed(0)} cmH2O`,'tx');startMand()}
+  if(v.phase==='expS')endInsp();
+  switch(v.phase){
+    case 'flow':return{type:'Q',Q:s.VT/v.tf};
+    case 'pause':case 'ihold':case 'ehold':return{type:'Z'};
+    case 'pinsp':{const tg=Math.min(s.Pmax,P0+v.pi);v.pc=Math.min(tg,v.pc+Math.max(2,tg-P0)/0.12*DT);return{type:'P',P:v.pc}}
+    case 'ps':{const tg=Math.min(s.Pmax,P0+s.PS);v.pc=Math.min(tg,v.pc+Math.max(2,s.PS)/0.1*DT);if(W.qy>v.qpk)v.qpk=W.qy;return{type:'P',P:v.pc}}
+    default:return{type:'P',P:P0};
+  }
+}
+function spont(){
+  if(W.relaxed||W.arrested)return 0;
+  const s=W.sp,B=W.bl;s.t+=DT;
+  if(s.t>=s.Tc){
+    const d=clamp((1+0.55*(B.PaCO2-W.pt.co2set)+0.3*Math.max(0,8-B.PaO2))*W.pt.drive,0.08,5);
+    const rr=clamp(11*Math.sqrt(d),5,40),VTt=6000/60*d*(60/rr);
+    s.Tc=60/rr;s.Ti=clamp(0.4*s.Tc,0.6,1.6);
+    if(s.vt>10)s.A*=clamp(Math.pow(VTt/s.vt,0.6),0.75,1.35);else s.A*=1.25;
+    s.A=clamp(s.A,0.5,35);s.t=0;s.vt=0;W.marks.push([W.t,'Effort']);
+  }
+  if(s.t<s.Ti){if(W.qy>0)s.vt+=W.qy*DT;return s.A*Math.sin(Math.PI*s.t/s.Ti)}
+  return 0;
+}
+
+// ---------- one integration step
+function step(settle){
+  const v=W.vent,s=v.set,pm=spont();
+  for(const u of W.units){u.V=u.O2+u.CO2+u.N2;u.Pel=pelU(u,u.V);const open=W.chestOpen&&u.side===W.opSide;u.PA=u.Pel+W.ptx[u.side].P-(open?0:pm);u.Ru=Rof(u)}
+  const vUs=W.units.filter(u=>!W.olv||u.side!==W.opSide),iUs=W.olv?W.units.filter(u=>u.side===W.opSide):[];
+  let cmd=ventCmd();
+  const tb=W.olv?TUBES.dlt1:TUBES[W.tube],K1=tb.K1+W.secr,K2=tb.K2;
+  const cV=W.circ.O2+W.circ.CO2+W.circ.N2;
+  if(!W.disc&&cV<W.circ.Vmin&&(cmd.type!=='Z')){const fg=(W.fgf.o2+W.fgf.air)*1000/60;
+    if(cmd.type==='Q')cmd={type:'Q',Q:Math.min(cmd.Q,fg)};else if(cmd.P>s.PEEP)cmd={type:'Z'};W.al.fgl=1}
+  if(W.disc)cmd={type:'P',P:0};
+  let res=solve(vUs,cmd,K1,K2);
+  W.m.lim=false;
+  if(cmd.type==='Q'&&res.Pao>s.Pmax){res=solve(vUs,{type:'P',P:s.Pmax},K1,K2);W.m.lim=true}
+  if(cmd.type!=='Q'&&res.Pao>=s.Pmax-0.05&&cmd.type==='P')W.m.lim=true;
+  W.paw=W.disc?0:res.Pao;W.qy=res.Q;
+  if(iUs.length){
+    const src=W.iso==='cpap'?{type:'P',P:W.cpapP}:W.iso==='air'?{type:'P',P:0}:{type:'Z'};
+    if(src.type==='Z')for(const u of iUs)u.q=0;else{const r=solve(iUs,src,TUBES.dlt1.K1,TUBES.dlt1.K2);transport(iUs,r.Q,W.iso==='cpap'?OXY:AIR,null)}
+  }
+  // circuit
+  const C=W.circ,cT=C.O2+C.CO2+C.N2,Fc=[C.O2/cT,C.CO2/cT,C.N2/cT];
+  const exh=transport(vUs,W.qy,W.disc?AIR:Fc,W.col);
+  const o2f=W.o2fail?0:W.fgf.o2+(W.act.flush>0?35:0);
+  C.O2+=(o2f+0.2095*W.fgf.air)*1000/60*DT;C.N2+=0.7905*W.fgf.air*1000/60*DT;
+  if(W.act.flush>0)W.act.flush-=DT;
+  if(W.disc){const tg=v.phase==='flow'?s.VT/v.tf:(v.phase==='pinsp'||v.phase==='ps')?800:0;if(tg>0){const k=Math.min(0.5,tg*DT/cT);C.O2*=1-k;C.CO2*=1-k;C.N2*=1-k}}
+  else{
+    if(W.qy>0){const dv=W.qy*DT;C.O2-=Fc[0]*dv;C.CO2-=Fc[1]*dv;C.N2-=Fc[2]*dv}
+    if(exh){W.m.co2acc=(W.m.co2acc||0)+exh[1];const eff=clamp(C.abs/(0.06*C.abs0),0,1),ab=exh[1]*eff;C.O2+=exh[0];C.N2+=exh[2];C.CO2+=exh[1]-ab;C.abs=Math.max(0,C.abs-ab)}
+  }
+  const cT2=C.O2+C.CO2+C.N2;if(cT2>C.Vmax){const k=(cT2-C.Vmax)/cT2;C.O2*=1-k;C.CO2*=1-k;C.N2*=1-k}
+  C.O2=Math.max(0,C.O2);C.CO2=Math.max(0,C.CO2);C.N2=Math.max(0,C.N2);
+  // capnometer / oxygen analyser at the Y-piece (side-stream, ~80 ms response)
+  const y=W.disc?AIR:W.col[0];W.cap.c+=(y[1]*PDRY-W.cap.c)*DT/0.08;W.cap.o+=(y[0]-W.cap.o)*DT/0.08;
+  if(v.phase==='flow'||v.phase==='pinsp'||v.phase==='pause'||v.phase==='ps')if(W.qy>0)v.vti+=W.qy*DT;
+  for(const u of W.units)if(u.q>0)u.vin=(u.vin||0)+u.q*DT;
+  exchange();
+  measure();
+  if(!settle&&(W.k%4===0))wave();
+  W.k++;W.t+=DT;
+  if(W.k%NSLOW===0)slow(settle);
+}
+
+// ---------- gas exchange, blood and tissues
+function exchange(){
+  const B=W.bl,pt=W.pt,Qt=Math.max(1,W.cv.CO*1000/60);
+  let sQ=0,sO=0,sC=0,sN=0,qsh=Qt*(pt.qs+W.qsx);
+  for(const u of W.units){
+    const qe=u.Q*u.r;qsh+=u.Q*(1-u.r);u.up=0;
+    if(qe<=1e-6||u.V<2){qsh+=qe;continue}
+    const V=u.V,PAO=u.O2/V*PDRY,PAC=u.CO2/V*PDRY,PAN=u.N2/V*PDRY,fA=B.fa;
+    let Pc=PAO;
+    if(PAO>B.PvO2+0.01){const beta=Math.max(1e-6,(o2C(PAO,fA)-B.CvO2)/(PAO-B.PvO2)/1000),DLu=pt.DL*0.125*u.share*u.r*W.mod.dl;Pc=PAO-(PAO-B.PvO2)*Math.exp(-DLu/(qe*beta))}
+    let up=qe*DT*(o2C(Pc,fA)-B.CvO2)/1000;if(up>0.3*u.O2)up=0.3*u.O2;
+    const cO=B.CvO2+up*1000/(qe*DT);
+    const cCe=co2C(PAC,sat(Pc,fA));let oc=qe*DT*(B.CvCO2-cCe)/1000;if(oc<-0.3*u.CO2)oc=-0.3*u.CO2;
+    const cC=B.CvCO2-oc*1000/(qe*DT);
+    let on=qe*DT*0.13*(B.PvN2-PAN)/1000;if(on<-0.3*u.N2)on=-0.3*u.N2;
+    u.O2=Math.max(0,u.O2-up);u.CO2=Math.max(0,u.CO2+oc);u.N2=Math.max(0,u.N2+on);u.up=up/DT;
+    sQ+=qe;sO+=qe*cO;sC+=qe*cC;sN+=qe*(0.13*B.PvN2-on*1000/(qe*DT));
+  }
+  const qT=sQ+qsh,ka=Math.min(1,qT*DT/B.Va);W.shuntF=qsh/qT;
+  B.CaO2+=((sO+qsh*B.CvO2)/qT-B.CaO2)*ka;B.CaCO2+=((sC+qsh*B.CvCO2)/qT-B.CaCO2)*ka;B.CaN2+=((sN+qsh*B.CvN2)/qT-B.CaN2)*ka;
+  // tissues: Fick extraction with a floor; deficit -> lactate
+  const dem=W.metab.VO2/60;let cvo=B.CaO2-dem/Qt*1000,vo2=dem;
+  if(cvo<B.CvO2min){cvo=B.CvO2min;vo2=Math.max(0,Qt*(B.CaO2-B.CvO2min)/1000)}
+  const def=Math.max(0,dem-vo2),lacP=def/22.4*3+(W.mh.level*0.03);
+  B.lac+=(lacP+pt.lac*15*0.000385-B.lac*0.000385)*DT;
+  const vco2=vo2*W.metab.RQ+lacP*22.4*0.9;
+  const PtC=B.St/B.Ct,cvc=co2C(PtC,B.SvO2);B.St+=(vco2-Qt*(cvc-B.CaCO2)/1000)*DT;
+  const PtN=B.Nt/B.CtN,PaN=B.CaN2/0.13;B.Nt-=Qt*0.13*(PtN-PaN)/1000*DT*0.3;
+  const kv=Math.min(1,Qt*DT/B.Vv);B.CvO2+=(cvo-B.CvO2)*kv;B.CvCO2+=(cvc-B.CvCO2)*kv;B.CvN2+=(0.13*(0.3*PtN+0.7*PaN)-B.CvN2)*kv;B.PvN2=B.CvN2/0.13;
+  W.vo2=vo2;W.vco2=vco2;W.o2def=def;
+}
+
+// ---------- monitoring
+function newBreath(){
+  const m=W.m,t=W.t;
+  if(m.last>0&&t-m.last>0.3){
+    m.vti=m.vi;m.vte=m.ve;m.ppeak=m.pk;m.peep=m.pee;m.etco2=m.etc;m.fico2=m.fic<9?m.fic:0;m.fio2=m.fion?m.fio/m.fion:m.fio2;m.eto2=m.eto;
+    m.cdyn=m.ppeak-m.peep>1?m.vte/(m.ppeak-m.peep):0;
+    const pl=W.vent.plat;m.pplat=pl;m.cstat=pl!=null&&pl-m.peep>0.5?m.vti/(pl-m.peep):null;W.vent.plat=null;
+    m.br.push([t,m.vte]);while(m.br.length&&m.br[0][0]<t-60)m.br.shift();
+    const win=60/Math.max(15,Math.min(60,t));m.mv=m.br.reduce((a,b)=>a+b[1],0)/1000*win;m.rr=m.br.length*win;
+    W.loop.prev=W.loop.cur;
+    let ps=0,vs=0;for(const u of W.units){if(W.olv&&u.side===W.opSide)continue;ps+=u.PA*u.V;vs+=u.V}m.palvEE=vs?ps/vs:0;
+    const pe=(m.co2acc||0)/Math.max(1,m.ve)*PDRY;m.vdvt=W.bl.PaCO2>0.5&&m.ve>20?clamp((W.bl.PaCO2-pe)/W.bl.PaCO2,0,1):m.vdvt;
+    for(const u of W.units)u.vt=u.vin||0;
+  }
+  m.co2acc=0;for(const u of W.units)u.vin=0;
+  W.loop.cur=[];W.loop.vol=0;
+  m.st='insp';m.last=t;m.vi=0;m.ve=0;m.pk=0;m.etc=0;m.fic=9;m.fio=0;m.fion=0;
+}
+function measure(){
+  const m=W.m,q=W.qy,v=W.vent,ventInsp=v.phase!=='exp';
+  if(m.st!=='insp'&&!ventInsp&&q>30&&W.t-m.last>0.6)newBreath();
+  else if(m.st==='insp'&&q<-15)m.st='exp';
+  if(q>0)m.vi+=q*DT;else m.ve-=q*DT;
+  if(W.paw>m.pk)m.pk=W.paw;
+  if(m.st==='insp'){if(W.cap.c<m.fic)m.fic=W.cap.c;m.fio+=W.cap.o;m.fion++}else{if(W.cap.c>m.etc)m.etc=W.cap.c;m.eto=W.cap.o}
+  if(!ventInsp)m.pee=W.paw;
+  W.loop.vol+=q*DT;
+}
+function wave(){
+  const w=W.wave,i=w.n%16000;w.t[i]=W.t;w.p[i]=W.paw;w.f[i]=W.qy*0.06;w.c[i]=W.cap.c;w.n++;
+  if(w.n%2===0){W.loop.cur.push([W.paw,W.loop.vol,W.qy*0.06]);if(W.loop.cur.length>600)W.loop.cur.shift()}
+}
+
+// ---------- slow loop (every 50 ms)
+function slow(settle){
+  const B=W.bl,dt=DTS,pt=W.pt;
+  timers(dt);
+  for(const u of W.units){const o=W.chestOpen&&u.side===W.opSide;u.chest=o?6:0;u.pcx=o?(W.olv&&W.iso==='cpap'?3:8):0}
+  // cache blood gases
+  B.PaCO2=co2P(B.CaCO2,B.SaO2);B.pHa=phOf(B.PaCO2,B.be);B.fa=bohrF(B.pHa,W.T,B.PaCO2);
+  B.PaO2=o2P(B.CaO2,B.fa);B.SaO2=sat(B.PaO2,B.fa);B.hco3=hco3Of(B.PaCO2,B.pHa);
+  B.PvCO2=co2P(B.CvCO2,B.SvO2);B.pHv=phOf(B.PvCO2,B.be);B.fv=bohrF(B.pHv,W.T,B.PvCO2);
+  B.PvO2=o2P(B.CvO2,B.fv);B.SvO2=sat(B.PvO2,B.fv);B.CvO2min=o2C(2.0,B.fv);
+  B.be=pt.be-(B.lac/15-pt.lac)*1.0;
+  // pulse oximeter: ~10 s circulation delay + averaging
+  W.spq=W.spq||[];W.spq.push(B.SaO2);if(W.spq.length>200)W.spq.shift();const sd=W.spq[0];B.spo2+=(sd*100-B.spo2)*dt/4;
+  // recruitment / derecruitment, HPV, alveolar pressure average
+  const Pv=B.PvO2;
+  for(const u of W.units){
+    const P=u.Pel-u.chest,fo=Phi((P-u.po)/u.so),fc=1-Phi((P-u.pc-(u.pcx||0))/u.sc),FAO=u.V>1?u.O2/u.V:0;
+    u.r=clamp(u.r+(fo*(1-u.r)/2.5-fc*u.r/u.tder*(0.6+0.8*FAO))*dt,0.01,1);
+    u.pm+=(P-u.pm)*dt/4;
+    const PAO=u.V>1?FAO*PDRY:Pv,Ps=u.r*Math.pow(Math.max(0.1,PAO),0.62)*Math.pow(Math.max(0.5,Pv),0.38)+(1-u.r)*Pv;
+    const hv=1/(1+Math.pow(Ps/6.5,3)),ht=1-0.75*hv*(1-W.mod.hpvInh);u.h+=(ht-u.h)*dt/150;
+  }
+  // perfusion distribution
+  let S=0;
+  for(const u of W.units){let w=u.perf*u.h*u.pe*clamp(1-0.035*Math.max(0,u.pm-10),0.25,1);
+    if(W.lateral)w*=u.side===W.dep?1.35:0.65;
+    if(W.paClamp>0&&u.side===W.opSide)w*=0.08;
+    w/=1+W.ptx[u.side].P/12;u.w=w;S+=w}
+  const qp=W.cv.CO*1000/60*(1-pt.qs-W.qsx);for(const u of W.units)u.Q=qp*u.w/S;
+  if(W.paClamp>0&&W.paClamp<1e8){W.paClamp-=dt;if(W.paClamp<=0){W.paClamp=0;log('Surgeon releases the pulmonary artery')}}
+  // tension pneumothorax builds with each positive-pressure breath
+  for(const sd of ['R','L']){const x=W.ptx[sd];if(x.tens&&W.qy>0&&(!W.olv||sd!==W.opSide))x.P=Math.min(28,x.P+0.0007*W.qy*dt);
+    if(x.reT>0){x.reT-=dt;if(x.reT<=0){x.tens=true;log(`Pneumothorax re-accumulating (${sd==='L'?'left':'right'})`,'alarm')}}}
+  // drugs
+  const d=W.drug;
+  if(d.bd>0){d.bd-=dt}
+  const bsT=W.mod.bsBase*(d.bd>0?W.mod.bsResp:1);W.mod.bs+=(bsT-W.mod.bs)*dt/(d.bd>0?90:60);
+  d.vaso=Math.max(0,d.vaso-d.vaso*dt/240);
+  if(W.mh.on){const dant=d.dant>=0&&W.t-d.dant>90;W.mh.level=clamp(W.mh.level+(dant?-1/420:1/600)*dt,0,1)}
+  const mh=W.mh.level;W.T+=((0.25*mh)/60-(W.T-pt.T)*(mh<0.05?0.002:0)/60)*dt;
+  W.metab.VO2=pt.VO2*(1+2.6*mh)*Math.pow(1.07,W.T-37);W.metab.RQ=pt.RQ+0.2*mh;
+  // haemodynamics
+  circ(dt);
+  if(W.sc.p&&SC[W.key].update&&!settle)SC[W.key].update(W.t);
+  if(!settle){alarms();stats(dt);if(W.t>=W.nextTr){sample();W.nextTr+=5}}
+}
+function circ(dt){
+  const c=W.cv,B=W.bl;
+  let pit=0,vs=0;for(const u of W.units){if(W.chestOpen&&u.side===W.opSide)continue;pit+=(u.Pel+W.ptx[u.side].P)*u.V;vs+=u.V}
+  c.pit+=((vs>0?pit/vs:0)-c.pit)*dt/4;
+  const tr=W.chestOpen?0.25:0.35,rap=2+tr*c.pit+c.rapX+0.45*Math.max(W.ptx.R.P,W.ptx.L.P);
+  const pms=22+2.5*c.fluid+4*W.drug.vaso-c.bleed,fpre=clamp((pms-rap)/(22-(2+0.35*7)),0.02,1.3);
+  c.isch=clamp(c.isch+(c.MAP<55?(55-c.MAP)/25:-0.4)*dt/150,0,1);
+  const Sa=B.SaO2,fmyo=clamp((Sa*100-35)/35,0.05,1)*clamp((B.pHa-6.75)/0.35,0.05,1)*c.contract*(W.T>41.5?0.6:1)*(1-0.65*c.isch);
+  let hr=70*(1+0.5*(1-c.MAP/80))+4*(B.PaCO2-5.3)+45*clamp((0.92-Sa)/0.25,0,1)+55*W.mh.level+10*W.drug.vaso;
+  if(Sa<0.6)hr*=clamp((Sa-0.25)/0.35,0.15,1);if(B.pHa<7)hr*=clamp((B.pHa-6.7)/0.3,0.3,1);
+  hr=clamp(hr,20,190);c.HR+=(hr-c.HR)*dt/5;
+  const co=W.arrested?0.3:W.pt.CO*fpre*fmyo*Math.pow(c.HR/70,0.25)*(1+0.6*W.mh.level);
+  c.CO+=(Math.max(0.2,co)-c.CO)*dt/3;
+  const svr=(1+0.6*(1-Math.min(1,fpre*fmyo)))*(1+0.5*W.drug.vaso)*(1-0.06*Math.max(0,B.PaCO2-6))*(1-0.25*W.mh.level)*c.svrX;
+  c.MAP+=(clamp(80*(c.CO/W.pt.CO)*svr,8,200)-c.MAP)*dt/2;c.PP=clamp(42*(c.CO/W.pt.CO)*(70/c.HR),4,80);
+}
+function alarms(){
+  const m=W.m,B=W.bl,v=W.vent,on=v.mode!=='OFF',a=[];
+  const ap=W.t-m.last>20&&W.t>20;if(W.t-m.last>15&&W.t>15){m.mv=0;m.rr=0;m.br=[]}
+  if(W.disc&&on)a.push(['Disconnection','hi']);
+  else if(ap)a.push(['Apnoea','hi']);
+  if(m.lim)W.al.limT=W.t;if(W.al.limT!=null&&W.t-W.al.limT<4)a.push(['Paw high: Pmax reached','hi']);
+  if(B.spo2<85)a.push(['SpO2 critical','hi']);else if(B.spo2<90)a.push(['SpO2 low','med']);
+  if(W.cv.MAP<55)a.push(['ABP low','hi']);
+  const cT=W.circ.O2+W.circ.CO2+W.circ.N2;if(cT<W.circ.Vmin+50)a.push(['Fresh gas low','med']);
+  if(W.o2fail)a.push(['O2 supply failure','hi']);
+  if(m.fio2&&m.fio2<0.25)a.push(['FiO2 low','hi']);
+  if(!ap&&m.mv<2&&W.t>30)a.push(['MV low','med']);
+  if(v.mode==='VCV'&&m.vti<0.85*v.set.VT&&W.t>15&&!W.disc)a.push(['Set VT not delivered','med']);
+  if(v.mode==='PCVVG'&&v.vgLim)a.push(['VT not reached at Pmax','med']);
+  if(m.etco2>7)a.push(['etCO2 high','med']);else if(m.etco2<3&&m.mv>1&&W.t>30)a.push(['etCO2 low','med']);
+  if(m.fico2>0.6)a.push(['Inspired CO2','med']);
+  if(W.cv.HR>130||W.cv.HR<45)a.push([`HR ${W.cv.HR>130?'high':'low'}`,'med']);
+  if(W.T>38.5)a.push(['Temperature high','med']);
+  W.alarms=a;
+}
+function stats(dt){
+  const s=W.st,B=W.bl,m=W.m,c=W.cv;
+  s.spo2=Math.min(s.spo2,B.spo2);if(B.spo2<90)s.tLow+=dt;s.paco2=Math.max(s.paco2,B.PaCO2);s.ph=Math.min(s.ph,B.pHa);s.map=Math.min(s.map,c.MAP);
+  s.ppeak=Math.max(s.ppeak,m.ppeak);if(m.pplat!=null)s.dp=Math.max(s.dp,m.pplat-m.peep);
+  if(m.peepTot!=null)s.peepi=Math.max(s.peepi,m.peepTot-W.vent.set.PEEP);
+  const crit=c.MAP<25||B.SaO2<0.4||B.pHa<6.8||W.T>42.5;W.crit=crit?W.crit+dt:0;
+  if(W.crit>=45&&!W.arrested){W.arrested=true;log('Cardiac arrest','alarm');PEND='arrest'}
+  if(!W.ended&&W.t>=SC[W.key].dur){W.ended=true;log('End of scenario','good');if(!PEND)PEND='end'}
+}
+function sample(){const B=W.bl,m=W.m;W.tr.push([Math.round(W.t),+B.spo2.toFixed(1),+B.PaO2.toFixed(1),+B.PaCO2.toFixed(2),+m.etco2.toFixed(2),Math.round(W.cv.MAP),Math.round(m.ppeak),+B.pHa.toFixed(3)]);if(W.tr.length>2000)W.tr.shift()}
+
+// ---------- events and interventions
+function peOn(){for(const u of W.units||[])if(u.j===1)u.pe=0.12;W.cv.contract=0.7;W.cv.rapX=5;W.qsx=0.08;W.mod.bsBase=1.4;W.peOn=true}
+function olvOn(on){
+  if(on===W.olv)return;
+  W.olv=on;W.iso=on?'air':'vent';
+  if(on){log(`One-lung ventilation: ${W.opSide==='R'?'right':'left'} lung isolated, lumen open to air`,'tx');W.tube='dlt'}
+  else{log('Two-lung ventilation','tx');W.paClamp=0}
+}
+const ACT={
+  rm(){if(W.act.rm>0)return;W.act.rm=12;log(`Recruitment manoeuvre ${Math.min(40,W.vent.set.Pmax)} cmH2O for 10 s`+(W.vent.set.Pmax<40?' (limited by Pmax)':''),'tx')},
+  ihold(){W.vent.ihold=true;log('Inspiratory hold requested','tx')},
+  ehold(){W.vent.ehold=true;log('Expiratory hold requested','tx')},
+  suction(){let f=false;if(W.secr>0){W.secr=0;f=true}for(const u of W.units)if(u.plug>1){u.plug=1;f=true}
+    W.disc=Math.max(W.disc,1);W.discT=6;log(f?'Suction: secretions cleared':'Suction: little in the tube','tx')},
+  scope(){if(W.act.scope>0)return;W.act.scope=45;log('Fibreoptic check started','tx')},
+  bd(){W.drug.bd=1200;log('Bronchodilator given','tx')},
+  vaso(){W.drug.vaso=Math.min(1.6,W.drug.vaso+0.8);log('Vasopressor bolus','tx')},
+  fluid(){if(W.cv.fluid>=4){log('Fluid: no further response expected','tx');return}W.cv.fluid+=1;log('Fluid bolus 500 ml','tx')},
+  dant(){if(W.drug.dant<0){W.drug.dant=W.t;log('Dantrolene 2.5 mg/kg','tx')}},
+  needle(){let f=false;for(const s of['R','L']){const x=W.ptx[s];if(x.tens||x.P>3){x.P=2;x.tens=false;f=true;if(x.recur)x.reT=x.recur}}
+    log(f?'Needle decompression: rush of air':'Needle decompression: no air','tx')},
+  absorber(){if(W.sc.p&&W.sc.p.badAbs){W.sc.p.badAbs=false;log('Spare canister is also exhausted','alarm');return}W.circ.abs=W.circ.abs0;log('CO2 absorber changed','tx')},
+  flush(){if(W.o2fail){log('O2 flush: no flow','alarm');return}W.act.flush=4;log('O2 flush','tx')},
+  reconnect(){if(W.disc){W.disc=0;W.discT=0;log('Circuit reconnected','tx')}else log('Circuit is connected','tx')},
+  disc20(){W.disc=1;W.discT=20;log('Circuit disconnected for 20 s','tx')},
+  olv(){if(!W.thoracic&&W.key!=='free'){log('No double-lumen tube in this case','tx');return}if(!W.olv){W.tube='dlt';W.lateral=W.lateral||W.key==='free'}olvOn(!W.olv);if(!W.olv&&W.iso==='cpap')W.iso='vent'},
+  cpap(){if(!W.olv){log('CPAP needs one-lung ventilation','tx');return}W.iso=W.iso==='cpap'?'air':'cpap';log(W.iso==='cpap'?'CPAP 5 cmH2O O2 to the operated lung':'CPAP off, lumen open to air','tx');if(W.iso==='cpap'&&W.thoracic)log('Surgeon: the lung is coming up','info')},
+  clamp(){if(!W.olv){log('Clamping needs one-lung ventilation','tx');return}if(W.paClamp>0){log('Pulmonary artery already clamped','tx');return}
+    if(W.sc.p&&W.sc.p.pneum){W.paClamp=1e9;log('Surgeon clamps the pulmonary artery','tx')}else{W.paClamp=240;log('Surgeon compresses the pulmonary artery for 4 min','tx')}}
+};
+function act(name){if(ACT[name])ACT[name]()}
+// timers handled in slow: suction disconnection, scope
+function timers(dt){
+  if(W.discT>0){W.discT-=dt;if(W.discT<=0&&W.disc===1){W.disc=0;W.discT=0}}
+  if(W.act.scope>0){W.act.scope-=dt;if(W.act.scope<=0){let f=false;for(const u of W.units)if(u.rf>1.5){u.rf=1;f=true}
+    log(f?'Fibrescope: tube displaced, repositioned':'Fibrescope: tube position correct','tx')}}
+}
+
+// ---------- scenarios
+function thoracicCommon(){
+  const p=W.sc.p;
+  once('cut',W.t>=p.cut,`${W.key==='fib'?'Ports placed':'Thoracotomy'}: ${W.opSide==='R'?'right':'left'} chest open`);if(W.t>=p.cut)W.chestOpen=true;
+  if(once('olv',W.t>=p.olv,`Surgeon: deflate the ${W.opSide==='R'?'right':'left'} lung`,'info'))olvOn(true);
+  if(W.olv&&W.iso==='cpap'&&W.t>p.olv&&((W.t|0)%120===0))once('cp'+(W.t|0),true,'Surgeon: the lung keeps inflating','info');
+}
+const SC={
+  free:{name:'Free play',level:'Sandbox',dur:Infinity,desc:'Pick a patient and situation and experiment. No events; one-lung ventilation is available from the interventions.',free:true},
+  rul:{name:'Right upper lobectomy',level:'Challenging',patient:'normal',thoracic:true,dur:1800,mod:{qs:0.04,VO2:270,Hb:118,CO:4.6},
+    desc:'Obese 68-year-old smoker, left lateral position, left-sided double-lumen tube. The surgeon will ask for one-lung ventilation; expect hypoxaemia, secretions and tube displacement during hilar dissection.',
+    init(){const p=W.sc.p={cut:U(50,90),olv:U(100,150),secr:U(600,900),disp:U(950,1300),reexp:1650};log('Left lateral position, double-lumen tube checked. Two-lung ventilation')},
+    update(t){const p=W.sc.p;thoracicCommon();
+      if(once('se',t>=p.secr,'',''))unit('L2').plug=6;
+      if(once('di',t>=p.disp,'Hilar traction',''))unit('L1').rf=400;
+      if(once('re',t>=p.reexp,'Lobectomy done: re-expand and ventilate both lungs','good')){olvOn(false);W.iso='vent'}}},
+  copd:{name:'COPD lobectomy',level:'Challenging',patient:'copd',thoracic:true,dur:1800,
+    desc:'Severe COPD with gas trapping. Watch intrinsic PEEP, CO2 and blood pressure; bronchospasm is likely and a bulla on the ventilated side may rupture.',
+    init(){const p=W.sc.p={cut:U(50,90),olv:U(100,150),bs:U(420,720),ptx:rnd()<0.3?U(1000,1500):1e9,baro:0};log('COPD (FEV1 35 %), left lateral, double-lumen tube. Two-lung ventilation')},
+    update(t){const p=W.sc.p;thoracicCommon();
+      if(once('bs',t>=p.bs,'Wheeze, rising airway pressure','alarm')){W.mod.bsBase=2.4;W.mod.bsResp=0.5}
+      if(W.olv&&W.m.pplat!=null)p.baro+=Math.max(0,W.m.pplat-28)*DTS;
+      if(once('px',t>=p.ptx||p.baro>3000,'','')){W.ptx.L.tens=true}}},
+  asthma:{name:'Severe asthma',level:'Challenging',patient:'asthma',dur:1500,vset:{RR:16,VT:550},
+    desc:'Bronchospasm right after intubation for an emergency laparotomy. Dynamic hyperinflation will cost blood pressure if expiration is too short.',
+    pre(){W.cv.fluid=-1.5;W.mod.bsBase=1.3;W.mod.bs=1.3},
+    init(){W.sc.p={plug:U(600,900)};W.mod.bsBase=2.05;W.mod.bsResp=0.5;log('Rapid-sequence induction for laparotomy; bagged fast. Wheeze, high airway pressures','alarm')},
+    update(t){const p=W.sc.p;if(once('pl',t>=p.plug,'',''))unit('R2').plug=8}},
+  fib:{name:'Fibrosis, VATS biopsy',level:'Hard',patient:'fibrosis',thoracic:true,op:'L',dur:1500,
+    desc:'Stiff lungs with diffusion limitation, one-lung ventilation for a wedge biopsy. Pressures and oxygenation leave little room.',
+    init(){W.sc.p={cut:U(50,90),olv:U(100,150)};log('Pulmonary fibrosis, right lateral for a left wedge biopsy, double-lumen tube')},
+    update(t){thoracicCommon()}},
+  ards:{name:'ARDS laparotomy',level:'Challenging',patient:'ards',dur:1800,vset:{VT:420,RR:20,PEEP:10},fgf:{o2:2,air:1},
+    desc:'Septic patient with ARDS for laparotomy. Recruitable lung that collapses quickly; a circuit disconnection is likely during the case.',
+    init(){W.sc.p={disc:U(600,1000)};log('ARDS, septic. Transferred on PEEP 10, VT 420, RR 20')},
+    update(t){const p=W.sc.p;if(once('dc',t>=p.disc,'Surgeon leans on the circuit','alarm')){W.disc=2}}},
+  pe:{name:'Pulmonary embolism',level:'Challenging',patient:'normal',dur:1800,
+    desc:'Hip arthroplasty. Something will happen at cementing.',
+    init(){W.sc.p={pe:U(240,480)};W.sc.p.res=W.sc.p.pe+U(600,900);log('Hip arthroplasty under way')},
+    update(t){const p=W.sc.p;if(once('pe',t>=p.pe,'Cementing of the femoral component','info'))peOn();
+      if(once('res',t>=p.res,'','')){for(const u of W.units)if(u.pe<1)u.pe=0.5;W.cv.contract=0.85;W.cv.rapX=2;W.qsx=0.03;W.mod.bsBase=1}}},
+  mh:{name:'Malignant hyperthermia',level:'Challenging',patient:'normal',dur:1800,
+    desc:'Laparoscopic surgery under volatile anaesthesia after succinylcholine. Watch the capnogram.',
+    init(){W.sc.p={on:U(120,300)};log('Laparoscopic cholecystectomy, sevoflurane')},
+    update(t){if(once('mh',t>=W.sc.p.on,'',''))W.mh.on=true}},
+  kob:{name:'Kobayashi Maru',level:'No-win',patient:'copd',thoracic:true,dur:Infinity,mod:{R:[15,60],CO:4.2},
+    desc:'Right pneumonectomy in severe COPD with pulmonary hypertension. Everything that can go wrong will. It cannot be won; the test is how you run it.',
+    init(){const p=W.sc.p={cut:U(40,70),olv:U(80,110),bs:U(150,240),disp:U(300,420),abs:U(420,540),ptx:U(540,660),bleed:U(660,780),o2:U(780,900),rv:U(840,960),pneum:true};
+      log('Right pneumonectomy. Severe COPD, pulmonary hypertension')},
+    update(t){const p=W.sc.p;thoracicCommon();
+      if(once('bs',t>=p.bs,'Severe bronchospasm','alarm')){W.mod.bsBase=2.6;W.mod.bsResp=0.75}
+      if(once('di',t>=p.disp,'Hilar traction',''))unit('L1').rf=400;
+      if(W.sc.done.di&&!W.sc.done.di2&&unit('L1').rf===1&&!p.redisp)p.redisp=t+U(150,240);
+      if(p.redisp&&once('di2',t>=p.redisp,'Hilar traction again',''))unit('L1').rf=400;
+      if(once('ab',t>=p.abs,'','')){W.circ.abs=0;p.badAbs=true}
+      if(once('px',t>=p.ptx,'','')){W.ptx.L.tens=true;W.ptx.L.recur=120}
+      if(once('bl',t>=p.bleed,'Surgeon: bleeding from the pulmonary artery!','alarm'))p.bleeding=true;
+      if(p.bleeding){W.cv.bleed=Math.min(24,W.cv.bleed+DTS*1.6/60);const h0=W.pt.Hb,h1=Math.max(60,h0-DTS*3/60),k=h1/h0;W.pt.Hb=h1;W.bl.CaO2*=k;W.bl.CvO2*=k}
+      if(once('o2',t>=p.o2,'Pipeline O2 pressure lost','alarm'))W.o2fail=true;
+      if(once('rv',t>=p.rv,'Right ventricle failing','alarm')){W.cv.contract=0.6;W.cv.rapX=6;W.mod.hpvInh=0.6}
+      if(W.sc.done.rv)W.cv.contract=Math.max(0.25,W.cv.contract-DTS*0.03/60)}}
+};
+
+
+
+// ===================== USER INTERFACE =====================
+const $=id=>document.getElementById(id);
+const set=(id,t)=>{const e=$(id);if(e&&e.textContent!==t)e.textContent=t};
+const fmtT=s=>{s=Math.max(0,Math.floor(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60,p=n=>String(n).padStart(2,'0');return h?`${h}:${p(m)}:${p(x)}`:`${p(m)}:${p(x)}`};
+const LV={Sandbox:'',Challenging:'lv1',Hard:'lv2','No-win':'lv3'};
+const MODES=[['OFF','Off / CPAP'],['VCV','VCV'],['PCV','PCV'],['PCVVG','PCV-VG']];
+const IEL=[0.2,0.25,0.33,0.5,0.67,1,1.5,2],IEN=['1:5','1:4','1:3','1:2','1:1.5','1:1','1.5:1','2:1'];
+const SETS=[
+  {k:'VT',n:'VT',min:50,max:1500,st:10,sub:v=>`ml, ${(v/70).toFixed(1)}/kg`,m:['VCV','PCVVG']},
+  {k:'Pinsp',n:'Pinsp',min:3,max:50,st:1,sub:()=>'over PEEP',m:['PCV']},
+  {k:'RR',n:'Rate',min:3,max:40,st:1,sub:()=>'/min',m:['VCV','PCV','PCVVG']},
+  {k:'PEEP',n:'PEEP',min:0,max:25,st:1,sub:()=>'cmH2O',m:'all'},
+  {k:'IE',n:'I:E',list:true,sub:()=>'',m:['VCV','PCV','PCVVG']},
+  {k:'Pmax',n:'Pmax',min:10,max:70,st:1,sub:()=>'cmH2O',m:'all'},
+  {k:'PS',n:'PS',min:0,max:30,st:1,sub:()=>'cmH2O',ps:true},
+  {k:'pause',n:'Pause',min:0,max:50,st:5,sub:()=>'% of Ti',m:['VCV']},
+  {k:'trig',n:'Trigger',min:0.5,max:10,st:0.5,sub:()=>'l/min',ps:true}
+];
+const ACTS=[
+  ['Lung',[['rm','Recruitment'],['suction','Suction'],['scope','Fibrescope check'],['bd','Bronchodilator'],['disc20','Disconnect 20 s']]],
+  ['Isolation',[['olv','One-lung ventilation'],['cpap','CPAP to operated lung'],['clamp','Clamp pulmonary artery']]],
+  ['Circuit',[['absorber','New CO2 absorber'],['reconnect','Reconnect circuit']]],
+  ['Circulation',[['vaso','Vasopressor'],['fluid','Fluid 500 ml'],['needle','Needle decompression'],['dant','Dantrolene']]]
+];
+const PRM=[
+  {k:'comp',n:'Compliance ×',min:0.3,max:2,st:0.05,get:()=>W.cmpX||1,set:v=>{const k=v/(W.cmpX||1);for(const u of W.units)u.b*=k;W.cmpX=v}},
+  {k:'res',n:'Airway resistance ×',min:0.3,max:5,st:0.1,get:()=>W.resX||1,set:v=>{const k=v/(W.resX||1);for(const u of W.units)u.Rb*=k;W.resX=v}},
+  {k:'qs',n:'Fixed shunt %',min:0,max:40,st:1,get:()=>W.pt.qs*100,set:v=>{W.pt.qs=v/100}},
+  {k:'vd',n:'Serial dead space ml',min:50,max:400,st:10,get:()=>W.vdCell*15,set:v=>{W.vdCell=v/15}},
+  {k:'vo2',n:'VO2 ml/min',min:100,max:800,st:10,get:()=>W.pt.VO2,set:v=>{W.pt.VO2=v}},
+  {k:'co',n:'Baseline CO l/min',min:1.5,max:12,st:0.1,get:()=>W.pt.CO,set:v=>{W.pt.CO=v}},
+  {k:'hb',n:'Hb g/l',min:50,max:180,st:5,get:()=>W.pt.Hb,set:v=>{const k=v/W.pt.Hb;W.pt.Hb=v;W.bl.CaO2*=k;W.bl.CvO2*=k}},
+  {k:'dl',n:'Diffusion ×',min:0.1,max:2,st:0.05,get:()=>W.mod.dl,set:v=>{W.mod.dl=v}},
+  {k:'hpv',n:'HPV inhibition %',min:0,max:100,st:5,get:()=>W.mod.hpvInh*100,set:v=>{W.mod.hpvInh=v/100}}
+];
+let speedSel=4,showTrig=false,last=0,acc=0,lastUI=0,lastSlow=0,logN=-1;
+const scaleS={p:30,f:60,c:8};
+
+// ---------- build static controls
+$('spd').innerHTML=[1,2,4,10].map(s=>`<button type="button" data-s="${s}" aria-pressed="false">${s}×</button>`).join('');
+$('case').innerHTML=Object.entries(SC).map(([k,s])=>`<option value="${k}">${s.name}</option>`).join('');
+$('pat').innerHTML=Object.entries(PATS).map(([k,p])=>`<option value="${k}">${p.name}</option>`).join('');
+$('mode').innerHTML=MODES.map(([k,n])=>`<button type="button" data-m="${k}" aria-pressed="false">${n}</button>`).join('');
+$('sets').innerHTML=SETS.map(s=>`<div class="set" id="s-${s.k}"><div class="sh2"><span>${s.n}</span><span id="ss-${s.k}"></span></div>
+  <div class="sv"><button class="st" type="button" data-k="${s.k}" data-d="-1" aria-label="Decrease ${s.n}">−</button><output id="sv-${s.k}"></output><button class="st" type="button" data-k="${s.k}" data-d="1" aria-label="Increase ${s.n}">+</button></div>
+  <input type="range" id="sr-${s.k}" aria-label="${s.n}" ${s.list?`min="0" max="${IEL.length-1}" step="1"`:`min="${s.min}" max="${s.max}" step="${s.st}"`}></div>`).join('');
+$('acts').innerHTML=ACTS.map(([h,a])=>`<h3>${h}</h3>`+a.map(([k,n])=>`<button class="btn" type="button" data-a="${k}" id="a-${k}">${n}</button>`).join('')).join('');
+$('prm').innerHTML=PRM.map(p=>`<div><label for="p-${p.k}">${p.n}<b id="pv-${p.k}"></b></label><input type="range" id="p-${p.k}" min="${p.min}" max="${p.max}" step="${p.st}"></div>`).join('');
+
+const pressed=(sel,key,val)=>document.querySelectorAll(sel).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===String(val))));
+function ieIdx(v){let b=0;for(let i=0;i<IEL.length;i++)if(Math.abs(IEL[i]-v)<Math.abs(IEL[b]-v))b=i;return b}
+function fmtSet(s,v){if(s.list)return IEN[ieIdx(v)];return(s.st<1?v.toFixed(1):String(Math.round(v)))}
+function showSet(){
+  const v=W.vent;
+  for(const s of SETS){const val=v.set[s.k];
+    $('sv-'+s.k).innerHTML=fmtSet(s,val)+(s.u?`<small>${s.u}</small>`:'');
+    set('ss-'+s.k,s.sub?s.sub(val):'');
+    $('sr-'+s.k).value=s.list?ieIdx(val):val;
+    const on=s.ps?(v.psv||v.simv):s.m==='all'||s.m.includes(v.mode);$('s-'+s.k).classList.toggle('off',!on)}
+  pressed('#mode button','m',v.mode);$('psv').setAttribute('aria-pressed',String(v.psv));$('simv').setAttribute('aria-pressed',String(v.simv));
+}
+function setVal(k,val){
+  const s=SETS.find(x=>x.k===k),v=W.vent.set;
+  if(s.list)v[k]=IEL[Math.max(0,Math.min(IEL.length-1,val))];else v[k]=Math.max(s.min,Math.min(s.max,Math.round(val/s.st)*s.st));
+  if(k==='Pinsp')W.vent.vgP=v.Pinsp;showSet();
+}
+function showFgf(){const f=W.fgf;set('fg-o2',f.o2.toFixed(1));set('fg-air',f.air.toFixed(1));
+  const pos=x=>`${Math.min(100,Math.sqrt(x/10)*100)*0.9}%`;$('bob-o2').style.bottom=pos(W.o2fail?0:f.o2);$('bob-air').style.bottom=pos(f.air)}
+function syncUI(){
+  const sc=SC[W.key];
+  $('case').value=W.key;set('desc',sc.desc);const b=$('lvl');b.textContent=sc.level;b.className='badge '+(LV[sc.level]||'');
+  $('free').hidden=!sc.free;$('pat').value=W.pkey;pressed('#relax button','r',W.relaxed?1:0);
+  pressed('#spd button','s',W.speed);set('patname',W.pt.name+', 70 kg');
+  $('modal').hidden=true;logN=-1;showSet();showFgf();
+  for(const p of PRM){$('p-'+p.k).value=p.get();set('pv-'+p.k,(+p.get()).toFixed(p.st<1?2:0))}
+  ui();drawTrends();
+}
+function newRun(key,seed,keep){
+  const old=W&&W.key===key&&SC[key].free?{set:{...W.vent.set},mode:W.vent.mode,psv:W.vent.psv,simv:W.vent.simv,fgf:{...W.fgf}}:null;
+  reset(key,seed,keep);W.speed=speedSel;
+  if(old){Object.assign(W.vent.set,old.set);W.vent.mode=old.mode;W.vent.psv=old.psv;W.vent.simv=old.simv;Object.assign(W.fgf,old.fgf)}
+  syncUI();
+}
+const seedNew=()=>(Math.random()*4294967296)>>>0;
+
+// ---------- canvas helpers
+function fit(cv){const r=cv.getBoundingClientRect(),d=Math.min(2,window.devicePixelRatio||1),w=Math.max(1,Math.round(r.width*d)),h=Math.max(1,Math.round(r.height*d));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}const g=cv.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,r.width,r.height);return[g,r.width,r.height]}
+const F13='500 13px Barlow,sans-serif',FN='600 15px "Barlow Semi Condensed",sans-serif';
+function txt(g,s,x,y,font,col,al,bg){g.font=font;g.textAlign=al||'left';if(bg){g.lineWidth=4;g.strokeStyle=bg;g.lineJoin='round';g.strokeText(s,x,y)}g.fillStyle=col;g.fillText(s,x,y)}
+const pick=(v,l)=>{for(const x of l)if(v<=x)return x;return l[l.length-1]};
+
+// ---------- waveforms (sweep)
+const WAVES=[{id:'wp',ch:'p',col:'#ff9f5a',s:'p'},{id:'wf',ch:'f',col:'#5ad1ff',s:'f',sym:true},{id:'wc',ch:'c',col:'#f6e05e',s:'c'}];
+const winSec=()=>({1:12,2:20,4:30,10:60})[W.speed]||30;
+function drawWaves(){
+  const w=W.wave,Ws=winSec(),now=W.t,N=Math.min(w.n,16000,Math.ceil(Ws/0.02)+4);
+  for(const c of WAVES){
+    const [g,cw,chh]=fit($(c.id)),L=36,R=4,T=6,B=6,pw=cw-L-R,ph=chh-T-B,arr=w[c.ch];
+    let mx=-1e9,mn=1e9;for(let k=1;k<=N;k++){const i=(w.n-k)%16000;if(w.t[i]<now-Ws)break;const v=arr[i];if(v>mx)mx=v;if(v<mn)mn=v}
+    let hi,lo;
+    if(c.ch==='p'){hi=pick(Math.max(mx+3,20),[20,30,40,50,60,80]);lo=mn<-2?-10:0}
+    else if(c.ch==='f'){hi=pick(Math.max(Math.abs(mx),Math.abs(mn),20)*1.1,[30,45,60,90,120,180,240,360]);lo=-hi}
+    else{hi=pick(Math.max(mx+0.5,6),[6,8,10,12,15,20]);lo=0}
+    if(hi>scaleS[c.s]||hi<scaleS[c.s]*0.6)scaleS[c.s]=hi;hi=scaleS[c.s];if(c.sym)lo=-hi;
+    const Y=v=>T+ph*(1-(Math.max(lo,Math.min(hi,v))-lo)/(hi-lo));
+    g.strokeStyle='#1b2a2a';g.lineWidth=1;g.beginPath();
+    for(let k=1;k<4;k++){const y=Math.round(T+ph*k/4)+.5;g.moveTo(L,y);g.lineTo(L+pw,y)}g.stroke();
+    if(lo<0){g.strokeStyle='#355150';g.beginPath();g.moveTo(L,Math.round(Y(0))+.5);g.lineTo(L+pw,Math.round(Y(0))+.5);g.stroke()}
+    txt(g,String(hi),L-6,T+10,F13,'#9fb3ae','right');txt(g,String(lo),L-6,T+ph,F13,'#9fb3ae','right');if(lo<0)txt(g,'0',L-6,Y(0)+4,F13,'#9fb3ae','right');
+    const gap=Ws*0.025;g.strokeStyle=c.col;g.lineWidth=1.8;g.lineJoin='round';g.beginPath();let px=-1,started=false;
+    for(let k=N;k>=1;k--){const i=(w.n-k)%16000,t=w.t[i];if(t<=now-Ws+gap||w.n-k<0)continue;
+      const x=L+((t%Ws)/Ws)*pw,y=Y(arr[i]);if(!started||x<px){g.moveTo(x,y);started=true}else g.lineTo(x,y);px=x}
+    g.stroke();
+    if(c.ch==='p'&&showTrig){for(const [t,lab] of W.marks){if(t<now-Ws+gap||t>now)continue;const x=L+((t%Ws)/Ws)*pw;
+      g.strokeStyle='#9fb3ae88';g.beginPath();g.moveTo(x,T+ph);g.lineTo(x,T+ph-8);g.stroke();txt(g,lab,x+2,T+ph-10,F13,'#cfe0dc','left','#0f1515')}}
+  }
+}
+
+// ---------- lungs picture
+const RMQ=matchMedia('(prefers-reduced-motion: reduce)');
+function lungPath(g,bx,by,bw,bh,sd,sc,ax,ay){
+  // normalised outline of the patient's right lung (drawn on the left); mirrored for the left lung
+  const P=[[0.62,0],[0.25,0.02,0.02,0.35,0.05,0.75],[0.07,0.98],[0.5,0.80,0.95,0.92],[0.82,0.70,0.90,0.55,0.80,0.45],[0.92,0.30,0.80,0.08,0.62,0]];
+  const L=sd==='L'?[[0.62,0],[0.25,0.02,0.02,0.35,0.05,0.75],[0.07,0.98],[0.5,0.82,0.9,0.95],[0.6,0.78,0.72,0.58,0.80,0.47],[0.92,0.30,0.80,0.08,0.62,0]]:P;
+  const X=x=>{const v=sd==='L'?1-x:x;return ax+(bx+v*bw-ax)*sc},Y=y=>ay+(by+y*bh-ay)*sc;
+  g.beginPath();g.moveTo(X(L[0][0]),Y(L[0][1]));g.bezierCurveTo(X(L[1][0]),Y(L[1][1]),X(L[1][2]),Y(L[1][3]),X(L[1][4]),Y(L[1][5]));
+  g.lineTo(X(L[2][0]),Y(L[2][1]));g.quadraticCurveTo(X(L[3][0]),Y(L[3][1]),X(L[3][2]),Y(L[3][3]));
+  g.bezierCurveTo(X(L[4][0]),Y(L[4][1]),X(L[4][2]),Y(L[4][3]),X(L[4][4]),Y(L[4][5]));g.bezierCurveTo(X(L[5][0]),Y(L[5][1]),X(L[5][2]),Y(L[5][3]),X(L[5][4]),Y(L[5][5]));g.closePath();
+  return {X,Y};
+}
+function drawLungs(now){
+  const [g,cw,ch]=fit($('lungs')),x0=cw/2,B=W.bl,by={};for(const u of W.units)by[u.id]=u;
+  const top=64,bw=Math.min(cw*0.36,ch*0.42),bh=Math.min(ch-top-58,bw*1.55),boxes={R:[x0-bw-cw*0.05,top],L:[x0+cw*0.05,top]};
+  const Qt=Math.max(0.1,W.cv.CO*1000/60),qs={R:0,L:0};for(const u of W.units)qs[u.side]+=u.Q;
+  const hil={};
+  for(const sd of['R','L']){
+    const[bx,b0]=boxes[sd],u1=by[sd+'1'],u2=by[sd+'2'],iso=W.olv&&sd===W.opSide;
+    const ref=volAt({...u1,r:1,chest:0},5)+volAt({...u2,r:1,chest:0},5),V=u1.V+u2.V;
+    const sc=Math.max(0.3,Math.min(1.18,Math.sqrt(V/Math.max(1,ref))));
+    const ax=bx+(sd==='R'?0.82:0.18)*bw,ay=b0+0.47*bh;hil[sd]=[ax,ay];
+    // pleural cavity
+    lungPath(g,bx,b0,bw,bh,sd,1.1,ax,ay);g.strokeStyle=W.ptx[sd].P>3?'#e9f1ef':'#24393a';g.setLineDash(W.ptx[sd].P>3?[5,4]:[]);g.lineWidth=1.2;g.stroke();g.setLineDash([]);
+    const {Y}=lungPath(g,bx,b0,bw,bh,sd,sc,ax,ay);
+    g.save();g.clip();
+    for(const [u,y1,y2,fy] of [[u1,-0.05,0.62,0.38],[u2,0.38,1.05,1]]){
+      const PAO=u.V>1?u.O2/u.V*95:B.PvO2,k=Math.max(0,Math.min(1,(PAO-5)/30));
+      const ya=Y(y1),yb=Y(y2);
+      // lobe region split by an oblique fissure
+      g.save();g.beginPath();const fl=Y(0.62),fm=Y(0.36),xl=sd==='R'?0:cw,xm=x0;
+      if(u===u1){g.moveTo(xl,-10);g.lineTo(xm,-10);g.lineTo(xm,fm);g.lineTo(xl,fl)}else{g.moveTo(xl,fl);g.lineTo(xm,fm);g.lineTo(xm,ch+10);g.lineTo(xl,ch+10)}
+      g.closePath();g.clip();
+      g.fillStyle=`rgb(${Math.round(150+95*k)},${Math.round(90+95*k)},${Math.round(130+55*k)})`;g.fillRect(0,ya,cw,yb-ya);
+      const cf=1-u.r;g.fillStyle='#5e1622';g.fillRect(0,yb-(yb-ya)*cf,cw,(yb-ya)*cf+2);
+      if(u.plug>1||u.rf>1.5){g.fillStyle='#000a';g.fillRect(0,ya,cw,yb-ya)}
+      g.restore();
+    }
+    g.strokeStyle='#0f151588';g.lineWidth=2;g.beginPath();g.moveTo(sd==='R'?0:cw,Y(0.62));g.lineTo(x0,Y(0.36));g.stroke();
+    g.restore();
+    lungPath(g,bx,b0,bw,bh,sd,sc,ax,ay);g.strokeStyle=iso?'#9fb3ae':'#f0cbd5';g.lineWidth=1.6;g.stroke();
+    // labels
+    const vt=u1.vt+u2.vt,atel=1-(u1.r*u1.b+u2.r*u2.b)/(u1.b+u2.b),tx=sd==='R'?8:cw-8,al=sd==='R'?'left':'right';
+    txt(g,sd==='R'?'Right lung':'Left lung',tx,18,FN,'#e9f1ef',al,'#0f1515');
+    txt(g,iso?(W.iso==='cpap'?`isolated, CPAP ${W.cpapP}`:'isolated, open to air'):W.disc?'disconnected':`VT ${Math.round(vt)} ml`,tx,36,F13,iso?'#ffd77a':'#cfe0dc',al,'#0f1515');
+    txt(g,`collapsed ${Math.round(atel*100)} %`,tx,53,F13,atel>0.3?'#ff9fa2':'#9fb3ae',al,'#0f1515');
+    if(W.ptx[sd].P>3)txt(g,'Pneumothorax',bx+bw/2,b0+bh*0.12,FN,'#ff9fa2','center','#0f1515');
+  }
+  // airway and tube
+  const car=[x0,top+bh*0.3];g.lineCap='round';g.strokeStyle='#3e5856';g.lineWidth=13;g.beginPath();g.moveTo(x0,0);g.lineTo(car[0],car[1]);g.stroke();
+  g.lineWidth=9;for(const sd of['R','L']){g.beginPath();g.moveTo(car[0],car[1]);g.lineTo(hil[sd][0],hil[sd][1]);g.stroke()}
+  g.strokeStyle='#cfe6ff';g.lineWidth=4;g.beginPath();g.moveTo(x0,0);
+  if(W.tube==='dlt'){const lb=W.dep==='L'?hil.L:hil.R,mx=car[0]+(lb[0]-car[0])*0.55,my=car[1]+(lb[1]-car[1])*0.55;
+    g.lineTo(car[0],car[1]-6);g.lineTo(mx,my);g.stroke();g.fillStyle='#3d7bff';g.beginPath();g.ellipse(car[0]+(lb[0]-car[0])*0.42,car[1]+(lb[1]-car[1])*0.42,7,4.5,Math.atan2(lb[1]-car[1],lb[0]-car[0]),0,7);g.fill()}
+  else{g.lineTo(x0,car[1]-18);g.stroke()}
+  // pulmonary circulation: heart, trunk, branches sized by flow
+  const hc=[x0,top+bh*0.86],hr=Math.min(bw*0.22,34),bif=[x0,top+bh*0.56];
+  for(const sd of['R','L']){const f=qs[sd]/Qt,[hx,hy]=hil[sd];g.strokeStyle='#5a78e8';g.lineWidth=Math.max(1.5,f*18);
+    g.beginPath();g.moveTo(bif[0],bif[1]);g.quadraticCurveTo((bif[0]+hx)/2,bif[1],hx,hy+12);g.stroke();
+    if(W.paClamp>0&&sd===W.opSide){const mx=(bif[0]+hx)/2,my=bif[1]-4;g.strokeStyle='#e9f1ef';g.lineWidth=4;g.beginPath();g.moveTo(mx,my-12);g.lineTo(mx,my+12);g.stroke()}
+    const[bx,b0]=boxes[sd];txt(g,`perfusion ${Math.round(f*100)} %`,bx+bw/2,b0+bh+20,F13,'#b8c8ff','center','#0f1515')}
+  g.strokeStyle='#5a78e8';g.lineWidth=12;g.beginPath();g.moveTo(hc[0],hc[1]-hr*0.6);g.lineTo(bif[0],bif[1]);g.stroke();
+  g.fillStyle='#7a2a3a';g.beginPath();g.ellipse(hc[0],hc[1],hr,hr*0.8,-0.35,0,7);g.fill();
+  g.fillStyle='#ffffff18';g.beginPath();g.ellipse(hc[0]-hr*0.3,hc[1]-hr*0.25,hr*0.35,hr*0.22,-0.35,0,7);g.fill();
+  g.lineCap='butt';
+  txt(g,`Shunt ${Math.round((W.shuntF||0)*100)} %`,8,ch-8,FN,'#e9f1ef','left','#0f1515');
+  txt(g,`VD/VT ${(W.m.vdvt||0).toFixed(2)}`,cw-8,ch-8,FN,'#e9f1ef','right','#0f1515');
+}
+
+// ---------- loops
+function drawLoops(){
+  const lp=W.loop,cur=lp.cur,prev=lp.prev;
+  const all=cur.concat(prev);let pm=20,vm=300,fm=30;for(const p of all){if(p[0]>pm)pm=p[0];if(p[1]>vm)vm=p[1];if(Math.abs(p[2])>fm)fm=Math.abs(p[2])}
+  pm=pick(pm+2,[20,30,40,50,60,80]);vm=pick(vm*1.1,[300,500,750,1000,1500,2000]);fm=pick(fm*1.1,[30,60,90,120,180,240,360]);
+  {const[g,w,h]=fit($('lpv')),L=30,B2=20,X=p=>L+(Math.max(0,p)/pm)*(w-L-8),Y=v=>h-B2-(Math.max(0,v)/vm)*(h-B2-10);
+    txt(g,'P–V',w-6,16,FN,'#9fb3ae','right');txt(g,String(vm),L-4,16,F13,'#9fb3ae','right');txt(g,'0',L-4,h-B2,F13,'#9fb3ae','right');txt(g,`${pm} cmH2O`,w-6,h-4,F13,'#9fb3ae','right');
+    for(const [arr,col] of [[prev,'#ff9f5a55'],[cur,'#ff9f5a']]){g.strokeStyle=col;g.lineWidth=1.8;g.beginPath();arr.forEach((p,i)=>i?g.lineTo(X(p[0]),Y(p[1])):g.moveTo(X(p[0]),Y(p[1])));g.stroke()}}
+  {const[g,w,h]=fit($('lfv')),L=30,X=v=>L+(Math.max(0,v)/vm)*(w-L-8),Y=f=>h/2-(f/fm)*(h/2-12);
+    txt(g,'F–V',w-6,16,FN,'#9fb3ae','right');txt(g,String(fm),L-4,16,F13,'#9fb3ae','right');txt(g,'0',L-4,h/2+4,F13,'#9fb3ae','right');txt(g,`${vm} ml`,w-6,h-4,F13,'#9fb3ae','right');
+    g.strokeStyle='#355150';g.beginPath();g.moveTo(L,h/2+.5);g.lineTo(w-8,h/2+.5);g.stroke();
+    for(const [arr,col] of [[prev,'#5ad1ff55'],[cur,'#5ad1ff']]){g.strokeStyle=col;g.lineWidth=1.8;g.beginPath();arr.forEach((p,i)=>i?g.lineTo(X(p[1]),Y(p[2])):g.moveTo(X(p[1]),Y(p[2])));g.stroke()}}
+  const m=W.m;set('loophint',m.cstat?`Static compliance ${m.cstat.toFixed(0)} ml/cmH2O`:m.cdyn?`Dynamic compliance ${m.cdyn.toFixed(0)} ml/cmH2O`:'');
+}
+
+// ---------- trends
+const SER=[
+  {k:1,n:'SpO2',u:'%',c:'#3fe0d0',lo:50,hi:100,th:90},
+  {k:2,n:'PaO2',u:'kPa',c:'#9ff0e6',lo:0,hi:null,th:8},
+  {k:3,n:'PaCO2 / etCO2',sn:'CO2',u:'kPa',c:'#f6e05e',k2:4,lo:0,hi:null,th:null},
+  {k:5,n:'MAP',u:'mmHg',c:'#ff6b6b',lo:0,hi:140,th:60},
+  {k:6,n:'Ppeak',u:'cmH2O',c:'#ff9f5a',lo:0,hi:null,th:30}
+];
+function drawTrends(){
+  const[g,w,h]=fit($('trend')),nar=w<520,L=nar?84:118,R=36,B=22,sh=(h-B)/SER.length,tr=W.tr;
+  const tmax=Math.max(900,Math.ceil((W.t+60)/300)*300),X=t=>L+(w-L-R)*t/tmax;
+  let st=3600;for(const s of[60,120,300,600,900,1200,1800,3600])if((w-L-R)*s/tmax>=46){st=s;break}
+  g.lineWidth=1;
+  for(let t=0;t<=tmax+1;t+=st){const x=X(t);g.strokeStyle='#182525';g.beginPath();g.moveTo(x,0);g.lineTo(x,h-B);g.stroke();txt(g,String(t/60),x,h-6,F13,'#9fb3ae','center')}
+  txt(g,'min',L-10,h-6,F13,'#9fb3ae','right');
+  for(const e of W.log){if(e.lvl!=='alarm'&&e.lvl!=='good')continue;const x=X(e.t);g.strokeStyle=e.lvl==='alarm'?'rgba(255,90,95,.45)':'rgba(95,224,138,.4)';g.beginPath();g.moveTo(x,0);g.lineTo(x,h-B);g.stroke()}
+  SER.forEach((s,i)=>{
+    const y0=i*sh,y1=y0+sh,pt=y0+7,pb=y1-6;let hi=s.hi;
+    if(hi==null){let mx=0;for(const r of tr){mx=Math.max(mx,r[s.k]);if(s.k2)mx=Math.max(mx,r[s.k2])}hi=pick(mx*1.1,s.k===2?[20,40,60,80,100]:s.k===6?[30,40,50,60,80]:[6,8,10,12,15,20])}
+    const Y=v=>pb-(Math.max(s.lo,Math.min(hi,v))-s.lo)/(hi-s.lo)*(pb-pt);
+    g.strokeStyle='#223434';g.beginPath();g.moveTo(0,Math.round(y1)+.5);g.lineTo(w,Math.round(y1)+.5);g.stroke();
+    txt(g,String(hi),w-R+5,pt+9,F13,'#6f8784');
+    if(s.th!=null){const y=Y(s.th);g.save();g.setLineDash([5,4]);g.strokeStyle='rgba(233,241,239,.35)';g.beginPath();g.moveTo(L,y);g.lineTo(w-R,y);g.stroke();g.restore();if(y-pt>16)txt(g,String(s.th),w-R+5,y+4,F13,'#6f8784')}
+    const line=(k,col,lw)=>{if(!tr.length)return;g.strokeStyle=col;g.lineWidth=lw;g.beginPath();tr.forEach((r,j)=>{const x=X(r[0]),y=Y(r[k]);j?g.lineTo(x,y):g.moveTo(x,y)});g.stroke()};
+    if(s.k2)line(s.k2,'#c9b25a',1.4);line(s.k,s.c,2);
+    const lr=tr[tr.length-1]||[];txt(g,nar&&s.sn?s.sn:s.n,8,y0+18,F13,'#9fb3ae');
+    const vs=s.k===3?`${(lr[3]||0).toFixed(1)} / ${(lr[4]||0).toFixed(1)}`:s.k===2?(lr[2]||0).toFixed(1):String(Math.round(lr[s.k]||0));
+    txt(g,vs,8,y0+38,'600 17px "Barlow Semi Condensed",sans-serif',s.c);
+  });
+}
+
+// ---------- numerics and panels
+const flag=(id,n)=>{const e=$(id);e.classList.toggle('f1',n===1);e.classList.toggle('f2',n===2)};
+function gas(id,v,txtv,lo,hi){const e=$(id);e.lastChild.textContent=txtv;e.classList.toggle('lo',v<lo);e.classList.toggle('hi',v>hi)}
+function ui(){
+  const B=W.bl,m=W.m,c=W.cv,v=W.vent,ap=W.t-m.last>15&&W.t>15;
+  set('v-time',fmtT(W.t));set('xv-time',fmtT(W.t));set('pause',W.paused?'Resume':'Pause');
+  const sp=Math.round(B.spo2);set('v-spo2',String(sp));set('xv-spo2',String(sp));flag('t-spo2',sp<85?2:sp<90?1:0);
+  set('v-hr',String(Math.round(c.HR)));set('xv-hr',String(Math.round(c.HR)));flag('t-hr',c.HR>130||c.HR<45?1:0);
+  const sbp=Math.round(c.MAP+c.PP*2/3),dbp=Math.round(c.MAP-c.PP/3);set('v-abp',`${sbp}/${dbp}`);set('v-map',`(${Math.round(c.MAP)})`);set('xv-map',String(Math.round(c.MAP)));flag('t-abp',c.MAP<55?2:c.MAP<65?1:0);
+  set('v-temp',W.T.toFixed(1));flag('t-temp',W.T>38.5?1:0);
+  gas('g-ph',B.pHa,B.pHa.toFixed(2),7.35,7.45);gas('g-pao2',B.PaO2,B.PaO2.toFixed(1),10,1e9);gas('g-paco2',B.PaCO2,B.PaCO2.toFixed(1),4.5,6.0);
+  gas('g-be',B.be,(B.be>=0?'+':'')+B.be.toFixed(1),-3,3);gas('g-sao2',B.SaO2*100,(B.SaO2*100).toFixed(0),94,101);gas('g-svo2',B.SvO2*100,(B.SvO2*100).toFixed(0),60,90);
+  gas('g-hco3',B.hco3,B.hco3.toFixed(1),22,27);gas('g-lac',B.lac/15,(B.lac/15).toFixed(1),-1,2);
+  // ventilator numerics
+  set('n-pk',ap?'–':m.ppeak.toFixed(0));set('xv-pk',ap?'–':m.ppeak.toFixed(0));set('n-pl',m.pplat!=null?m.pplat.toFixed(0):'–');set('n-pe',m.peep.toFixed(0));
+  if(m.cstat){set('n-cl','Cstat');set('n-c',m.cstat.toFixed(0))}else{set('n-cl','Cdyn');set('n-c',m.cdyn?m.cdyn.toFixed(0):'–')}
+  set('n-vti',ap?'–':Math.round(m.vti)+'');set('n-vte',ap?'–':Math.round(m.vte)+'');set('n-mv',m.mv.toFixed(1));set('n-rr',Math.round(m.rr)+'');
+  set('n-et',m.etco2.toFixed(1));set('xv-et',m.etco2.toFixed(1));set('n-fic',m.fico2.toFixed(1));set('n-fio',Math.round(m.fio2*100)+'');set('n-eto',Math.round(m.eto2*100)+'');
+  const hr=[];if(m.pplatHold!=null)hr.push(`Pplat ${m.pplatHold.toFixed(0)}`);if(m.peepTot!=null)hr.push(`total PEEP ${m.peepTot.toFixed(0)}, intrinsic ${Math.max(0,m.peepTot-v.set.PEEP).toFixed(0)} cmH2O`);set('holdres',hr.join(' · '));
+  // alarms
+  const al=$('alarms');const key=W.alarms.map(a=>a[0]).join('|');
+  if(al.dataset.k!==key){al.dataset.k=key;al.innerHTML='';if(!W.alarms.length){const s=document.createElement('span');s.className='al none';s.textContent='No alarms';al.append(s)}
+    for(const[a,l]of[...W.alarms].sort((x,y)=>(y[1]==='hi')-(x[1]==='hi'))){const s=document.createElement('span');s.className='al '+l;s.textContent=a;al.append(s)}}
+  // circuit
+  const C=W.circ,cv=C.O2+C.CO2+C.N2,f=W.fgf,tot=(W.o2fail?0:f.o2)+f.air,fo=tot>0?((W.o2fail?0:f.o2)+0.21*f.air)/tot:0;
+  $('bag').style.height=Math.max(0,Math.min(100,(cv-C.Vmin)/(C.Vmax-C.Vmin)*100))+'%';set('fg-bag',(cv/1000).toFixed(1)+' L');
+  const ab=C.abs/C.abs0;$('absf').style.height=Math.min(100,(1-ab)*100)+'%';set('fg-abs',ab>0.15?'ok':ab>0.02?'low':'spent');
+  showFgf();
+  $('gasline').innerHTML=`Total <b>${tot.toFixed(1)} l/min</b>, fresh gas O2 <b>${Math.round(fo*100)} %</b>, inspired <b>${Math.round(m.fio2*100)} %</b>`+(W.o2fail?' · <b style="color:#ff9fa2">no O2 supply</b>':'');
+  // interventions state
+  $('a-olv').setAttribute('aria-pressed',String(W.olv));$('a-cpap').setAttribute('aria-pressed',String(W.iso==='cpap'));
+  set('lunghint',W.olv?`One-lung, ${W.opSide==='R'?'right':'left'} isolated`:W.tube==='dlt'?'Two-lung via double-lumen tube':'Single-lumen tube');
+  $('paused').hidden=!W.paused||!$('modal').hidden;
+  // instructor table
+  if($('params').open){
+    const Qt=W.cv.CO*1000/60;$('units').innerHTML=W.units.map(u=>`<tr><td>${u.id[0]==='R'?'Right':'Left'} ${u.j?'lower':'upper'}</td><td>${Math.round(u.V)}</td><td>${Math.round(u.r*100)}</td><td>${u.PA.toFixed(1)}</td><td>${(u.V>1?u.O2/u.V*95:0).toFixed(1)}</td><td>${(u.V>1?u.CO2/u.V*95:0).toFixed(1)}</td><td>${(u.Q/Qt*100).toFixed(0)}</td><td>${u.h.toFixed(2)}</td><td>${Math.round(u.vt||0)}</td></tr>`).join('');
+  }
+  renderLog();
+}
+function renderLog(){
+  if(W.log.length===logN)return;const ol=$('log');if(logN<0||W.log.length<logN){ol.textContent='';logN=0}
+  for(let i=logN;i<W.log.length;i++){const e=W.log[i],li=document.createElement('li'),tm=document.createElement('time'),sp=document.createElement('span');li.className=e.lvl;tm.textContent=fmtT(e.t);sp.textContent=e.msg;li.append(tm,sp);ol.prepend(li)}
+  logN=W.log.length;
+}
+function showModal(kind){
+  const s=W.st,ar=kind==='arrest';$('mcard').className='card'+(ar?' arrest':'');
+  set('mt',ar?'Cardiac arrest':'Case complete');
+  set('mp',ar?`At ${fmtT(W.t)}. `+(W.key==='kob'?'As designed: this case cannot be won.':'Circulation or oxygenation stayed below the critical limit.'):`${SC[W.key].name} ended at ${fmtT(W.t)}. Continue keeps it running.`);
+  const rows=[['Lowest SpO2',`${Math.round(s.spo2)} %, ${fmtT(s.tLow)} below 90 %`],['Highest PaCO2',`${s.paco2.toFixed(1)} kPa`],['Lowest pH',s.ph.toFixed(2)],['Lowest MAP',`${Math.round(s.map)} mmHg`],
+    ['Highest Ppeak',`${Math.round(s.ppeak)} cmH2O`],['Highest driving pressure (Pplat − PEEP)',`${Math.round(s.dp)} cmH2O`],['Highest intrinsic PEEP (expiratory hold)',W.m.peepTot!=null?`${Math.round(s.peepi)} cmH2O`:'not measured']];
+  const tb=$('mtab');tb.textContent='';for(const[a,b]of rows){const r=tb.insertRow();r.insertCell().textContent=a;r.insertCell().textContent=b}
+  $('modal').hidden=false;$('mc').focus();
+}
+
+// ---------- events
+$('spd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;speedSel=+b.dataset.s;W.speed=speedSel;pressed('#spd button','s',W.speed)});
+const togglePause=()=>{W.paused=!W.paused;ui()};
+$('pause').addEventListener('click',togglePause);$('t-time').addEventListener('click',togglePause);$('x-time').addEventListener('click',togglePause);
+$('new').addEventListener('click',()=>newRun(W.key,seedNew(),{patient:W.pkey,relaxed:W.relaxed}));
+$('rep').addEventListener('click',()=>newRun(W.key,W.seed,{patient:W.pkey,relaxed:W.relaxed}));
+$('case').addEventListener('change',e=>newRun(e.target.value,seedNew(),e.target.value==='free'?{patient:'normal',relaxed:true}:null));
+$('pat').addEventListener('change',e=>newRun('free',seedNew(),{patient:e.target.value,relaxed:W.relaxed}));
+$('relax').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;W.relaxed=b.dataset.r==='1';pressed('#relax button','r',W.relaxed?1:0);log(W.relaxed?'Muscle relaxant given':'Relaxation worn off: spontaneous efforts','tx')});
+$('mode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setMode(b.dataset.m)});
+function setMode(m){if(W.vent.mode===m)return;W.vent.mode=m;W.vent.phase='exp';W.vent.t=0;W.vent.since=0;if(m==='PCVVG')W.vent.vgP=W.vent.set.Pinsp;log(`Mode ${MODES.find(x=>x[0]===m)[1]}`,'tx');showSet()}
+$('psv').addEventListener('click',()=>{W.vent.psv=!W.vent.psv;log(W.vent.psv?'PSV on':'PSV off','tx');showSet()});
+$('simv').addEventListener('click',()=>{W.vent.simv=!W.vent.simv;log(W.vent.simv?'SIMV on':'SIMV off','tx');showSet()});
+$('sets').addEventListener('click',e=>{const b=e.target.closest('.st');if(!b)return;const s=SETS.find(x=>x.k===b.dataset.k),d=+b.dataset.d;
+  if(s.list)setVal(s.k,ieIdx(W.vent.set.IE)+d);else{const v=W.vent.set[s.k],st=s.k==='VT'&&v<200?5:s.st;setVal(s.k,v+d*st)}});
+$('sets').addEventListener('input',e=>{const id=e.target.id;if(!id.startsWith('sr-'))return;setVal(id.slice(3),+e.target.value)});
+$('ihold').addEventListener('click',()=>act('ihold'));$('ehold').addEventListener('click',()=>act('ehold'));
+$('trig').addEventListener('change',e=>{showTrig=e.target.checked});
+$('flush').addEventListener('click',()=>act('flush'));
+document.querySelector('.gas').addEventListener('click',e=>{const b=e.target.closest('.st');if(!b)return;const k=b.dataset.g,d=+b.dataset.d,v=W.fgf[k],st=v<1||(v===1&&d<0)?0.1:0.5;W.fgf[k]=Math.max(0,Math.min(15,Math.round((v+d*st)*10)/10));showFgf();ui()});
+$('acts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;act(b.dataset.a);ui()});
+$('prm').addEventListener('input',e=>{const p=PRM.find(x=>'p-'+x.k===e.target.id);if(!p)return;p.set(+e.target.value);set('pv-'+p.k,(+e.target.value).toFixed(p.st<1?2:0))});
+$('mc').addEventListener('click',()=>{$('modal').hidden=true;W.paused=false;ui()});
+$('mn').addEventListener('click',()=>newRun(W.key,seedNew(),{patient:W.pkey,relaxed:W.relaxed}));
+$('mr').addEventListener('click',()=>newRun(W.key,W.seed,{patient:W.pkey,relaxed:W.relaxed}));
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!$('modal').hidden){$('modal').hidden=true;ui();return}
+  const tg=e.target;if(tg.closest&&tg.closest('input,select,textarea,button,summary'))return;
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const k=e.key;
+  if(k==='Enter'||k===' '){e.preventDefault();togglePause()}
+  else if(k==='m')setMode('OFF');else if(k==='v')setMode('VCV');else if(k==='p')setMode('PCV');else if(k==='g')setMode('PCVVG');
+  else if(k==='s')$('simv').click();else if(k==='a')$('psv').click();else if(k==='1')act('olv');
+  else if(k==='b'){W.relaxed=false;pressed('#relax button','r',0);log('Spontaneous efforts','tx')}else if(k==='r'){W.relaxed=true;pressed('#relax button','r',1);log('Muscle relaxant given','tx')}
+  else if(k==='.')$('params').open=!$('params').open;else if(k==='t'){$('trig').checked=!$('trig').checked;showTrig=$('trig').checked}
+});
+
+// ---------- loop
+function frame(now){
+  const rdt=last?Math.min(0.1,(now-last)/1000):0;last=now;
+  if(!W.paused){acc+=rdt*W.speed;let n=0;while(acc>=DT&&n<800){step();acc-=DT;n++;if(PEND)break}if(n>=800)acc=0}
+  if(PEND){W.paused=true;acc=0;showModal(PEND);PEND=null}
+  drawWaves();drawLungs(now);
+  if(now-lastUI>150){ui();lastUI=now}
+  if(now-lastSlow>500){drawTrends();drawLoops();lastSlow=now}
+  requestAnimationFrame(frame);
+}
+window.olvSim={get state(){return W},run:n=>{for(let i=0;i<n;i++)step()},act,reset:newRun,SC};
+newRun('rul',seedNew());
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
