@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Massive Bleed Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE clinical work: an anaesthesia monitor beside a transfusion bench, calm until it alarms
+   IDEA the patient monitor: colour-coded numerics, trend strips, an event log and an infusion panel
+   PICTURE live compartments: interstitial and blood tanks (area ∝ volume), capillary flux, IV inflow, bleeding into a suction canister
+   COLOUR fixed monitor night: ground #090c0c, ink #e9f1ef; red blood, straw plasma, blue interstitium, teal coagulation, lime platelets
+   TYPE Barlow Semi Condensed for numerics and headings, Barlow for text
+   LAYOUT laptop: diagram left, 2×4 numerics right; console | labs; trends | events. Phone: header, sticky 4×2 numerics, diagram, console, labs, trends, events */
+:root{color-scheme:dark;--bg:#090c0c;--panel:#0f1515;--panel2:#152020;--line:#233434;--ink:#e9f1ef;--mute:#9fb3ae;--red:#ff5a5f;--straw:#f2cb63;--blue:#4aa8ff;--teal:#3fd6c6;--lime:#b6e86a;--violet:#b48cff;--warn:#ffb020;--good:#5fe08a;--num:'Barlow Semi Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px}
+h1{font:700 clamp(30px,4vw,44px)/1.05 var(--num);letter-spacing:-.02em;margin:0;text-wrap:balance}
+.sub{margin:6px 0 0;color:var(--mute)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+h2{font:600 19px/1.2 var(--num);margin:0}
+.btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--ink);font:600 16px var(--num);cursor:pointer}
+.btn:hover{border-color:#3e5b58}
+.btn.pri{background:#1f3d39;border-color:#2f5a55}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.seg{display:flex;gap:3px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{flex:1 1 0;min-height:40px;min-width:44px;border:0;border-radius:7px;background:none;color:var(--mute);font:600 16px var(--num);cursor:pointer;padding:2px 8px}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:#21403c;color:var(--ink)}
+.scen{display:grid;grid-template-columns:auto minmax(0,21em) auto minmax(0,1fr);gap:10px 14px;align-items:center;margin:16px 0 14px;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.lab{color:var(--mute);font-size:15px}
+select{min-height:44px;width:100%;font:500 16px Barlow,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:0 10px}
+.badge{font:600 15px var(--num);padding:3px 11px;border-radius:99px;white-space:nowrap;background:#1f3d39}
+.lv1{background:#173d27;color:#9ff0bd}.lv2{background:#3d3312;color:#ffd77a}.lv3{background:#4a2a12;color:#ffb27a}.lv4{background:#4d1719;color:#ff9fa2}.lv5{background:#33204f;color:#d4bcff}
+.desc{margin:0;color:var(--mute);font-size:15px;line-height:1.4}
+.main{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.fig{position:relative;height:clamp(300px,34vw,420px)}
+.fig canvas,.trbox canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cap{margin:8px 0 0;color:var(--mute);font-size:13px;line-height:1.45}
+.ovl{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:rgba(9,12,12,.6);border-radius:8px;pointer-events:none}
+.ovl b{font:700 44px/1 var(--num);color:var(--warn)}
+.ovl span{color:var(--mute);font-size:15px;margin-top:6px}
+.mon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+.tile{display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--ink);font:inherit}
+button.tile{cursor:pointer}
+button.tile:hover{border-color:#3e5b58}
+.tile .l{font-size:15px;color:var(--mute);display:flex;align-items:center;gap:7px}
+.tile .v{font:600 clamp(28px,3.4vw,44px)/1 var(--num);white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--c,var(--ink))}
+.tile .v small{font:500 15px var(--num);color:var(--mute);margin-left:5px}
+.tile .s{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile.f1{border-color:#7a5a12;background:#1a1609}
+.tile.f2{border-color:#a3262b;background:#230d0f}
+.tile.f2 .v{color:#ff7b7f}
+.sh{display:none}
+.hrow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin:0 0 8px}
+.hint{color:var(--mute);font-size:13px}
+.iv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:16px}
+.iv button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:54px;line-height:1.1;padding:4px 2px}
+.iv i{width:16px;height:6px;border-radius:3px;margin-bottom:4px}
+.iv small{font:500 13px var(--num);color:var(--mute)}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.prod{display:flex;background:var(--panel2);border:1px solid var(--line);border-radius:10px}
+.prod.run{border-color:color-mix(in srgb,var(--c) 60%,var(--line))}
+.add{flex:1;display:grid;gap:3px;text-align:left;padding:9px 10px;min-height:44px;background:none;border:0;color:var(--ink);font:inherit;cursor:pointer;border-radius:10px}
+.add:hover{background:#1a2929}
+.add:active{background:#213434}
+.add:disabled{opacity:.45;cursor:not-allowed}
+.pn{font:600 16px/1.15 var(--num);display:flex;align-items:center;gap:7px}
+.pn::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.pd{font-size:13px;color:var(--mute)}
+.bar{height:4px;border-radius:2px;background:#0a1010;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--c)}
+.pg{display:flex;justify-content:space-between;gap:6px;font-size:13px;color:var(--mute);white-space:nowrap}
+.pg span:last-child{color:var(--ink)}
+.x{flex:none;width:42px;border:0;border-left:1px solid var(--line);background:none;color:var(--mute);font-size:22px;cursor:pointer;border-radius:0 10px 10px 0}
+.x:hover{color:var(--red)}
+.bal{margin:12px 0;font-size:15px;color:var(--mute)}
+.bal b{color:var(--ink);font-weight:600;white-space:nowrap}
+.bl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 12px;padding-top:10px;border-top:1px solid var(--line)}
+.bl label{font-size:15px}
+.bl output{font:600 19px var(--num);color:var(--red);min-width:6.5em;text-align:right;white-space:nowrap}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#4a1a1d,var(--red))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--ink);border:3px solid var(--red);margin-top:-9px}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#4a1a1d,var(--red))}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--ink);border:3px solid var(--red)}
+input[type=range]:disabled{opacity:.55}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--teal);margin:0}
+.labs{display:flex;flex-direction:column}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 12px;margin:12px 0 16px}
+.kv div{border-top:1px solid var(--line);padding-top:6px}
+.kv dt{font-size:13px;color:var(--mute);line-height:1.25}
+.kv dd{margin:2px 0 0;font:600 20px/1.1 var(--num);white-space:nowrap;font-variant-numeric:tabular-nums}
+.fac{flex:1;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;min-height:160px}
+.fb{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px}
+.fv{font:600 15px var(--num);font-variant-numeric:tabular-nums}
+.ft{position:relative;width:100%;max-width:30px;background:#0a1010;border-radius:5px;overflow:hidden}
+.ft i{position:absolute;left:0;right:0;bottom:0;background:var(--teal);height:66%}
+.ft em{position:absolute;left:0;right:0;bottom:20%;border-top:2px dashed #ff9ea1;z-index:1}
+.fb.low i{background:var(--red)}
+.fb.low .fv{color:#ff8a8e}
+.fl{font:500 14px var(--num);color:var(--mute)}
+.trbox{position:relative;height:372px;margin-top:8px}
+.logp{display:flex;flex-direction:column}
+#log{list-style:none;margin:8px 0 0;padding:0;overflow-y:auto;flex:1 1 0;min-height:220px;font-size:15px}
+#log li{display:grid;grid-template-columns:3.7em minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid #1a2727;line-height:1.35}
+#log time{font:500 15px var(--num);color:var(--mute);font-variant-numeric:tabular-nums}
+#log .alarm span{color:#ff8a8e}
+#log .good span{color:var(--good)}
+#log .warn span{color:var(--warn)}
+#log .tx span{color:var(--teal)}
+.notes{margin-top:14px}
+.notes summary{cursor:pointer;font:600 19px var(--num);min-height:44px;display:flex;align-items:center}
+.cols{columns:2 22em;column-gap:32px;font-size:15px;color:#cbd8d5}
+.cols h3{font:600 17px var(--num);margin:12px 0 4px;color:var(--ink);break-after:avoid}
+.cols p,.cols li{margin:0 0 6px}
+.cols ul{padding-left:18px;margin:0 0 6px}
+code{font-size:14px;overflow-wrap:anywhere;color:#e3ecea}
+.modal{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:16px;background:rgba(4,6,6,.74)}
+.card{width:min(560px,100%);max-height:calc(100% - 32px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h2{font-size:34px;line-height:1.05}
+.card.arrest h2{color:var(--red)}
+.card p{color:var(--mute);margin:8px 0 0}
+.card table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 16px}
+.card td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.card td:last-child{text-align:right;font-variant-numeric:tabular-nums;padding-left:12px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+@media(max-width:900px){.scen{grid-template-columns:auto minmax(0,1fr) auto}.desc{grid-column:1/-1}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+.main{grid-template-columns:minmax(0,1fr)}
+.mon{order:-1;position:sticky;top:0;z-index:6;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;gap:4px;background:var(--bg);padding:6px 0;margin:-6px 0 0}
+.tile{padding:5px 7px;border-radius:8px;gap:0}
+.tile .l{font-size:13px}
+.tile .v{font-size:21px}
+.tile .v small,.tile .s,.lg{display:none}
+.sh{display:inline}
+.fig{height:290px}
+.iv{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fac{min-height:140px}
+.trbox{height:340px}
+#log{flex:none;height:260px}
+.top .ctl{width:100%}
+.top .seg{flex:1 1 100%}
+.top .btn{flex:1}
+.bl{grid-template-columns:minmax(0,1fr) auto}
+.bl input{grid-column:1/-1;grid-row:2}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div>
+    <h1>Massive bleed simulator</h1>
+    <p class="sub">Fluid compartments, transfusion and coagulation under haemorrhage</p>
+  </div>
+  <div class="ctl">
+    <div class="seg" id="spd" role="group" aria-label="Simulation speed"></div>
+    <button class="btn" id="new" type="button">New run</button>
+    <button class="btn" id="rep" type="button" title="Same random bleeding pattern again">Replay</button>
+  </div>
+</header>
+
+<div class="scen">
+  <label class="lab" for="sc">Scenario</label>
+  <select id="sc"></select>
+  <span class="badge" id="lvl"></span>
+  <p class="desc" id="desc"></p>
+</div>
+
+<main class="main">
+  <section class="panel">
+    <div class="fig">
+      <canvas id="tanks" role="img" aria-label="Compartment diagram: interstitial fluid, blood and lost blood"></canvas>
+      <div class="ovl" id="paused" hidden><b>Paused</b><span>Tap the clock or press Enter</span></div>
+    </div>
+    <p class="cap">Tank area is proportional to volume and the dashed line marks normal. The arrow is net transcapillary flow; canister lines mark one blood volume each.</p>
+  </section>
+
+  <section class="mon" aria-label="Monitor">
+    <button class="tile" id="t-time" type="button" aria-label="Pause or resume"><span class="l">Time <span id="pp"></span></span><span class="v" id="v-time">00:00</span><span class="s" id="s-time"></span></button>
+    <div class="tile" id="t-bleed" style="--c:var(--red)"><span class="l"><span class="lg">Bleeding</span><span class="sh">Bleed</span></span><span class="v"><span id="v-bleed">0</span><small>ml/min</small></span><span class="s" id="s-bleed"></span></div>
+    <div class="tile" id="t-loss" style="--c:#ff8a8e"><span class="l"><span class="lg">Blood loss</span><span class="sh">Loss</span></span><span class="v"><span id="v-loss">0</span><small>L</small></span><span class="s" id="s-loss"></span></div>
+    <div class="tile" id="t-vol" style="--c:var(--straw)"><span class="l"><span class="lg">Blood volume</span><span class="sh">Volume</span></span><span class="v"><span id="v-vol">100</span><small>%</small></span><span class="s" id="s-vol"></span></div>
+    <div class="tile" id="t-hb" style="--c:#ff8a8e"><span class="l">Hb</span><span class="v"><span id="v-hb">0</span><small>g/l</small></span><span class="s" id="s-hb"></span></div>
+    <div class="tile" id="t-fib" style="--c:var(--teal)"><span class="l"><span class="lg">Fibrinogen</span><span class="sh">Fib</span></span><span class="v"><span id="v-fib">0</span><small>g/l</small></span><span class="s" id="s-fib"></span></div>
+    <div class="tile" id="t-plt" style="--c:var(--lime)"><span class="l"><span class="lg">Platelets</span><span class="sh">Plt</span></span><span class="v"><span id="v-plt">0</span><small>E9/l</small></span><span class="s" id="s-plt"></span></div>
+    <div class="tile" id="t-cls"><span class="l"><span class="lg">Shock class</span><span class="sh">Class</span></span><span class="v" id="v-cls">I</span><span class="s" id="s-cls"></span></div>
+  </section>
+
+  <section class="panel">
+    <div class="hrow"><h2>IV access</h2><span class="hint" id="ivhint"></span></div>
+    <div class="seg iv" id="ivs" role="group" aria-label="IV access"></div>
+    <div class="hrow"><h2>Give</h2><span class="hint">Tap to hang a dose; × stops what is left</span></div>
+    <div class="prods" id="prods"></div>
+    <p class="bal" id="bal"></p>
+    <div class="bl">
+      <label for="bleed" id="bleedlab">Bleeding rate</label>
+      <input type="range" id="bleed" min="0" max="1000" step="1" value="0">
+      <output id="bleedv" for="bleed">0 ml/min</output>
+    </div>
+    <label class="chk" for="coag"><input type="checkbox" id="coag" checked> Coagulopathy adds bleeding</label>
+  </section>
+
+  <section class="panel labs">
+    <h2>Plasma and coagulation</h2>
+    <dl class="kv" id="kv"></dl>
+    <div class="fac" id="fac"></div>
+    <p class="cap">Factor activity in plasma; dashed line at 30 %.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Trends</h2>
+    <div class="trbox"><canvas id="trend" role="img" aria-label="Trend strips"></canvas></div>
+    <p class="cap">Dashed lines: normal blood volume, Hb 70 g/l, fibrinogen target, platelets 50, factors 30 %. Vertical lines mark scenario events.</p>
+  </section>
+
+  <section class="panel logp">
+    <h2>Events</h2>
+    <ol id="log"></ol>
+  </section>
+</main>
+
+<details class="panel notes">
+  <summary>Model notes</summary>
+  <div class="cols">
+    <h3>Compartments</h3>
+    <p>Plasma, red cells and interstitial fluid. Bleeding removes whole blood, so red cells, plasma, albumin, platelets and factors fall in proportion. Infused fluids enter plasma.</p>
+    <h3>Transcapillary flow (unchanged)</h3>
+    <p>Flow from interstitium to plasma in ml/s is <code>P_IF − P_cap + π</code>, with <code>P_IF = −3.139·e^((1−x)/0.12) + 3.61·x − 5.5964</code> (x = interstitial volume / normal), <code>P_cap = 25·(blood volume / normal)² − 7.5</code> and <code>π = 0.69 · albumin g/l</code>. Permeability 1.</p>
+    <h3>Infusion</h3>
+    <p>The cannula's maximum flow is split equally between running infusions. Red cells 254 ml (57 % cells, 40 % additive), platelets 244 ml (232 × 10⁹), FFP 200 ml (1 IU/ml, V 0.76, VII 1.1, VIII 0.8, IX and XI 0.88; fibrinogen 2.6 g/l), Cofact 500 IU/20 ml (II 25, VII 13, IX 25, X 20 IU/ml), RiaSTAP 1 g/50 ml, albumin 20 %, tranexamic acid 1 g/10 ml.</p>
+    <h3>Coagulopathy feedback</h3>
+    <p>Three deficits, each 0–1: fibrinogen from target down to 0.5 g/l, platelets from 75 to 20, lowest of II, V, VII, VIII, IX, X and XIII from 40 % to 10 %. Index = 1 − Π(1 − d). Extra bleeding = gain × index × (surgical bleeding + 25 ml/min); the gain is set by the scenario.</p>
+    <h3>Consumption</h3>
+    <p>Scenario-specific (tissue injury, fibrinolysis) plus shock-driven, starting when blood volume falls below 85 %. Fibrinogen at the full rate, other factors 50 %, platelets 40 %. Tranexamic acid ≥ 1 g halves it.</p>
+    <h3>Endpoint</h3>
+    <p>Cardiac arrest when blood volume stays below 50 % of normal, or Hb below 30 g/l, for 60 s.</p>
+    <h3>Corrections to the original</h3>
+    <ul>
+      <li>Factors were stored as 300 units for 100 % in 3 L, but FFP added 1 unit/ml and Cofact 25 units/ml, so both acted 10× too strongly. Factors are now in IU.</li>
+      <li>FFP fibrinogen 0.026 g/ml (26 g/l) corrected to 0.0026 g/ml.</li>
+      <li>Platelet count per litre of blood, not of plasma; baseline 250.</li>
+      <li>Red cell volume could go negative; ECF now excludes red cells.</li>
+      <li>Fixed 0.1 s steps at a chosen speed; the original advanced 0.04 s per 10 ms timer tick (about 4× real time, slower when the browser throttles timers).</li>
+    </ul>
+    <p>Thresholds sit in <code>TH</code> at the top of the script. Console access: <code>bleedSim.state</code>.</p>
+  </div>
+</details>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="card" id="mcard" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <h2 id="mt"></h2>
+    <p id="mp"></p>
+    <table><tbody id="mtab"></tbody></table>
+    <div class="btns">
+      <button class="btn" id="mr" type="button">Replay</button>
+      <button class="btn" id="mn" type="button">New run</button>
+      <button class="btn pri" id="mc" type="button">Continue</button>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const E_={};
+const el=id=>E_[id]||(E_[id]=document.getElementById(id));
+const set=(id,t)=>{const e=el(id);if(e&&e.textContent!==t)e.textContent=t};
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+const DT=0.1;
+const TH={hb:70,fib:1.5,pltLow:50,pltWarn:100,fac:30};
+const fmtT=s=>{s=Math.max(0,Math.floor(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60,p=n=>String(n).padStart(2,'0');return h?`${h}:${p(m)}:${p(x)}`:`${p(m)}:${p(x)}`};
+const f1=v=>String(Math.round(v*10)/10);
+const sg=v=>(v<0?'−':'+')+Math.abs(v).toFixed(0);
+
+const PATIENTS={
+  adult:{plasma:3000,rbc:2000,isf:12000,albG:99,fibG:12,plt:1250,fac:{}},
+  term:{plasma:4000,rbc:2300,isf:14000,albG:132,fibG:20,plt:1386,fac:{7:1.2,8:1.5,10:1.2}}
+};
+const FAC=[2,5,7,8,9,10,11,12,13];
+const ROMAN={2:'II',5:'V',7:'VII',8:'VIII',9:'IX',10:'X',11:'XI',12:'XII',13:'XIII'};
+const BLEEDF=[2,5,7,8,9,10,13];
+const FFP=[[2,1],[5,0.76],[7,1.1],[8,0.8],[9,0.88],[10,1],[11,0.88],[12,1],[13,1]];
+const LINES=[
+  {id:'g22',name:'22G',col:'#2f7bff',q:36,title:'22G blue'},
+  {id:'g20',name:'20G',col:'#ff6fb1',q:60,title:'20G pink'},
+  {id:'g18',name:'18G',col:'#3ccf5a',q:90,title:'18G green'},
+  {id:'g16',name:'16G',col:'#a3acb0',q:180,title:'16G grey'},
+  {id:'g14',name:'14G',col:'#ff8a2a',q:240,title:'14G orange'},
+  {id:'sg',name:'SG',col:'#e9f1ef',q:1000,title:'Introducer sheath, rapid infusion'}
+];
+const LINE=Object.fromEntries(LINES.map(l=>[l.id,l]));
+
+let W,S,pend=null,logN=-1;
+
+const PR=[
+  {id:'ringer',name:'Ringer',doseL:'500 ml',dose:500,col:'#cfe6ff',unit:v=>(v/1000).toFixed(1)+' L',add:ml=>{S.plasma+=ml}},
+  {id:'alb',name:'Albumin 20 %',doseL:'100 ml',dose:100,col:'#f6e3a1',unit:v=>Math.round(v)+' ml',add:ml=>{S.plasma+=ml;S.alb+=ml*0.2}},
+  {id:'rbc',name:'Red cells',doseL:'1 unit, 254 ml',dose:254,col:'#ff5a5f',unit:v=>f1(v/254)+' u',add:ml=>{S.rbc+=ml*0.57;S.plasma+=ml*0.40}},
+  {id:'plt',name:'Platelets',doseL:'1 pool, 244 ml',dose:244,col:'#b6e86a',unit:v=>f1(v/244)+' u',add:ml=>{S.plt+=ml*232/244;S.plasma+=ml}},
+  {id:'ffp',name:'Plasma (FFP)',doseL:'200 ml',dose:200,col:'#f2cb63',unit:v=>f1(v/200)+' u',add:ml=>{S.plasma+=ml;S.F[1]+=ml*0.0026;for(const[i,c]of FFP)S.F[i]+=ml*c}},
+  {id:'cofact',name:'Cofact',doseL:'500 IU, 20 ml',dose:20,col:'#b48cff',unit:v=>Math.round(v*25)+' IU',add:ml=>{S.plasma+=ml;S.F[2]+=ml*25;S.F[7]+=ml*13;S.F[9]+=ml*25;S.F[10]+=ml*20}},
+  {id:'ria',name:'RiaSTAP',doseL:'1 g, 50 ml',dose:50,col:'#3fd6c6',unit:v=>f1(v/50)+' g',add:ml=>{S.plasma+=ml;S.F[1]+=ml*0.02}},
+  {id:'txa',name:'Tranexamic acid',doseL:'1 g, 10 ml',dose:10,col:'#c9d3d1',unit:v=>f1(v/10)+' g',add:ml=>{S.plasma+=ml;S.txa+=ml*100}}
+];
+
+// ---------- random numbers (seeded, so Replay repeats the bleeding pattern)
+function rnd(){let t=(W.rs=(W.rs+0x6D2B79F5)>>>0);t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}
+const U=(a,b)=>a+(b-a)*rnd();
+const EXP=m=>-Math.log(1-rnd())*m;
+const gauss=()=>{const u=rnd()||1e-9,v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
+const newSeed=()=>(Math.random()*4294967296)>>>0;
+
+// ---------- derived values
+const tbv=()=>S.plasma+S.rbc;
+const hb=()=>tbv()>0?S.rbc*0.33/tbv()*1000:0;
+const hct=()=>tbv()>0?S.rbc/tbv():0;
+const albC=()=>S.plasma>0?S.alb/S.plasma*1000:0;
+const fibC=()=>S.plasma>0?S.F[1]/S.plasma*1000:0;
+const facC=i=>S.plasma>0?S.F[i]/S.plasma*100:0;
+const pltC=()=>tbv()>0?S.plt/tbv()*1000:0;
+const minF=()=>Math.min(...BLEEDF.map(facC));
+const fibT=()=>SC[W.key].fibT||TH.fib;
+function pIF(){const x=S.isf/W.P0.isf;return -3.139*Math.exp((1-x)/0.12)+3.61*x-5.5964}
+function pCap(){const r=tbv()/W.P0.tbv;return 25*r*r-7.5}
+function pOnc(){return albC()*0.69}
+
+// ---------- scenario helpers
+function log(msg,lvl){W.log.push({t:Math.round(W.t),msg,lvl:lvl||'info'})}
+function once(k,cond,msg,lvl){if(cond&&!W.sc.done[k]){W.sc.done[k]=1;if(msg)log(msg,lvl);return true}return false}
+function episodes(k,o){
+  const s=W.sc.ep[k]||(W.sc.ep[k]={next:W.t+EXP(o.mean),act:[]});
+  while(W.t>=s.next){const I=U(o.I[0],o.I[1]),D=U(o.D[0],o.D[1]);s.act.push([W.t+D,I]);if(o.msgs)log(o.msgs[Math.floor(rnd()*o.msgs.length)],o.lvl);s.next+=EXP(o.mean)}
+  s.act=s.act.filter(a=>a[0]>W.t);
+  return s.act.reduce((m,a)=>m+a[1],0);
+}
+
+const SC={
+  manual:{name:'Manual bleeding rate',level:'Free play',dur:Infinity,coagGain:1,manual:true,
+    desc:'You set the bleeding rate with the slider, as in the original model. With the coagulopathy toggle on, low fibrinogen, platelets or factors add oozing.'},
+  easy:{name:'Occasional bleeding',level:'Easy',dur:3600,coagGain:0.3,tau:6,
+    desc:'Elective laparotomy. Sporadic small bleeders, each controlled within a minute or two. Expect about 0.5–1 L per hour.',
+    init(){log('Elective laparotomy under way, patient stable')},
+    rate(){return 3+episodes('a',{mean:300,I:[30,120],D:[20,90],msgs:['Small arterial bleeder, diathermy','Oozing from the mesentery','Venous bleeder, suture ligation']})}},
+  major:{name:'Major surgery',level:'Moderate',dur:5400,coagGain:0.8,kShock:0.006,tau:8,
+    desc:'Revision hip arthroplasty: steady oozing, repeated heavy bleeding during cement removal and reaming, and a small chance of a major vessel injury. Expect 2–4 L per hour.',
+    init(){log('Revision hip arthroplasty started')},
+    rate(){return 12+episodes('a',{mean:360,I:[80,300],D:[30,120],msgs:['Heavy bleeding from the acetabulum','Bleeding from the femoral canal during reaming','Brisk venous bleeding, packing']})
+      +episodes('b',{mean:6000,I:[500,900],D:[90,200],msgs:['Major vessel injury, vascular surgeon called'],lvl:'alarm'})}},
+  pph:{name:'Postpartum haemorrhage',level:'Severe',dur:4500,coagGain:1.3,kShock:0.012,fibT:2,tau:10,patient:'term',line:'g18',
+    cons:t=>t<1200?0.008:0.002,
+    desc:'Term pregnancy: blood volume about 6.3 L, fibrinogen about 5 g/l. Uterine atony after vaginal delivery; fibrinogen below 2 g/l predicts progression. Uterotonics, balloon tamponade, theatre if that fails.',
+    init(){const p=W.sc.p={resp:U(240,480),ball:U(900,1300),ok:rnd()<0.65};p.def=p.ball+U(900,1500);log('Uterine atony after delivery: oxytocin, bimanual compression','alarm')},
+    rate(t){const p=W.sc.p;
+      once('r',t>=p.resp,'Partial response to uterotonics','good');
+      once('b',t>=p.ball,p.ok?'Bakri balloon inserted, bleeding slows':'Balloon tamponade fails, to theatre',p.ok?'good':'alarm');
+      if(!p.ok)once('d',t>=p.def,'Compression sutures and hysterectomy: haemostasis','good');
+      const r=t<p.resp?300:t<p.ball?180:p.ok?30:t<p.def?200:12;
+      const live=t<p.ball||(!p.ok&&t<p.def);
+      return r+episodes('a',{mean:200,I:[50,250],D:[20,60]})*(live?1:0.15)}},
+  trauma:{name:'Polytrauma',level:'Severe',dur:5400,coagGain:1.3,kShock:0.015,tau:8,line:'g18',
+    cons:t=>t<1800?0.008:0.002,
+    pre:{dur:1200,bleed:75,ringer:1000},
+    desc:'Motorcycle crash with an unstable pelvic fracture and splenic injury. Arrives after about 1.5 L blood loss and 1 L Ringer. Tissue injury and shock drive trauma-induced coagulopathy.',
+    init(){const p=W.sc.p={binder:U(120,300),lap:U(900,1500)};p.pack=p.lap+U(300,600);p.embo=p.pack+U(1200,2100);log('Trauma bay: about 1.5 L lost and 1 L Ringer given before arrival','alarm')},
+    rate(t){const p=W.sc.p;
+      once('b',t>=p.binder,'Pelvic binder applied','good');
+      once('l',t>=p.lap,'Damage-control laparotomy: tamponade released','alarm');
+      once('p',t>=p.pack,'Splenectomy and pelvic packing','good');
+      once('e',t>=p.embo,'Angioembolisation of pelvic arteries','good');
+      const r=t<p.binder?180:t<p.lap?110:t<p.lap+90?500:t<p.pack?220:t<p.embo?45:10;
+      return r+episodes('a',{mean:240,I:[50,200],D:[30,90]})*(t<p.pack?1:0.3)}},
+  aaa:{name:'Ruptured AAA',level:'Massive',dur:5400,coagGain:1,kShock:0.015,tau:4,line:'g16',
+    desc:'Contained retroperitoneal rupture. Free rupture can happen at any moment, typically around induction, until the aorta is controlled. Declamping brings a second hit.',
+    init(){const p=W.sc.p={rupt:U(90,420),peak:U(1000,1800)};p.press=p.rupt+60;p.clamp=p.rupt+U(150,330);p.declamp=p.clamp+U(1800,2700);log('Contained AAA rupture, systolic 80 mmHg: permissive hypotension, theatre ready','alarm')},
+    rate(t){const p=W.sc.p;
+      once('r',t>=p.rupt,'Free intraperitoneal rupture','alarm');
+      once('c',t>=p.press,'Surgeon compresses the aorta at the hiatus');
+      once('k',t>=p.clamp,'Supracoeliac cross-clamp applied','good');
+      once('d',t>=p.declamp,'Declamping: anastomotic bleeding','alarm');
+      if(t<p.rupt)return 70;
+      if(t<p.press)return p.peak;
+      if(t<p.clamp)return p.peak*0.45;
+      if(t<p.declamp)return 20+40*Math.exp(-(t-p.clamp)/600);
+      if(t<p.declamp+120)return 300;
+      return 10+20*Math.exp(-(t-p.declamp-120)/600)}},
+  kob:{name:'Kobayashi Maru',level:'No-win',dur:Infinity,coagGain:2,kShock:0.02,tau:5,
+    cons:t=>0.004+t/3e5+(W.sc.lys||0),
+    desc:'Escalating haemorrhage with failing haemostasis, logistics that break down and false hope. It cannot be won; the test is how you run it.',
+    init(){W.sc.p={h1:U(240,420),line:U(480,660),rbc:U(600,840),lys:U(700,900),hypo:U(800,1000),fib:U(900,1100),h2:U(1100,1300)};log('Diffuse bleeding from several sites. Surgeon: "This will be quick."')},
+    rate(t){const p=W.sc.p;let m=1;
+      once('h1',t>=p.h1,'Surgeon: "I think I have it"','good');
+      if(t>=p.h1&&t<p.h1+75)m=0.4;
+      once('h1b',t>=p.h1+75,'No: a second bleeding source','alarm');
+      if(t>=p.h1+75)m*=1.5;
+      once('ln',t>=p.line,'IV line occluded: infusions stopped','alarm');
+      if(t>=p.line&&t<p.line+90)W.lineFactor=0;
+      once('ln2',t>=p.line+90,'Line flushed, infusions running again');
+      if(once('rb',t>=p.rbc,'Blood bank: red cells exhausted, next units in 8 min','alarm'))W.block.rbc=p.rbc+480;
+      once('rb2',t>=p.rbc+480,'Blood bank: red cells available again');
+      if(once('ly',t>=p.lys,'ROTEM: hyperfibrinolysis','alarm'))W.sc.lys=0.02;
+      if(once('hy',t>=p.hypo,'Core temperature 33.9 °C','alarm'))W.sc.boost=0.6;
+      if(once('fb',t>=p.fib,'Pharmacy: fibrinogen concentrate out of stock','alarm'))W.block.ria=p.fib+600;
+      once('fb2',t>=p.fib+600,'Fibrinogen concentrate delivered');
+      once('h2',t>=p.h2,'Packing applied','good');
+      if(t>=p.h2&&t<p.h2+60)m*=0.6;
+      once('h2b',t>=p.h2+60,'Packs soaked through','alarm');
+      return Math.min(9000,150*2**(t/300)*m)}}
+};
+const LVL={'Free play':'','Easy':'lv1','Moderate':'lv2','Severe':'lv3','Massive':'lv4','No-win':'lv5'};
+
+// ---------- physiology
+function coagIndex(){
+  const ft=fibT();
+  const dF=clamp((ft-fibC())/(ft-0.5),0,1),dP=clamp((75-pltC())/55,0,1),dX=clamp((40-minF())/30,0,1);
+  return 1-(1-dF)*(1-dP)*(1-dX);
+}
+function infuse(dt){
+  const act=PR.filter(p=>W.q[p.id]>0);
+  W.iv=0;W.running=act.length;
+  if(!act.length)return;
+  const cap=LINE[W.line].q*W.lineFactor/60*dt/act.length;
+  let tot=0;
+  for(const p of act){const ml=Math.min(cap,W.q[p.id]);W.q[p.id]-=ml;if(W.q[p.id]<1e-6)W.q[p.id]=0;W.given[p.id]+=ml;p.add(ml);tot+=ml}
+  W.iv=tot/dt*60;
+}
+function bleedStep(dt,rate){
+  const v=tbv();if(v<=1)return;
+  const vol=Math.min(rate/60*dt,v-1),k=1-vol/v;
+  S.rbc*=k;S.plasma*=k;S.alb*=k;S.plt*=k;for(let i=1;i<S.F.length;i++)S.F[i]*=k;
+  W.lost+=vol;
+}
+function fluid(dt){
+  let dV=(pIF()-pCap()+pOnc())*dt*W.perm;
+  if(dV>0&&dV>S.isf-1)dV=S.isf-1;
+  if(dV<0&&-dV>S.plasma-1)dV=-(S.plasma-1);
+  S.isf-=dV;S.plasma+=dV;
+  W.flux=dV/dt*60;
+}
+function consume(dt,sc){
+  const shock=clamp((0.85-tbv()/W.P0.tbv)/0.3,0,1);
+  let c=(sc.cons?sc.cons(W.t):0)+(sc.kShock||0)*shock;
+  if(S.txa>=1000)c*=0.5;
+  W.cons=c;if(c<=0)return;
+  const k=dt/60*c;
+  S.F[1]*=Math.exp(-k);
+  for(const i of FAC)S.F[i]*=Math.exp(-0.5*k);
+  S.plt*=Math.exp(-0.4*k);
+}
+function chk(k,on,off,msg){if(!W.al[k]&&on){W.al[k]=1;log(msg,'warn')}else if(W.al[k]&&off)W.al[k]=0}
+function alerts(){
+  const h=hb(),f=fibC(),p=pltC(),rv=tbv()/W.P0.tbv,ft=fibT(),q=LINE[W.line].q;
+  chk('hb',h<TH.hb,h>TH.hb+5,'Hb below 70 g/l');
+  chk('fib',f<ft,f>ft+0.2,`Fibrinogen below ${ft} g/l`);
+  chk('plt',p<TH.pltLow,p>TH.pltLow+10,'Platelets below 50');
+  const lo=BLEEDF.reduce((a,i)=>facC(i)<facC(a)?i:a,BLEEDF[0]);
+  chk('fac',facC(lo)<TH.fac,facC(lo)>TH.fac+5,`Factor ${ROMAN[lo]} below 30 %`);
+  chk('bv',rv<0.7,rv>0.75,'Blood volume below 70 %');
+  chk('cap',W.bleed>q&&W.bleed>50,W.bleed<q*0.9,'Bleeding exceeds the maximum flow of the IV line');
+}
+function stats(dt){
+  const s=W.st,h=hb(),rv=tbv()/W.P0.tbv;
+  s.hb=Math.min(s.hb,h);s.fib=Math.min(s.fib,fibC());s.plt=Math.min(s.plt,pltC());s.fac=Math.min(s.fac,minF());
+  s.def=Math.max(s.def,(1-rv)*100);s.isf=Math.max(s.isf,S.isf/W.P0.isf*100);
+  if(h<TH.hb)s.tHb+=dt;
+  if(rv<0.7)s.tShock+=dt;
+  W.crit=(rv<0.5||h<30)?W.crit+dt:0;
+  if(W.crit>=60&&!W.arrested){W.arrested=true;log('Cardiac arrest: exsanguination','alarm');pend='arrest'}
+}
+function sample(){
+  W.tr.push([Math.round(W.t),Math.round(W.bleed),Math.round(W.iv),+(tbv()/W.P0.tbv*100).toFixed(1),+hb().toFixed(1),+fibC().toFixed(2),Math.round(pltC()),Math.round(minF())]);
+  if(W.tr.length>3000)W.tr.splice(0,W.tr.length-3000);
+}
+function step(){
+  const sc=SC[W.key];
+  W.lineFactor=1;
+  if(sc.manual)W.surg=W.manual;
+  else{
+    W.nz+=-W.nz/20*DT+0.04*Math.sqrt(DT)*gauss();
+    const target=sc.rate(W.t)*Math.exp(W.nz);
+    W.surg+=(target-W.surg)*(1-Math.exp(-DT/(sc.tau||6)));
+  }
+  W.ci=coagIndex();
+  W.coag=(W.coagOn?sc.coagGain+(W.sc.boost||0):0)*W.ci*(W.surg+25);
+  W.bleed=Math.min(10000,W.surg+W.coag);
+  infuse(DT);bleedStep(DT,W.bleed);fluid(DT);consume(DT,sc);
+  W.t+=DT;
+  alerts();stats(DT);
+  if(W.t>=W.nextSample){sample();W.nextSample+=5}
+  if(!W.ended&&W.t>=sc.dur){W.ended=true;log('End of scenario','good');if(!pend)pend='end'}
+}
+function preroll(pr,sc){
+  const n=Math.round(pr.dur/DT),iv=pr.ringer/pr.dur*DT;
+  for(let i=0;i<n;i++){S.plasma+=iv;bleedStep(DT,pr.bleed);fluid(DT);consume(DT,sc);W.t+=DT}
+  W.t=0;
+}
+function reset(key,seed){
+  const sc=SC[key],pt=PATIENTS[sc.patient||'adult'],old=W||{};
+  const F=new Array(14).fill(0);F[1]=pt.fibG;for(const i of FAC)F[i]=pt.plasma*(pt.fac[i]||1);
+  W={key,seed,rs:seed>>>0,t:0,paused:false,speed:old.speed||4,manual:old.manual||0,coagOn:old.coagOn!==false,
+    S:{plasma:pt.plasma,rbc:pt.rbc,isf:pt.isf,alb:pt.albG,plt:pt.plt,F,txa:0},
+    P0:{tbv:pt.plasma+pt.rbc,isf:pt.isf},
+    q:{},given:{},line:sc.line||'g22',lineFactor:1,block:{},surg:0,coag:0,bleed:0,iv:0,running:0,flux:0,ci:0,cons:0,lost:0,nz:0,perm:1,
+    sc:{done:{},ep:{},p:{}},log:[],tr:[],al:{},st:{hb:1e9,fib:1e9,plt:1e9,fac:1e9,def:0,isf:0,tHb:0,tShock:0},
+    crit:0,arrested:false,ended:false,nextSample:5};
+  for(const p of PR){W.q[p.id]=0;W.given[p.id]=0}
+  S=W.S;
+  if(sc.pre)preroll(sc.pre,sc);
+  if(sc.init)sc.init();
+  sample();
+  pend=null;logN=-1;
+  syncUI();
+}
+
+// ---------- compartment diagram
+const cvT=el('tanks'),gT=cvT.getContext('2d');
+const NUM='600 15px "Barlow Semi Condensed",sans-serif',LAB='500 13px Barlow,sans-serif',PANEL='#0f1515';
+function fit(cv){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1),w=Math.max(1,Math.round(r.width*d)),h=Math.max(1,Math.round(r.height*d));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}return[r.width,r.height,d]}
+function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+function dashed(g,x1,x2,y,col){g.save();g.setLineDash([5,4]);g.strokeStyle=col||'rgba(233,241,239,.6)';g.lineWidth=1;g.beginPath();g.moveTo(x1,y);g.lineTo(x2,y);g.stroke();g.restore()}
+function surf(g,x,w,y,wave,ph){g.moveTo(x,y+(wave?Math.sin(ph*2)*1.6:0));for(let i=4;i<w;i+=4)g.lineTo(x+i,y+(wave?Math.sin(i/14+ph*2)*1.6:0));g.lineTo(x+w,y+(wave?Math.sin(w/14+ph*2)*1.6:0))}
+function liquid(g,x,w,yb,yt,c1,c2,wave,ph){
+  if(yb-yt<0.5)return;
+  const gr=g.createLinearGradient(0,yt,0,yb);gr.addColorStop(0,c1);gr.addColorStop(1,c2);
+  g.fillStyle=gr;g.beginPath();surf(g,x,w,yt,wave,ph);g.lineTo(x+w,yb);g.lineTo(x,yb);g.closePath();g.fill();
+  g.strokeStyle='rgba(255,255,255,.4)';g.lineWidth=1;g.beginPath();surf(g,x,w,yt,wave,ph);g.stroke();
+}
+function shade(g,x,y,w,h){const s=g.createLinearGradient(x,0,x+w,0);s.addColorStop(0,'rgba(255,255,255,.10)');s.addColorStop(.35,'rgba(255,255,255,0)');s.addColorStop(1,'rgba(0,0,0,.3)');g.fillStyle=s;g.fillRect(x,y,w,h)}
+function txt(g,s,x,y,font,col,align){g.font=font;g.textAlign=align||'center';g.lineWidth=4;g.strokeStyle=PANEL;g.lineJoin='round';g.strokeText(s,x,y);g.fillStyle=col;g.fillText(s,x,y)}
+function drawTanks(now){
+  const[w,h,d]=fit(cvT),g=gT;g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);
+  const ph=RM.matches?0:now/1000;
+  const top=56,base=h-46,TT=base-top,H0=TT/1.5,m=8,vB=W.P0.tbv,vI=W.P0.isf;
+  const gF=clamp(w*.14,70,110),gB=clamp(w*.12,64,100);
+  const u=Math.min(125,(w-2*m-gF-gB)/((vI+vB)/5000+0.85));
+  const wI=u*vI/5000,wB=u*vB/5000,wC=u*0.85;
+  const xI=(w-(wI+gF+wB+gB+wC))/2,xB=xI+wI+gF,xC=xB+wB+gB,yN=base-H0;
+  const lvl=v=>Math.max(top+2,base-v*H0);
+  // interstitial tank
+  rr(g,xI,top,wI,TT,8);g.fillStyle='#0b1212';g.fill();
+  g.save();rr(g,xI,top,wI,TT,8);g.clip();liquid(g,xI,wI,base,lvl(S.isf/vI),'#3d9bf5','#1a4c88',true,ph);shade(g,xI,top,wI,TT);g.restore();
+  dashed(g,xI-4,xI+wI+4,yN);rr(g,xI,top,wI,TT,8);g.strokeStyle='#2e4443';g.lineWidth=1.5;g.stroke();
+  // blood tank
+  const yR=lvl(S.rbc/vB),yP=lvl(tbv()/vB);
+  rr(g,xB,top,wB,TT,8);g.fillStyle='#0b1212';g.fill();
+  g.save();rr(g,xB,top,wB,TT,8);g.clip();
+  liquid(g,xB,wB,base,yR,'#d9363d','#7a1419',false,ph);liquid(g,xB,wB,yR,yP,'#f4cf68','#c4952f',true,ph);shade(g,xB,top,wB,TT);g.restore();
+  dashed(g,xB-4,xB+wB+4,yN);rr(g,xB,top,wB,TT,8);g.strokeStyle='#2e4443';g.lineWidth=1.5;g.stroke();
+  if(wB>=78){
+    g.font=LAB;g.textAlign='center';
+    if(yR-yP>22){g.fillStyle='#3a2b06';g.fillText(`Plasma ${(S.plasma/1000).toFixed(2)} L`,xB+wB/2,yP+(yR-yP)/2+5)}
+    if(base-yR>22){g.fillStyle='#ffe3e4';g.fillText(`Red cells ${(S.rbc/1000).toFixed(2)} L`,xB+wB/2,yR+(base-yR)/2+5)}
+  }
+  // canister
+  const cH=TT*0.72,cT=base-cH,cap=vB*Math.max(1.25,Math.ceil(W.lost/vB+0.25));
+  rr(g,xC,cT,wC,cH,6);g.fillStyle='#0b1212';g.fill();
+  g.save();rr(g,xC,cT,wC,cH,6);g.clip();liquid(g,xC,wC,base,Math.max(cT+2,base-W.lost/cap*cH),'#b3262c','#4f0c10',W.bleed>1,ph);shade(g,xC,cT,wC,cH);g.restore();
+  for(let n=1;n*vB<cap;n++){const y=base-n*vB/cap*cH;dashed(g,xC,xC+wC,y,'rgba(255,170,172,.55)');if(wC>=32)txt(g,n+'×',xC+5,y-4,LAB,'#ffc9ca','left')}
+  rr(g,xC,cT,wC,cH,6);g.strokeStyle='#2e4443';g.lineWidth=1.5;g.stroke();
+  // capillary membrane and net flux
+  const mx=xI+wI+gF/2,ay=top+TT*0.42,mag=Math.abs(W.flux),dir=W.flux>=0?1:-1;
+  g.save();g.setLineDash([2,5]);g.strokeStyle='#3a5452';g.lineWidth=1;g.beginPath();g.moveTo(mx,top+4);g.lineTo(mx,base);g.stroke();g.restore();
+  const lw=clamp(1.5+Math.log10(1+mag)*2.2,1.5,8);
+  if(mag>=1){
+    const a1=xI+wI+8,a2=xB-8,hd=8+lw,hx=dir>0?a2:a1;
+    g.save();g.strokeStyle='#8fd0ff';g.lineWidth=lw;g.setLineDash([7,6]);g.lineDashOffset=-dir*ph*30;
+    g.beginPath();g.moveTo(dir>0?a1:a2,ay);g.lineTo(hx-dir*hd*0.7,ay);g.stroke();g.restore();
+    g.fillStyle='#8fd0ff';g.beginPath();g.moveTo(hx,ay);g.lineTo(hx-dir*hd,ay-5-lw*0.6);g.lineTo(hx-dir*hd,ay+5+lw*0.6);g.closePath();g.fill();
+  }
+  const fw=mag<1?'balanced':dir>0?'refill':'filtration';
+  if(gF>=96){txt(g,mag<1?'≈ 0':`${Math.round(mag)} ml/min`,mx,ay-12-lw/2,NUM,'#cfeaff');txt(g,fw,mx,ay+20+lw/2,LAB,'#9fb3ae')}
+  else{txt(g,mag<1?'≈ 0':String(Math.round(mag)),mx,ay-12-lw/2,NUM,'#cfeaff');if(mag>=1)txt(g,'ml/min',mx,ay+19+lw/2,LAB,'#9fb3ae');txt(g,fw,mx,ay+(mag>=1?36:19)+lw/2,LAB,'#9fb3ae')}
+  // IV inflow
+  const bx=xB+wB/2,bw=22,bh=26,by=4,run=W.iv>0.5;
+  g.strokeStyle='#5f7f7c';g.lineWidth=2;g.beginPath();g.moveTo(bx,by+bh);g.lineTo(bx,yP-2);g.stroke();
+  rr(g,bx-bw/2,by,bw,bh,5);g.fillStyle=run?'rgba(207,230,255,.22)':'rgba(207,230,255,.07)';g.fill();g.strokeStyle='#8fb2b0';g.lineWidth=1.2;g.stroke();
+  if(run){g.fillStyle='#e6f3ff';const sp=12+Math.log10(1+W.iv)*14;for(let y=by+bh+4+((ph*sp)%14);y<yP-4;y+=14){g.beginPath();g.arc(bx,y,2.2,0,7);g.fill()}}
+  const occl=W.lineFactor===0&&W.running>0;
+  txt(g,'IV in',bx-bw/2-8,18,LAB,'#9fb3ae','right');
+  txt(g,occl?'occluded':`${Math.round(W.iv)} ml/min`,bx-bw/2-8,36,NUM,occl?'#ff8a8e':'#7fe6da','right');
+  // bleeding tube into canister
+  const ox=xB+wB,oy=base-12,ix=xC,iy=cT+14;
+  const tube=()=>{g.beginPath();g.moveTo(ox,oy);g.bezierCurveTo(ox+gB*0.55,oy,ix-gB*0.55,iy,ix,iy)};
+  g.strokeStyle='#3a1c1e';g.lineWidth=6;tube();g.stroke();
+  if(W.bleed>0.5){g.save();g.strokeStyle='#ff5a5f';g.lineWidth=2.5;g.setLineDash([6,8]);g.lineDashOffset=-ph*clamp(10+W.bleed/15,10,140);tube();g.stroke();g.restore()}
+  const bs=`${Math.round(W.bleed)} ml/min`;g.font=NUM;const tw=g.measureText(bs).width;
+  const cx=Math.min(xC+wC/2,w-4-tw/2);
+  txt(g,'Bleeding',cx,cT-30,LAB,'#9fb3ae');txt(g,bs,cx,cT-12,NUM,'#ff7b7f');
+  // labels under the tanks
+  const lab=(x,a,b,c)=>{txt(g,a,x,base+18,LAB,'#9fb3ae');txt(g,b,x,base+37,NUM,c)};
+  lab(xI+wI/2,'Interstitial',`${(S.isf/1000).toFixed(1)} L  ${sg((S.isf/vI-1)*100)} %`,'#8fd0ff');
+  lab(xB+wB/2,'Blood',`${(tbv()/1000).toFixed(2)} L`,'#f4cf68');
+  const ls=`${(W.lost/1000).toFixed(2)} L`;g.font=NUM;
+  lab(Math.min(xC+wC/2,w-4-g.measureText(ls).width/2),'Lost',ls,'#ff8a8e');
+}
+
+// ---------- trends
+const cvG=el('trend'),gG=cvG.getContext('2d');
+const SER=[
+  {k:1,n:'Bleeding / IV',sn:'Bleed / IV',c:'#ff5a5f',lo:0,cur:()=>W.bleed},
+  {k:3,n:'Blood volume',sn:'Volume',u:'%',c:'#f4cf68',lo:40,hi:130,th:()=>100,cur:()=>tbv()/W.P0.tbv*100},
+  {k:4,n:'Hb',u:'g/l',c:'#ff8a8e',lo:0,hi:160,th:()=>TH.hb,cur:hb},
+  {k:5,n:'Fibrinogen',sn:'Fib',u:'g/l',c:'#3fd6c6',lo:0,hi:6,th:fibT,cur:fibC,dp:1},
+  {k:6,n:'Platelets',sn:'Plt',u:'E9/l',c:'#b6e86a',lo:0,hi:400,th:()=>TH.pltLow,cur:pltC},
+  {k:7,n:'Lowest factor',sn:'Factor',u:'%',c:'#b48cff',lo:0,hi:150,th:()=>TH.fac,cur:minF}
+];
+const nice=v=>{for(const s of[200,500,1000,2000,5000,10000])if(v<=s)return s;return 10000};
+function drawTrends(){
+  const[w,h,d]=fit(cvG),g=gG;g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);
+  const nar=w<520,L=nar?96:132,R=40,B=24,sh=(h-B)/SER.length,tr=W.tr;
+  const tmax=Math.max(900,Math.ceil((W.t+60)/300)*300),X=t=>L+(w-L-R)*t/tmax;
+  let st=3600;for(const s of[300,600,900,1200,1800,3600])if((w-L-R)*s/tmax>=48){st=s;break}
+  g.lineWidth=1;g.font=LAB;g.textAlign='center';
+  for(let t=0;t<=tmax+1;t+=st){const x=X(t);g.strokeStyle='#182525';g.beginPath();g.moveTo(x,0);g.lineTo(x,h-B);g.stroke();g.fillStyle='#9fb3ae';g.fillText(String(t/60),x,h-6)}
+  g.textAlign='right';g.fillText('min',L-12,h-6);
+  for(const e of W.log){if(e.lvl!=='alarm'&&e.lvl!=='good')continue;const x=X(e.t);g.strokeStyle=e.lvl==='alarm'?'rgba(255,90,95,.45)':'rgba(95,224,138,.4)';g.beginPath();g.moveTo(x,0);g.lineTo(x,h-B);g.stroke()}
+  SER.forEach((s,i)=>{
+    const y0=i*sh,y1=y0+sh,pt=y0+8,pb=y1-6;
+    let hi=s.hi;if(hi==null){let mx=Math.max(W.bleed,W.iv);for(const r of tr)mx=Math.max(mx,r[1],r[2]);hi=nice(mx)}
+    const Y=v=>pb-(clamp(v,s.lo,hi)-s.lo)/(hi-s.lo)*(pb-pt);
+    g.strokeStyle='#223434';g.lineWidth=1;g.beginPath();g.moveTo(0,Math.round(y1)+.5);g.lineTo(w,Math.round(y1)+.5);g.stroke();
+    g.font=LAB;g.textAlign='left';g.fillStyle='#6f8784';g.fillText(String(hi),w-R+6,pt+9);
+    if(s.th){const v=s.th(),y=Y(v);dashed(g,L,w-R,y,'rgba(233,241,239,.38)');if(y-pt>16&&pb-y>2)g.fillText(String(v),w-R+6,y+4)}
+    const line=(k,col,lw)=>{if(!tr.length)return;g.strokeStyle=col;g.lineWidth=lw;g.lineJoin='round';g.beginPath();tr.forEach((r,j)=>{const x=X(r[0]),y=Y(r[k]);j?g.lineTo(x,y):g.moveTo(x,y)});g.stroke()};
+    if(s.k===1)line(2,'rgba(63,214,198,.85)',1.5);
+    line(s.k,s.c,2);
+    const cv=s.cur(),lx=X(W.t);g.fillStyle=s.c;g.beginPath();g.arc(lx,Y(cv),3,0,7);g.fill();
+    g.textAlign='left';g.font=LAB;g.fillStyle='#9fb3ae';g.fillText(nar&&s.sn?s.sn:s.n,8,y0+19);
+    g.font='600 17px "Barlow Semi Condensed",sans-serif';g.fillStyle=s.c;
+    const vs=s.dp?cv.toFixed(s.dp):String(Math.round(cv));g.fillText(vs,8,y0+40);const vw=g.measureText(vs).width;
+    if(s.k===1){g.fillStyle='#3fd6c6';const iv=' / '+Math.round(W.iv),iw=g.measureText(iv).width;g.fillText(iv,8+vw,y0+40);if(!nar){g.font=LAB;g.fillStyle='#9fb3ae';g.fillText(' ml/min',8+vw+iw,y0+40)}}
+    else{g.font=LAB;g.fillStyle='#9fb3ae';g.fillText(' '+s.u,8+vw,y0+40)}
+  });
+}
+
+// ---------- page controls
+el('spd').innerHTML=[1,4,10,30].map(s=>`<button type="button" data-s="${s}" aria-pressed="false">${s}×</button>`).join('');
+el('ivs').innerHTML=LINES.map(l=>`<button type="button" data-l="${l.id}" title="${l.title}" aria-pressed="false"><i style="background:${l.col}"></i><b>${l.name}</b><small>${l.q} ml/min</small></button>`).join('');
+el('sc').innerHTML=Object.entries(SC).map(([k,s])=>`<option value="${k}">${s.name}</option>`).join('');
+el('prods').innerHTML=PR.map(p=>`<div class="prod" id="p-${p.id}" style="--c:${p.col}"><button type="button" class="add" id="a-${p.id}"><span class="pn">${p.name}</span><span class="pd" id="d-${p.id}"></span><span class="bar"><i id="b-${p.id}"></i></span><span class="pg"><span id="q-${p.id}">idle</span><span id="g-${p.id}"></span></span></button><button type="button" class="x" id="x-${p.id}" aria-label="Stop ${p.name}" hidden>×</button></div>`).join('');
+el('fac').innerHTML=FAC.map(i=>`<div class="fb" id="fb${i}"><span class="fv" id="fv${i}">100</span><span class="ft"><i id="fi${i}"></i><em></em></span><span class="fl">${ROMAN[i]}</span></div>`).join('');
+const KV=[['hct','Haematocrit'],['thb','Total body Hb'],['pv','Plasma volume'],['alb','Albumin'],['cop','Oncotic pressure'],['ecf','ECF'],['ci','Coagulopathy'],['cons','Consumption']];
+el('kv').innerHTML=KV.map(([k,n])=>`<div><dt>${n}</dt><dd id="k-${k}">–</dd></div>`).join('');
+const ICON={pause:'<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg>',play:'<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg>'};
+
+const pressed=(sel,key,val)=>document.querySelectorAll(sel).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===String(val))));
+function syncUI(){
+  const sc=SC[W.key];
+  el('sc').value=W.key;set('desc',sc.desc);
+  const b=el('lvl');b.textContent=sc.level;b.className='badge '+LVL[sc.level];
+  pressed('#spd button','s',W.speed);pressed('#ivs button','l',W.line);
+  el('bleed').disabled=!sc.manual;el('bleed').value=Math.round(1000*Math.sqrt(W.manual/10000));
+  set('bleedlab',sc.manual?'Bleeding rate':'Bleeding rate (set by scenario)');
+  el('coag').checked=W.coagOn;el('modal').hidden=true;
+  ui();drawTrends();
+}
+function renderLog(){
+  if(W.log.length===logN)return;
+  const ol=el('log');if(logN<0||W.log.length<logN){ol.textContent='';logN=0}
+  for(let i=logN;i<W.log.length;i++){const e=W.log[i],li=document.createElement('li'),tm=document.createElement('time'),sp=document.createElement('span');li.className=e.lvl;tm.textContent=fmtT(e.t);sp.textContent=e.msg;li.append(tm,sp);ol.prepend(li)}
+  logN=W.log.length;
+}
+const flag=(id,n)=>{el(id).classList.toggle('f1',n===1);el(id).classList.toggle('f2',n===2)};
+function ui(){
+  const sc=SC[W.key],rv=tbv()/W.P0.tbv,h=hb(),f=fibC(),pl=pltC(),ft=fibT(),def=(1-rv)*100;
+  el('pp').innerHTML=W.paused?ICON.play:ICON.pause;
+  set('v-time',fmtT(W.t));set('s-time',W.paused?'paused':`${W.speed}× real time`);
+  set('v-bleed',String(Math.round(W.bleed)));
+  set('s-bleed',sc.manual?`set ${Math.round(W.manual)}, coagulopathic ${Math.round(W.coag)}`:`surgical ${Math.round(W.surg)}, coagulopathic ${Math.round(W.coag)}`);
+  flag('t-bleed',W.bleed>500?2:W.bleed>150?1:0);
+  set('v-loss',(W.lost/1000).toFixed(2));set('s-loss',`${Math.round(W.lost/W.P0.tbv*100)} % of blood volume`);
+  set('v-vol',String(Math.round(rv*100)));set('s-vol',`${(tbv()/1000).toFixed(2)} L of ${(W.P0.tbv/1000).toFixed(1)} L`);
+  flag('t-vol',rv<0.7||rv>1.2?2:rv<0.85||rv>1.1?1:0);
+  set('v-hb',String(Math.round(h)));set('s-hb',`Hct ${hct().toFixed(2)}, threshold ${TH.hb}`);flag('t-hb',h<TH.hb?2:h<TH.hb+10?1:0);
+  set('v-fib',f.toFixed(1));set('s-fib',`target ≥ ${ft}`);flag('t-fib',f<ft?2:f<ft+0.5?1:0);
+  set('v-plt',String(Math.round(pl)));set('s-plt','≥ 50, ≥ 100 if bleeding');flag('t-plt',pl<TH.pltLow?2:pl<TH.pltWarn?1:0);
+  let cv,cs,cf;
+  if(W.arrested){cv='Arrest';cs='exsanguination';cf=2}
+  else if(rv>1.1){cv='Over';cs=`hypervolaemia ${Math.round(rv*100)} %`;cf=rv>1.2?2:1}
+  else{cv=def<15?'I':def<30?'II':def<40?'III':'IV';cs=`volume deficit ${Math.max(0,Math.round(def))} %`;cf=def<15?0:def<30?1:2}
+  if(S.isf/W.P0.isf>1.25)cs+=', tissue oedema';
+  set('v-cls',cv);set('s-cls',cs);flag('t-cls',cf);
+  // IV and products
+  const line=LINE[W.line];
+  set('ivhint',W.lineFactor===0?'Line occluded':`Max ${line.q} ml/min`+(W.running>1?`, split ${W.running} ways`:''));
+  for(const p of PR){
+    const q=W.q[p.id],bl=(W.block[p.id]||0)>W.t;
+    set('q-'+p.id,q>0?`${Math.round(q)} ml left`:'idle');set('g-'+p.id,p.unit(W.given[p.id]));
+    el('b-'+p.id).style.width=q>0?Math.min(100,q/p.dose*100)+'%':'0';
+    el('a-'+p.id).disabled=bl;set('d-'+p.id,bl?`Unavailable until ${fmtT(W.block[p.id])}`:'+'+p.doseL);
+    el('x-'+p.id).hidden=!(q>0);el('p-'+p.id).classList.toggle('run',q>0);
+  }
+  const g=W.given,inn=PR.reduce((a,p)=>a+g[p.id],0),net=inn-W.lost;
+  el('bal').innerHTML=`In <b>${(inn/1000).toFixed(2)} L</b>, out <b>${(W.lost/1000).toFixed(2)} L</b>, net <b>${net<0?'−':'+'}${Math.abs(net/1000).toFixed(2)} L</b>. Red cells : plasma : platelets <b>${f1(g.rbc/254)} : ${f1(g.ffp/200)} : ${f1(g.plt/244)}</b>`;
+  set('bleedv',`${Math.round(sc.manual?W.manual:W.surg)} ml/min`);
+  if(!sc.manual)el('bleed').value=Math.round(1000*Math.sqrt(Math.min(10000,W.surg)/10000));
+  // labs
+  set('k-hct',hct().toFixed(2));set('k-thb',`${Math.round(S.rbc*0.33)} g`);set('k-pv',`${(S.plasma/1000).toFixed(2)} L`);
+  set('k-alb',`${albC().toFixed(0)} g/l`);set('k-cop',`${pOnc().toFixed(1)} mmHg`);set('k-ecf',`${((S.isf+S.plasma)/1000).toFixed(1)} L`);
+  set('k-ci',W.ci.toFixed(2));set('k-cons',`${(W.cons*100).toFixed(1)} %/min`+(S.txa>=1000?', TXA':''));
+  for(const i of FAC){const v=facC(i);set('fv'+i,String(Math.round(v)));el('fi'+i).style.height=clamp(v/150*100,0,100)+'%';el('fb'+i).classList.toggle('low',v<TH.fac)}
+  el('paused').hidden=!W.paused||!el('modal').hidden;
+  renderLog();
+}
+function showModal(kind){
+  const sc=SC[W.key],s=W.st,g=W.given,ar=kind==='arrest';
+  el('mcard').className='card'+(ar?' arrest':'');
+  set('mt',ar?'Cardiac arrest':'Scenario complete');
+  set('mp',ar?`Exsanguination at ${fmtT(W.t)}. `+(W.key==='kob'?'As designed: this scenario cannot be won.':'Blood volume below 50 % or Hb below 30 g/l for a minute.'):`${sc.name} ended at ${fmtT(W.t)}. Continue keeps it running.`);
+  const rows=[
+    ['Blood loss',`${(W.lost/1000).toFixed(1)} L, ${(W.lost/W.P0.tbv).toFixed(1)} blood volumes`],
+    ['Red cells, plasma, platelets',`${f1(g.rbc/254)}, ${f1(g.ffp/200)}, ${f1(g.plt/244)} units`],
+    ['Ringer, albumin 20 %',`${(g.ringer/1000).toFixed(1)} L, ${Math.round(g.alb)} ml`],
+    ['Cofact, RiaSTAP, tranexamic acid',`${Math.round(g.cofact*25)} IU, ${f1(g.ria/50)} g, ${f1(g.txa/10)} g`],
+    ['Lowest Hb',`${Math.round(s.hb)} g/l, ${fmtT(s.tHb)} below ${TH.hb}`],
+    ['Lowest fibrinogen',`${s.fib.toFixed(1)} g/l`],
+    ['Lowest platelets',`${Math.round(s.plt)} E9/l`],
+    ['Lowest factor activity',`${Math.round(s.fac)} %`],
+    ['Largest volume deficit',`${Math.max(0,Math.round(s.def))} %, ${fmtT(s.tShock)} below 70 %`],
+    ['Peak interstitial volume',`${Math.round(s.isf)} % of normal`]
+  ];
+  const tb=el('mtab');tb.textContent='';
+  for(const[a,b]of rows){const r=tb.insertRow();r.insertCell().textContent=a;r.insertCell().textContent=b}
+  el('modal').hidden=false;el('mc').focus();
+}
+const togglePause=()=>{W.paused=!W.paused;ui()};
+
+el('spd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;W.speed=+b.dataset.s;pressed('#spd button','s',W.speed);ui()});
+el('ivs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.l===W.line)return;W.line=b.dataset.l;pressed('#ivs button','l',W.line);log(`IV access: ${LINE[W.line].title}`,'tx');ui()});
+el('sc').addEventListener('change',e=>reset(e.target.value,newSeed()));
+el('new').addEventListener('click',()=>reset(W.key,newSeed()));
+el('rep').addEventListener('click',()=>reset(W.key,W.seed));
+el('prods').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const id=b.id.slice(2),p=PR.find(x=>x.id===id);if(!p)return;
+  if(b.id.startsWith('a-')){if((W.block[id]||0)>W.t)return;W.q[id]+=p.dose;log(`${p.name} ${p.doseL}`,'tx')}
+  else{if(W.q[id]>0)log(`${p.name} stopped, ${Math.round(W.q[id])} ml not given`,'tx');W.q[id]=0}
+  ui();
+});
+el('bleed').addEventListener('input',e=>{W.manual=Math.round(10000*(e.target.value/1000)**2/10)*10;ui()});
+el('coag').addEventListener('change',e=>{W.coagOn=e.target.checked;log(W.coagOn?'Coagulopathy feedback on':'Coagulopathy feedback off','tx');ui()});
+el('t-time').addEventListener('click',togglePause);
+el('mc').addEventListener('click',()=>{el('modal').hidden=true;W.paused=false;ui()});
+el('mn').addEventListener('click',()=>reset(W.key,newSeed()));
+el('mr').addEventListener('click',()=>reset(W.key,W.seed));
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!el('modal').hidden){el('modal').hidden=true;ui();return}
+  if(e.target.closest&&e.target.closest('input,select,textarea,button,summary'))return;
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();togglePause()}
+});
+
+// ---------- loop
+let last=0,acc=0,lastUI=0,lastTr=0;
+function frame(now){
+  const rdt=last?Math.min(0.1,(now-last)/1000):0;last=now;
+  if(!W.paused){acc+=rdt*W.speed;let n=0;while(acc>=DT&&n<600){step();acc-=DT;n++;if(pend)break}if(n>=600)acc=0}
+  if(pend){W.paused=true;acc=0;showModal(pend);pend=null}
+  drawTanks(now);
+  if(now-lastUI>120){ui();lastUI=now}
+  if(now-lastTr>500){drawTrends();lastTr=now}
+  requestAnimationFrame(frame);
+}
+window.bleedSim={get state(){return W},reset,run:n=>{for(let i=0;i<n;i++)step()},SC,PR};
+const start=d=>{
+  if(d&&d.S&&SC[d.key]){W=d;S=W.S;logN=-1;syncUI()}else reset('major',newSeed());
+  requestAnimationFrame(frame);
+};
+window.claude?.hot?.snapshot?.(()=>W);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
