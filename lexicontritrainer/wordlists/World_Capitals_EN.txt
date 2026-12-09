@@ -28,7 +28,7 @@ Sarajevo <w> capital of Bosnia and Herzegovina <t> Hosted the 1984 Winter Olympi
 Sarajevo <w> capital of Bosnia and Herzegovina <t> Its 1992–96 siege lasted 1,425 days, the longest of a capital in modern warfare; shell scars in its pavements are filled with red resin as memorials. <d>
 Sofia <w> capital of Bulgaria <t> Its golden-domed Alexander Nevsky Cathedral honours Russian soldiers who died in the 1877–78 war that ended Ottoman rule. <d>
 Sofia <w> capital of Bulgaria <t> Its motto is 'Ever growing, never ageing', and ruins of the Roman city of Serdica are on display in its metro stations. <d>
-Sofia <w> capital of Bulgaria <t> Lies at the foot of Mount Vitosha, a nature park with ski slopes within easy reach of the city centre. <d>
+Sofia <w> capital of Bulgaria <t> Frescoes painted in 1259 in its Boyana Church are so lifelike that they are said to anticipate the Italian Renaissance. <d>
 Zagreb <w> capital of Croatia <t> Home of the Museum of Broken Relationships, which displays objects donated by people after their break-ups. <d>
 Zagreb <w> capital of Croatia <t> Its funicular, with a track of just 66 m, is one of the shortest public funiculars in the world. <d>
 Zagreb <w> capital of Croatia <t> St Mark's Church has two coats of arms laid out in coloured tiles on its roof. <d>
@@ -54,12 +54,12 @@ Berlin <w> capital of Germany <t> Divided by a wall from 1961 to 1989; the Wall 
 Berlin <w> capital of Germany <t> During the Soviet blockade of 1948–49, its western half was supplied entirely by air in the famous Airlift. <d>
 Berlin <w> capital of Germany <t> Jesse Owens won four gold medals at its 1936 Olympics, organised by the Nazi regime as a propaganda show. <d>
 Athens <w> capital of Greece <t> Hosted the first modern Olympic Games in 1896, and the Games again in 2004. <d>
-Athens <w> capital of Greece <t> Considered the birthplace of democracy; the Parthenon stands on its Acropolis. <d>
+Athens <w> capital of Greece <t> Its ancient citizens could banish a politician for ten years by scratching his name on pottery shards, the origin of the word 'ostracism'. <d>
 Athens <w> capital of Greece <t> Legend says it got its patron when a goddess's gift of an olive tree beat a sea god's salt-water spring. <d>
 Budapest <w> capital of Hungary <t> Formed in 1873 by merging three towns on both banks of the Danube. <d>
 Budapest <w> capital of Hungary <t> Its underground railway, opened in 1896, is the oldest in continental Europe. <d>
 Budapest <w> capital of Hungary <t> Built on more than 100 thermal springs; people play chess in the steaming outdoor pools of its Széchenyi baths. <d>
-Reykjavik <w> capital of Iceland <t> The northernmost capital of a sovereign state. <d>
+Reykjavik <w> capital of Iceland <t> In 2010 it elected a comedian as mayor, whose joke party had promised free towels at swimming pools and a polar bear for the zoo. <d>
 Reykjavik <w> capital of Iceland <t> Reagan and Gorbachev met at its Höfði House in 1986 and came close to agreeing to scrap all nuclear weapons. <d>
 Reykjavik <w> capital of Iceland <t> Bobby Fischer beat Boris Spassky here in 1972 in the chess 'Match of the Century'. <d>
 Dublin <w> capital of Ireland <t> Guinness has been brewed at its St James's Gate since 1759, on a lease signed for 9,000 years. <d>
@@ -68,7 +68,7 @@ Dublin <w> capital of Ireland <t> The 1916 Easter Rising began at its General Po
 Rome <w> capital of Italy <t> Legend says it was founded in 753 BC by twins raised by a she-wolf. <d>
 Rome <w> capital of Italy <t> It completely surrounds another sovereign state, the smallest in the world. <d>
 Rome <w> capital of Italy <t> Its Pantheon, almost 1,900 years old, still has the largest unreinforced concrete dome in the world. <d>
-Riga <w> capital of Latvia <t> The largest city of the three Baltic states. <d>
+Riga <w> capital of Latvia <t> Its black herbal liqueur, made to a recipe from 1752, is said to have cured Catherine the Great of a stomach illness. <d>
 Riga <w> capital of Latvia <t> About a third of the buildings in its centre are Art Nouveau, one of the largest concentrations in the world. <d>
 Riga <w> capital of Latvia <t> Its Central Market is housed in five huge hangars originally built for German Zeppelin airships. <d>
 Vaduz <w> capital of Liechtenstein <t> A town of about 6,000 people below a hilltop castle that is still the home of the reigning prince. <d>
@@ -78,7 +78,7 @@ Vilnius <w> capital of Lithuania <t> Its bohemian Užupis district declared itse
 Vilnius <w> capital of Lithuania <t> In 1995 it put up a bronze bust of Frank Zappa, who had no connection to the country. <d>
 Vilnius <w> capital of Lithuania <t> The 1989 'Baltic Way', a human chain of about two million people, stretched about 675 km from here to Tallinn. <d>
 Luxembourg <w> capital of Luxembourg <t> Built on cliffs above two river valleys, its Bock casemates earned it the name 'Gibraltar of the North'. <d>
-Luxembourg <w> capital of Luxembourg <t> Seat of the Court of Justice of the European Union and the European Investment Bank. <d>
+Luxembourg <w> capital of Luxembourg <t> Capital of the last remaining grand duchy in the world. <d>
 Luxembourg <w> capital of Luxembourg <t> Capital of the first country to make all public transport free, in 2020. <d>
 Valletta <w> capital of Malta <t> Built by the Knights of St John after the Great Siege of 1565. <d>
 Valletta <w> capital of Malta <t> Its co-cathedral holds Caravaggio's largest painting, the Beheading of St John the Baptist, the only work he signed. <d>
@@ -90,10 +90,10 @@ Monaco <w> capital of Monaco <t> Its harbour-side streets have hosted a famous m
 Monaco <w> capital of Monaco <t> Film star Grace Kelly married its ruling prince in 1956. <d>
 Monaco <w> capital of Monaco <t> Its Monte Carlo casino opened in 1863, and local citizens are not allowed to gamble in it. <d>
 Podgorica <w> capital of Montenegro [old royal capital: Cetinje] <t> Called Titograd from 1946 to 1992. <d>
-Podgorica <w> capital of Montenegro [old royal capital: Cetinje] <t> Lies where the Ribnica flows into the Morača. <d>
+Podgorica <w> capital of Montenegro [old royal capital: Cetinje] <t> The ruins of the Roman town of Doclea, by one tradition the birthplace of Emperor Diocletian, lie on its northern edge. <d>
 Podgorica <w> capital of Montenegro [old royal capital: Cetinje] <t> One of the largest single-estate vineyards in Europe lies just south of it. <d>
 Amsterdam <w> capital of the Netherlands [seat of government: The Hague] <t> Anne Frank hid from the Nazis for two years in a canal house on its Prinsengracht. <d>
-Amsterdam <w> capital of the Netherlands [seat of government: The Hague] <t> Its Rijksmuseum displays Rembrandt's Night Watch. <d>
+Amsterdam <w> capital of the Netherlands [seat of government: The Hague] <t> Its stock exchange, set up in 1602 to trade shares in the VOC trading company, is considered the oldest in the world. <d>
 Amsterdam <w> capital of the Netherlands [seat of government: The Hague] <t> Has more bicycles than residents, and thousands are fished out of its canals every year. <d>
 Skopje <w> capital of North Macedonia <t> Birthplace of Mother Teresa in 1910. <d>
 Skopje <w> capital of North Macedonia <t> An earthquake destroyed most of it in 1963; the clock of its old railway station still shows the time it struck, 5:17. <d>
@@ -106,13 +106,13 @@ Warsaw <w> capital of Poland <t> Birthplace of Marie Curie. <d>
 Warsaw <w> capital of Poland <t> Its 1944 Uprising against German occupation lasted 63 days, after which most of the city was razed. <d>
 Warsaw <w> capital of Poland <t> Chopin's heart rests in a pillar of its Holy Cross Church. <d>
 Lisbon <w> capital of Portugal <t> Largely destroyed by the earthquake, tsunami and fires of All Saints' Day 1755. <d>
-Lisbon <w> capital of Portugal <t> The westernmost capital of mainland Europe. <d>
+Lisbon <w> capital of Portugal <t> Its red suspension bridge, a look-alike of the Golden Gate, was renamed after the 1974 Carnation Revolution that ended the dictatorship. <d>
 Lisbon <w> capital of Portugal <t> Vasco da Gama set sail from its Belém district in 1497 on his voyage to India. <d>
 Bucharest <w> capital of Romania <t> Its Palace of the Parliament, built under Ceaușescu, is the heaviest building in the world. <d>
 Bucharest <w> capital of Romania <t> Once nicknamed 'Little Paris', it even has its own Arc de Triomphe. <d>
 Bucharest <w> capital of Romania <t> In December 1989 Ceaușescu's last speech from a balcony here turned into a revolt against him. <d>
 Moscow <w> capital of Russia <t> Napoleon entered it in September 1812 and found it on fire. <d>
-Moscow <w> capital of Russia <t> St Basil's Cathedral, with its colourful onion domes, stands on its Red Square. <d>
+Moscow <w> capital of Russia <t> The Tsar Bell in its Kremlin, the largest bell in the world, cracked in a fire in 1737 and has never been rung. <d>
 Moscow <w> capital of Russia <t> Its metro stations, with chandeliers and mosaics, are famed as 'underground palaces'. <d>
 San Marino <w> capital of San Marino <t> Capital of the oldest surviving republic in the world, traditionally founded in 301. <d>
 San Marino <w> capital of San Marino <t> A walled town on the cliffs of Monte Titano, whose three towers appear on the national flag. <d>
@@ -125,11 +125,11 @@ Bratislava <w> capital of Slovakia <t> Hungarian kings were crowned in its St Ma
 Bratislava <w> capital of Slovakia <t> A bronze worker peeking out of a manhole is one of its most photographed sights. <d>
 Ljubljana <w> capital of Slovenia <t> Its symbol is a dragon, and four dragons guard its Dragon Bridge. <d>
 Ljubljana <w> capital of Slovenia <t> Architect Jože Plečnik shaped its centre, including the Triple Bridge. <d>
-Ljubljana <w> capital of Slovenia <t> European Green Capital in 2016, it closed its city centre to cars. <d>
+Ljubljana <w> capital of Slovenia <t> Named European Green Capital in 2016, partly for turning its old centre into a car-free zone. <d>
 Madrid <w> capital of Spain <t> Philip II moved the royal court here in 1561. <d>
 Madrid <w> capital of Spain <t> At midnight on New Year's Eve, crowds in its Puerta del Sol eat twelve grapes, one for each chime of the clock. <d>
 Madrid <w> capital of Spain <t> Its Botín, opened in 1725, is the oldest restaurant in the world still operating, according to Guinness. <d>
-Stockholm <w> capital of Sweden <t> Built on 14 islands. <d>
+Stockholm <w> capital of Sweden <t> Every 10 December the Nobel Prizes, except the Peace Prize, are presented in its concert hall. <d>
 Stockholm <w> capital of Sweden <t> The warship Vasa sank here on its maiden voyage in 1628 and was raised almost intact in 1961. <d>
 Stockholm <w> capital of Sweden <t> A 1973 bank hostage drama gave the city's name to a psychological syndrome. <d>
 Bern <w> capital of Switzerland [officially the "federal city"; no de jure capital] <t> Einstein worked out special relativity in 1905 while a clerk at its patent office. <d>
@@ -224,7 +224,7 @@ Naypyidaw <w> capital of Myanmar (Burma) <t> Its Uppatasanti Pagoda is a near-co
 Kathmandu <w> capital of Nepal <t> A young girl chosen as the Kumari is worshipped here as a living goddess. <d>
 Kathmandu <w> capital of Nepal <t> Its Freak Street was the end of the 1960s–70s hippie trail. <d>
 Kathmandu <w> capital of Nepal <t> Its hilltop Swayambhunath stupa is nicknamed the 'Monkey Temple'. <d>
-Pyongyang <w> capital of North Korea <t> Its 105-floor pyramid-shaped Ryugyong Hotel, begun in 1987, has never opened. <d>
+Pyongyang <w> capital of North Korea <t> Its 105-floor pyramid-shaped Ryugyong Hotel, begun in 1987, stood as an unfinished concrete shell for decades and has never had hotel guests. <d>
 Pyongyang <w> capital of North Korea <t> Giant bronze statues of its leaders stand on Mansu Hill, where visitors are expected to bow. <d>
 Pyongyang <w> capital of North Korea <t> Its May Day Stadium, one of the largest in the world, hosts the synchronised 'Mass Games'. <d>
 Muscat <w> capital of Oman <t> Its old harbour is guarded by the 16th-century Portuguese forts Jalali and Mirani. <d>
@@ -246,12 +246,12 @@ Singapore <w> capital of Singapore <t> Founded as a British trading post by Stam
 Singapore <w> capital of Singapore <t> The sale of chewing gum has been banned here since 1992. <d>
 Singapore <w> capital of Singapore <t> Its street circuit hosted the first Formula One night race, in 2008. <d>
 Seoul <w> capital of South Korea <t> Hosted the 1988 Summer Olympics. <d>
-Seoul <w> capital of South Korea <t> Lies only about 50 km from the heavily fortified Demilitarized Zone. <d>
+Seoul <w> capital of South Korea <t> In 2005 it tore down an elevated motorway to bring back the Cheonggyecheon stream buried beneath it, now a 10 km park. <d>
 Seoul <w> capital of South Korea <t> Its Gangnam district was made famous worldwide by a 2012 hit song. <d>
 Sri Jayawardenepura Kotte <w> Sri Lanka (legislative capital) <t> Its parliament stands on an island in Diyawanna Lake. <d>
 Sri Jayawardenepura Kotte <w> Sri Lanka (legislative capital) <t> When the Portuguese first came to its royal court in the 1500s, courtiers reported that the strangers 'eat stones and drink blood' – bread and wine. <d>
 Sri Jayawardenepura Kotte <w> Sri Lanka (legislative capital) <t> Parliament moved here from the commercial capital in 1982. <d>
-Colombo <w> Sri Lanka (executive and commercial capital) <t> Its 350 m Lotus Tower is the tallest structure in South Asia. <d>
+Colombo <w> Sri Lanka (executive and commercial capital) <t> Its 350 m Lotus Tower is the tallest self-supporting structure in South Asia. <d>
 Colombo <w> Sri Lanka (executive and commercial capital) <t> Science-fiction writer Arthur C. Clarke lived here from 1956 until his death in 2008. <d>
 Colombo <w> Sri Lanka (executive and commercial capital) <t> A new district, Port City, is being built on land reclaimed from the sea beside its harbour. <d>
 Damascus <w> capital of Syria <t> Often called the oldest continuously inhabited capital in the world. <d>
@@ -283,7 +283,7 @@ Hanoi <w> capital of Vietnam <t> Trains squeeze between houses on its 'train str
 Hanoi <w> capital of Vietnam <t> American pilots held in its Hoa Lo prison, including John McCain, sarcastically nicknamed it a 'Hilton'. <d>
 Sanaa <w> capital of Yemen [recognised government based in Aden] <t> Its old city of multi-storey rammed-earth tower houses with white gypsum friezes has been inhabited for over 2,500 years. <d>
 Sanaa <w> capital of Yemen [recognised government based in Aden] <t> Its Great Mosque is one of the oldest in the world, said to have been founded in the lifetime of the Prophet Muhammad. <d>
-Sanaa <w> capital of Yemen [recognised government based in Aden] <t> Controlled by the Houthi movement since 2014, which forced the recognised government to move to Aden. <d>
+Sanaa <w> capital of Yemen [recognised government based in Aden] <t> Houthi fighters seized it in September 2014, forcing the internationally recognised government to move to Aden. <d>
 
 # ===== Africa =====
 Algiers <w> capital of Algeria <t> Called 'the White' for its whitewashed buildings rising from the bay. <d>
@@ -299,11 +299,11 @@ Gaborone <w> capital of Botswana <t> Built almost from scratch around independen
 Gaborone <w> capital of Botswana <t> The setting of the 'No. 1 Ladies' Detective Agency' novels. <d>
 Gaborone <w> capital of Botswana <t> Bronze statues of three 19th-century chiefs who travelled to London to seek British protection stand in its Three Dikgosi Monument. <d>
 Ouagadougou <w> capital of Burkina Faso <t> Hosts FESPACO, the largest film festival in Africa, every two years. <d>
-Ouagadougou <w> capital of Burkina Faso <t> Revolutionary leader Thomas Sankara was assassinated here in 1987; a memorial now stands at the site. <d>
+Ouagadougou <w> capital of Burkina Faso <t> Revolutionary leader Thomas Sankara was assassinated here in 1987; in 2023 his remains were reburied at the spot, beside a statue of him with a raised fist. <d>
 Ouagadougou <w> capital of Burkina Faso <t> Hosts SIAO, one of the largest arts and crafts fairs in Africa. <d>
 Gitega <w> capital of Burundi [economic capital: Bujumbura] <t> Became the political capital in 2019. <d>
 Gitega <w> capital of Burundi [economic capital: Bujumbura] <t> A former royal capital; the sacred royal drum ceremony preserved at nearby Gishora is on UNESCO's heritage list. <d>
-Praia <w> capital of Cabo Verde (Cape Verde) <t> Its old centre sits on a flat-topped plateau known simply as the Plateau. <d>
+Praia <w> capital of Cabo Verde (Cape Verde) <t> Capital of the island nation whose 'barefoot diva', Cesária Évora, made its melancholy morna music famous worldwide. <d>
 Praia <w> capital of Cabo Verde (Cape Verde) <t> Nearby Cidade Velha was the first European colonial town in the tropics. <d>
 Yaounde <w> capital of Cameroon <t> Founded as a German military post in 1889. <d>
 Yaounde <w> capital of Cameroon <t> Its Reunification Monument marks the joining of the former French and British territories in 1961. <d>
@@ -321,10 +321,10 @@ Brazzaville <w> capital of the Republic of the Congo <t> Faces another capital a
 Brazzaville <w> capital of the Republic of the Congo <t> Capital of Free France in 1940–43; de Gaulle's conference here in 1944 began the road to decolonisation. <d>
 Yamoussoukro <w> capital of Côte d'Ivoire (Ivory Coast) [economic capital: Abidjan] <t> Birthplace of President Houphouët-Boigny. <d>
 Yamoussoukro <w> capital of Côte d'Ivoire (Ivory Coast) [economic capital: Abidjan] <t> Its Basilica of Our Lady of Peace, modelled on St Peter's, is one of the largest churches in the world. <d>
-Yamoussoukro <w> capital of Côte d'Ivoire (Ivory Coast) [economic capital: Abidjan] <t> Crocodiles living in the lake around the presidential palace are fed in public. <d>
+Yamoussoukro <w> capital of Côte d'Ivoire (Ivory Coast) [economic capital: Abidjan] <t> Sacred crocodiles in the lake by the presidential palace were fed in public for decades, until their keeper was killed by one of them in 2012. <d>
 Djibouti <w> capital of Djibouti <t> Hosts Camp Lemonnier, the only permanent US military base in Africa. <d>
 Djibouti <w> capital of Djibouti <t> China opened its first overseas military base here in 2017. <d>
-Djibouti <w> capital of Djibouti <t> A few hours' drive away lies Lake Assal, the lowest point in Africa and saltier than the Dead Sea. <d>
+Djibouti <w> capital of Djibouti <t> About 100 km away lies Lake Assal, the lowest point in Africa, whose water is about ten times saltier than the sea. <d>
 Cairo <w> capital of Egypt <t> The largest city in the Arab world. <d>
 Cairo <w> capital of Egypt <t> Its Al-Azhar University, founded in the 970s, is one of the oldest in the world. <d>
 Cairo <w> capital of Egypt <t> The Giza pyramids stand at its western edge, next to a vast new museum of antiquities that opened in 2025. <d>
@@ -340,7 +340,7 @@ Addis Ababa <w> capital of Ethiopia <t> Founded in 1886 by Emperor Menelik II an
 Addis Ababa <w> capital of Ethiopia <t> Seat of the African Union. <d>
 Addis Ababa <w> capital of Ethiopia <t> Its National Museum keeps the 3.2-million-year-old fossil skeleton 'Lucy'. <d>
 Libreville <w> capital of Gabon <t> Founded in 1849 by Africans freed from an intercepted slave ship. <d>
-Libreville <w> capital of Gabon <t> Lies just north of the Equator on the Komo estuary. <d>
+Libreville <w> capital of Gabon <t> One family ruled the country from here for 56 years, father and son, until a military coup in 2023. <d>
 Banjul <w> capital of the Gambia <t> Called Bathurst until 1973. <d>
 Banjul <w> capital of the Gambia <t> Sits on St Mary's Island at the mouth of the river that gives the country its name. <d>
 Banjul <w> capital of the Gambia <t> Its 35 m Arch 22 commemorates the coup of 22 July 1994. <d>
@@ -366,9 +366,9 @@ Antananarivo <w> capital of Madagascar <t> Its Rova royal palace crowns the high
 Lilongwe <w> capital of Malawi <t> Replaced Zomba as capital in 1975 and was built with South African funding. <d>
 Lilongwe <w> capital of Malawi <t> Its first president, Hastings Banda, who moved the capital here and ruled for 30 years, lies in a marble mausoleum in the city. <d>
 Bamako <w> capital of Mali <t> Its name is said to mean 'crocodile river', and crocodiles are its emblem. <d>
-Bamako <w> capital of Mali <t> The French made it the colonial capital of French Sudan in 1908. <d>
+Bamako <w> capital of Mali <t> The French made it the capital of their Upper Senegal and Niger colony in 1908, when it was still a small riverside town. <d>
 Nouakchott <w> capital of Mauritania <t> Built from a small village around 1958, ahead of independence. <d>
-Nouakchott <w> capital of Mauritania <t> Squeezed between advancing Sahara dunes and the Atlantic. <d>
+Nouakchott <w> capital of Mauritania <t> Capital of the country that in 1981 became the last in the world to abolish slavery. <d>
 Port Louis <w> capital of Mauritius <t> Its post office issued the 1847 'Post Office' stamps, among the rarest in the world. <d>
 Port Louis <w> capital of Mauritius <t> Aapravasi Ghat, where indentured labourers from India landed, is UNESCO-listed. <d>
 Port Louis <w> capital of Mauritius <t> Its Champ de Mars, opened in 1812, is the oldest horse-racing track in the Southern Hemisphere. <d>
@@ -387,7 +387,7 @@ Abuja <w> capital of Nigeria <t> Aso Rock, a 400 m granite monolith, towers over
 Abuja <w> capital of Nigeria <t> Zuma Rock, a giant monolith on the road into the city, appears on a banknote. <d>
 Kigali <w> capital of Rwanda <t> Considered one of the cleanest cities in Africa, helped by Umuganda, a monthly morning of community work. <d>
 Kigali <w> capital of Rwanda <t> Its genocide memorial holds the remains of over 250,000 victims. <d>
-Sao Tome <w> capital of São Tomé and Príncipe <t> A small port near the Equator on the larger of two islands in the Gulf of Guinea. <d>
+Sao Tome <w> capital of São Tomé and Príncipe <t> Capital of the island nation where Arthur Eddington photographed the 1919 solar eclipse that confirmed Einstein's general relativity. <d>
 Sao Tome <w> capital of São Tomé and Príncipe <t> Its Fort of São Sebastião from 1575 houses the national museum. <d>
 Dakar <w> capital of Senegal <t> At the westernmost point of mainland Africa. <d>
 Dakar <w> capital of Senegal <t> The famous desert rally from Paris finished here until 2007. <d>
@@ -396,13 +396,13 @@ Victoria <w> capital of the Seychelles <t> Its silver clock tower is a replica o
 Victoria <w> capital of the Seychelles <t> Capital of an island nation where the giant coco de mer, the largest seed in the plant kingdom, grows wild. <d>
 Freetown <w> capital of Sierra Leone <t> Founded in 1792 by freed slaves who came from Nova Scotia. <d>
 Freetown <w> capital of Sierra Leone <t> Its giant Cotton Tree, a landmark for over 200 years, was felled by a storm in 2023. <d>
-Freetown <w> capital of Sierra Leone <t> Its natural harbour is among the largest in the world. <d>
+Freetown <w> capital of Sierra Leone <t> Its harbour is often called one of the largest natural harbours in the world, and the Royal Navy based its anti-slavery squadron here. <d>
 Mogadishu <w> capital of Somalia <t> The traveller Ibn Battuta described the lavish hospitality of its sultan when he visited this trading city in 1331. <d>
 Mogadishu <w> capital of Somalia <t> Its 1993 battle inspired the film 'Black Hawk Down'. <d>
 Pretoria <w> South Africa (executive capital) <t> Nelson Mandela was inaugurated at its Union Buildings in 1994. <d>
 Pretoria <w> South Africa (executive capital) <t> Thousands of jacaranda trees turn its streets purple every spring. <d>
 Pretoria <w> South Africa (executive capital) <t> The granite Voortrekker Monument on a hill outside it commemorates the Great Trek of the 1830s. <d>
-Cape Town <w> South Africa (legislative capital) <t> Lies below flat-topped Table Mountain. <d>
+Cape Town <w> South Africa (legislative capital) <t> Christiaan Barnard performed the world's first human heart transplant at its Groote Schuur Hospital in 1967. <d>
 Cape Town <w> South Africa (legislative capital) <t> Robben Island, where Nelson Mandela was imprisoned for 18 years, is in its bay. <d>
 Cape Town <w> South Africa (legislative capital) <t> In 2018 it came close to 'Day Zero', when its taps would have been turned off in a drought. <d>
 Bloemfontein <w> South Africa (judicial capital) <t> J. R. R. Tolkien was born here in 1892. <d>
@@ -413,14 +413,14 @@ Juba <w> capital of South Sudan <t> Its mausoleum honours rebel leader John Gara
 Khartoum <w> capital of Sudan <t> Lies where the Blue Nile and the White Nile meet. <d>
 Khartoum <w> capital of Sudan <t> General Gordon was killed here in 1885 when Mahdist forces took the city. <d>
 Khartoum <w> capital of Sudan <t> Its 1967 Arab League summit issued the 'three no's' on Israel: no peace, no recognition, no negotiation. <d>
-Dodoma <w> capital of Tanzania [largest city and former capital: Dar es Salaam] <t> Chosen as capital in 1973 for its central location, but the government only completed its move here around 2019. <d>
+Dodoma <w> capital of Tanzania [largest city and former capital: Dar es Salaam] <t> Chosen as capital in 1973 for its central location, but the president and the ministries only moved here from the coast between 2016 and 2019. <d>
 Dodoma <w> capital of Tanzania [largest city and former capital: Dar es Salaam] <t> The centre of one of the few wine-growing regions of East Africa. <d>
 Lome <w> capital of Togo <t> Lies on the coast right at the border with Ghana. <d>
 Lome <w> capital of Togo <t> Its Akodessewa fetish market is one of the largest voodoo markets in the world. <d>
 Lome <w> capital of Togo <t> Gave its name to the 1975 trade convention between Europe and African, Caribbean and Pacific states. <d>
 Tunis <w> capital of Tunisia <t> The ruins of ancient Carthage lie in its suburbs. <d>
 Tunis <w> capital of Tunisia <t> Its Bardo Museum holds one of the largest collections of Roman mosaics in the world. <d>
-Tunis <w> capital of Tunisia <t> The blue-and-white clifftop village of Sidi Bou Said lies on its outskirts. <d>
+Tunis <w> capital of Tunisia <t> In January 2011 protests here forced the president to flee after 23 years in power, setting off the Arab Spring. <d>
 Kampala <w> capital of Uganda <t> Originally built on seven hills near Lake Victoria. <d>
 Kampala <w> capital of Uganda <t> The Kasubi Tombs of its traditional kings, the kabakas, are UNESCO-listed. <d>
 Kampala <w> capital of Uganda <t> Millions of pilgrims gather at Namugongo on its outskirts every 3 June to honour Christians martyred there in 1886. <d>
@@ -454,7 +454,7 @@ Santo Domingo <w> capital of the Dominican Republic <t> Founded in 1496, the old
 Santo Domingo <w> capital of the Dominican Republic <t> Its cathedral is the oldest in the Americas. <d>
 Santo Domingo <w> capital of the Dominican Republic <t> Dictator Rafael Trujillo renamed it after himself; it bore his name from 1936 to 1961. <d>
 San Salvador <w> capital of El Salvador <t> Archbishop Óscar Romero was shot while saying Mass here in 1980. <d>
-San Salvador <w> capital of El Salvador <t> In 2021 the government here made Bitcoin legal tender, the first in the world to do so. <d>
+San Salvador <w> capital of El Salvador <t> In 2021 the government here made Bitcoin legal tender, the first in the world to do so; in 2025 accepting it became voluntary. <d>
 St. George's <w> capital of Grenada <t> Its horseshoe-shaped harbour, the Carenage, is ringed by pastel buildings. <d>
 St. George's <w> capital of Grenada <t> An underwater sculpture park lies in the sea just off its coast. <d>
 St. George's <w> capital of Grenada <t> US troops invaded the island in 1983, days after the prime minister was killed by coup leaders at a fort here. <d>
@@ -482,11 +482,11 @@ Castries <w> capital of Saint Lucia <t> Birthplace of two Nobel laureates, the p
 Castries <w> capital of Saint Lucia <t> Rebuilt after a great fire in 1948. <d>
 Kingstown <w> capital of Saint Vincent and the Grenadines <t> Its botanical garden, founded in 1765, is the oldest in the Western Hemisphere. <d>
 Kingstown <w> capital of Saint Vincent and the Grenadines <t> A breadfruit tree descended from Captain Bligh's 1793 cargo still grows in its botanical garden. <d>
-Port of Spain <w> capital of Trinidad and Tobago <t> Hosts one of the largest Carnivals in the world. <d>
+Port of Spain <w> capital of Trinidad and Tobago <t> Its Carnival gave the world calypso and soca music. <d>
 Port of Spain <w> capital of Trinidad and Tobago <t> The steelpan, made from oil drums, was invented in its neighbourhoods in the 1930s–40s. <d>
 Port of Spain <w> capital of Trinidad and Tobago <t> Traffic circles its Queen's Park Savannah, often called the largest roundabout in the world. <d>
 Washington, D.C. <w> capital of the United States <t> Laid out in the 1790s on land ceded by Maryland and Virginia. <d>
-Washington, D.C. <w> capital of the United States <t> Its residents have no voting member in Congress, and local car plates protest 'Taxation without representation'. <d>
+Washington, D.C. <w> capital of the United States <t> Its residents have no voting member in Congress, and local car plates protest 'End Taxation Without Representation'. <d>
 Washington, D.C. <w> capital of the United States <t> British troops burned its Capitol and the President's House in 1814. <d>
 
 # ===== South America =====
@@ -506,13 +506,13 @@ Santiago <w> capital of Chile <t> Its Gran Torre Costanera is the tallest buildi
 Santiago <w> capital of Chile <t> Its La Moneda palace was bombed during the 1973 coup in which President Salvador Allende died. <d>
 Bogota <w> capital of Colombia <t> Its Gold Museum has the largest collection of pre-Hispanic gold in the world. <d>
 Bogota <w> capital of Colombia <t> Every Sunday its Ciclovía closes more than 100 km of roads to cars. <d>
-Bogota <w> capital of Colombia <t> At about 2,640 m on an Andean plateau, no larger city in the world lies so high. <d>
+Bogota <w> capital of Colombia <t> Its international airport is named El Dorado, after the legend of a Muisca chief who covered himself in gold dust and dived into a sacred lake nearby. <d>
 Quito <w> capital of Ecuador <t> The capital closest to the Equator, about 25 km south of it. <d>
 Quito <w> capital of Ecuador <t> Its historic centre was among the first UNESCO World Heritage Sites, in 1978. <d>
 Quito <w> capital of Ecuador <t> A winged Virgin made of about 7,000 aluminium pieces stands on its El Panecillo hill. <d>
 Georgetown <w> capital of Guyana <t> Lies below high-tide level behind a Dutch-built sea wall. <d>
 Georgetown <w> capital of Guyana <t> Its Anglican cathedral is one of the tallest wooden buildings in the world. <d>
-Georgetown <w> capital of Guyana <t> The cast-iron clock tower of its Stabroek Market is a city landmark. <d>
+Georgetown <w> capital of Guyana <t> Capital of the only country in South America whose official language is English. <d>
 Asuncion <w> capital of Paraguay <t> Founded in 1537, it is called the 'Mother of Cities' because expeditions from it founded others, including the second founding of Buenos Aires. <d>
 Lima <w> capital of Peru <t> Founded by Francisco Pizarro in 1535 as the 'City of Kings'. <d>
 Lima <w> capital of Peru <t> One of the driest capitals, where it almost never rains although the sky is often grey. <d>
