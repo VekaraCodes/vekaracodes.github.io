@@ -1,473 +1,434 @@
-# World geography (English) for LexiconTriTrainer
-# Part 1: capitals. Word = capital, translation = 'capital of' + country, definition = a fact naming neither city nor country.
-# Part 2: places (mountains, rivers, lakes, deserts, islands, landmarks). Translation = a description true of only that place,
-#   definition = an anecdote or hint that does not name the place.
-# Root = country, so that ROOT MODE groups each country's capital and places together.
-# 193 UN member states + Vatican City, Palestine, Kosovo and Taiwan. Status as of December 2026.
-# Spanish and Portuguese accents are dropped in answers (Bogota, Huascaran); letters such as å, ä, ö, ø are kept.
+# World places (English) for LexiconTriTrainer: mountains, rivers, lakes, deserts, islands, natural wonders and historical sites.
+# Word = place, translation = a direct description true of only that place, definition = a quiz hint that does not name it.
+# Either the translation or the definition alone should be enough to find the answer.
+# Root = country, so that ROOT MODE groups the places of each country together. Places shared by several countries
+#   (e.g. Everest, the Danube, the Sahara) have no root and are listed at the end of each continent.
+# Status as of December 2026. The capitals are in a separate file.
+# Spanish and Portuguese accents are dropped in answers (Huascaran, Iguazu); letters such as å, ä, ö, ø, š are kept.
 # Generic parts in (parentheses) are optional when answering: '(Mount) Everest' accepts 'Everest' or 'Mount Everest'.
-# Countries with several capitals have one line per capital, with the role shown in (parentheses).
 # Extra notes in [square brackets] are revealed after answering.
 
-# ===== Capitals: Europe =====
-Tirana <w> capital of Albania <t> Founded in 1614 by an Ottoman general; a mayor who later became prime minister had its grey communist-era blocks painted in bright colours, and its Pyramid was built as a museum to dictator Enver Hoxha. <d> Albania <r>
-Andorra la Vella <w> capital of Andorra <t> At about 1,020 m, the highest capital city in Europe, seat of a Pyrenean co-principality whose two heads of state are the French president and a Catalan bishop. <d> Andorra <r>
-Vienna <w> capital of Austria <t> Its 1814–15 congress redrew the map of Europe after Napoleon; Freud developed psychoanalysis here, and its Spanish Riding School still trains Lipizzaner horses. <d> Austria <r>
-Minsk <w> capital of Belarus <t> Almost entirely rebuilt after the Second World War; Lee Harvey Oswald lived here in 1960–62 working in a radio factory, and it hosts the executive committee of the Commonwealth of Independent States. <d> Belarus <r>
-Brussels <w> capital of Belgium <t> Home of the Atomium, built for the 1958 World's Fair, and the tiny Manneken Pis statue; NATO and the European Commission have their headquarters here. <d> Belgium <r>
-Sarajevo <w> capital of Bosnia and Herzegovina <t> Archduke Franz Ferdinand was assassinated here in 1914; it hosted the 1984 Winter Olympics and endured the longest siege of a capital in modern warfare, 1992–96. <d> Bosnia and Herzegovina <r>
-Sofia <w> capital of Bulgaria <t> Lies at the foot of Mount Vitosha; its golden-domed Alexander Nevsky Cathedral honours Russian soldiers who died in the 1877–78 war that ended Ottoman rule. <d> Bulgaria <r>
-Zagreb <w> capital of Croatia <t> Home of the Museum of Broken Relationships and one of the shortest public funiculars in the world; St Mark's Church has two coats of arms laid out in tiles on its roof. <d> Croatia <r>
-Nicosia <w> capital of Cyprus <t> The last divided capital in Europe, split since 1974 by the UN-patrolled Green Line, with Venetian walls still encircling its old town. <d> Cyprus <r>
-Prague <w> capital of Czechia (the Czech Republic) <t> Its 1618 defenestration triggered the Thirty Years' War; its astronomical clock, installed in 1410, is the oldest one still working, and Franz Kafka was born here. <d> Czechia <r>
-Copenhagen <w> capital of Denmark <t> Home of the Little Mermaid statue, the Tivoli Gardens amusement park opened in 1843, and the self-proclaimed free town of Christiania. <d> Denmark <r>
-Tallinn <w> capital of Estonia <t> Its medieval walled Old Town is UNESCO-listed, its town hall pharmacy has operated since at least 1422, and the software for Skype was developed here. <d> Estonia <r>
-Helsinki <w> capital of Finland <t> Made capital by Tsar Alexander I in 1812, replacing Turku; it hosted the 1952 Summer Olympics, and a statue of Tsar Alexander II stands in its Senate Square. <d> Finland <r>
-Paris <w> capital of France <t> Its iron tower, built for the 1889 World's Fair, was meant to be temporary; the Louvre, the most visited museum in the world, holds the Mona Lisa. <d> France <r>
-Berlin <w> capital of Germany <t> Divided by a wall from 1961 to 1989; John F. Kennedy declared himself one of its citizens in 1963, and its Brandenburg Gate became the symbol of reunification. <d> Germany <r>
-Athens <w> capital of Greece <t> The Parthenon stands on its Acropolis; considered the birthplace of democracy, it hosted the first modern Olympic Games in 1896. <d> Greece <r>
-Budapest <w> capital of Hungary <t> Formed in 1873 by merging three towns on both banks of the Danube; its underground line of 1896 is the oldest in continental Europe. <d> Hungary <r>
-Reykjavik <w> capital of Iceland <t> The northernmost capital of a sovereign state; Reagan and Gorbachev met at its Höfði House in 1986, and it is heated largely by geothermal water. <d> Iceland <r>
-Dublin <w> capital of Ireland <t> Guinness has been brewed at its St James's Gate since 1759; Trinity College keeps the Book of Kells, and the 1916 Easter Rising began at its General Post Office. <d> Ireland <r>
-Rome <w> capital of Italy <t> Legend says it was founded in 753 BC by twins raised by a she-wolf; it completely surrounds another sovereign state, and its Colosseum held about 50,000 spectators. <d> Italy <r>
-Riga <w> capital of Latvia <t> Founded in 1201 by Bishop Albert; the largest city of the Baltic states, where about a third of the centre's buildings are Art Nouveau. <d> Latvia <r>
-Vaduz <w> capital of Liechtenstein <t> A town of about 6,000 people below a hilltop castle that is still the home of the reigning prince of a doubly landlocked Alpine principality. <d> Liechtenstein <r>
-Vilnius <w> capital of Lithuania <t> Its bohemian Užupis district has declared itself a republic with its own constitution, and in 1995 the city put up a bronze bust of Frank Zappa, who had no link to the country. <d> Lithuania <r>
-Luxembourg <w> capital of Luxembourg <t> Built on cliffs above two river valleys, its Bock casemates earned it the name 'Gibraltar of the North'; seat of the Court of Justice of the European Union. <d> Luxembourg <r>
-Valletta <w> capital of Malta <t> Built by the Knights of St John after the Great Siege of 1565; its co-cathedral holds Caravaggio's largest painting, the Beheading of St John the Baptist. <d> Malta <r>
-Chisinau <w> capital of Moldova <t> Scene of an infamous pogrom in 1903 that shocked the world; the vast underground wine cellars of Cricova and Mileștii Mici lie on its outskirts. <d> Moldova <r>
-Monaco <w> capital of Monaco <t> A city-state whose streets host a Formula One Grand Prix every year; film star Grace Kelly married its ruling prince in 1956, and its Monte Carlo casino opened in 1863. <d> Monaco <r>
-Podgorica <w> capital of Montenegro [old royal capital: Cetinje] <t> Called Titograd from 1946 to 1992, it lies where the Ribnica flows into the Morača. <d> Montenegro <r>
-Amsterdam <w> capital of the Netherlands [seat of government: The Hague] <t> A city of canals built on wooden piles; Anne Frank hid in a canal house on its Prinsengracht, and the Rijksmuseum displays Rembrandt's Night Watch. <d> Netherlands <r>
-Skopje <w> capital of North Macedonia <t> Birthplace of Mother Teresa in 1910; largely rebuilt after a 1963 earthquake, then filled with giant statues and neoclassical facades by a controversial 2010s government project. <d> North Macedonia <r>
-Oslo <w> capital of Norway <t> The only city outside Stockholm where a Nobel Prize, the Peace Prize, is awarded; called Christiania until 1925, it is home to the Holmenkollen ski jump. <d> Norway <r>
-Warsaw <w> capital of Poland <t> Its Old Town was rebuilt from ruins after 1945 with the help of 18th-century paintings; birthplace of Marie Curie, and Chopin's heart rests in its Holy Cross Church. <d> Poland <r>
-Lisbon <w> capital of Portugal <t> Largely destroyed by the 1755 All Saints' Day earthquake and tsunami; the westernmost capital of mainland Europe, known for yellow trams climbing its hills. <d> Portugal <r>
-Bucharest <w> capital of Romania <t> Its Palace of the Parliament, built under Ceaușescu, is the heaviest building in the world and one of the largest; once nicknamed 'Little Paris'. <d> Romania <r>
-Moscow <w> capital of Russia <t> Burned in 1812 soon after Napoleon entered it; St Basil's Cathedral stands on its Red Square beside the Kremlin, and its metro stations are famed as 'underground palaces'. <d> Russia <r>
-San Marino <w> capital of San Marino <t> A walled town on the cliffs of Monte Titano, capital of the oldest surviving republic in the world, traditionally founded in 301. <d> San Marino <r>
-Belgrade <w> capital of Serbia <t> Stands where the Sava meets the Danube, guarded by the Kalemegdan fortress; Nikola Tesla's ashes are kept here in a gilded sphere. <d> Serbia <r>
-Bratislava <w> capital of Slovakia <t> The only capital that borders two other countries; Hungarian kings were crowned here from 1563 to 1830, and a 'UFO' restaurant tops one of its Danube bridges. <d> Slovakia <r>
-Ljubljana <w> capital of Slovenia <t> Its symbol is a dragon, which also guards the Dragon Bridge; architect Jože Plečnik shaped its centre, including the Triple Bridge, and it was European Green Capital in 2016. <d> Slovenia <r>
-Madrid <w> capital of Spain <t> Philip II moved the royal court here in 1561; its Puerta del Sol marks kilometre zero of the national road network, and the Prado holds Velázquez's Las Meninas. <d> Spain <r>
-Stockholm <w> capital of Sweden <t> Built on 14 islands; the warship Vasa sank here on its maiden voyage in 1628, and a 1973 bank hostage drama gave the city's name to a psychological syndrome. <d> Sweden <r>
-Bern <w> capital of Switzerland [officially the "federal city"; no de jure capital] <t> Einstein worked out special relativity in 1905 while a clerk at its patent office; live bears, its heraldic animal, are kept in a park by the river Aare. <d> Switzerland <r>
-Kyiv <w> capital of Ukraine <t> Called the 'mother of Rus' cities'; its Pechersk Lavra monastery has caves holding mummified monks, and its Maidan square was the centre of the 2013–14 protests. <d> Ukraine <r>
-London <w> capital of the United Kingdom <t> Rebuilt after the Great Fire of 1666; its underground railway, opened in 1863, was the first in the world, and the prime meridian runs through its Greenwich district. <d> United Kingdom <r>
-
-# ===== Capitals: Asia =====
-Kabul <w> capital of Afghanistan <t> Babur, founder of the Mughal Empire, chose to be buried in a terraced garden here; the city lies at about 1,800 m in a valley of the Hindu Kush. <d> Afghanistan <r>
-Yerevan <w> capital of Armenia <t> Founded as the fortress of Erebuni in 782 BC, making it older than Rome; built largely of pink volcanic tuff, with Mount Ararat looming across the border. <d> Armenia <r>
-Baku <w> capital of Azerbaijan <t> The lowest-lying capital in the world, about 28 m below sea level on the Caspian; its three Flame Towers light up at night, and it hosted Eurovision in 2012. <d> Azerbaijan <r>
-Manama <w> capital of Bahrain <t> Its World Trade Center has three wind turbines on bridges between twin sail-shaped towers; its Pearl Roundabout monument was demolished after the 2011 protests. <d> Bahrain <r>
-Dhaka <w> capital of Bangladesh <t> Known as the rickshaw capital of the world; its parliament complex, designed by Louis Kahn, is a landmark of modern architecture. <d> Bangladesh <r>
-Thimphu <w> capital of Bhutan <t> One of the few capitals without traffic lights: one was installed but removed after residents complained, and white-gloved police direct traffic instead. <d> Bhutan <r>
-Bandar Seri Begawan <w> capital of Brunei <t> Its Kampong Ayer is a huge village of houses on stilts over the river; the sultan's Istana Nurul Iman is the largest residential palace in the world. <d> Brunei <r>
-Phnom Penh <w> capital of Cambodia <t> Lies where the Tonlé Sap meets the Mekong; the Khmer Rouge emptied it in April 1975, and the Tuol Sleng prison is now a genocide museum. <d> Cambodia <r>
-Beijing <w> capital of China <t> The first city to host both the Summer (2008) and Winter (2022) Olympics; the Forbidden City was the imperial palace for almost 500 years. <d> China <r>
-Tbilisi <w> capital of Georgia <t> Legend says a king founded it after a hunted pheasant fell into a hot spring; its name refers to the warm sulphur springs still used in its domed bathhouses. <d> Georgia <r>
-New Delhi <w> capital of India <t> Designed by Edwin Lutyens and Herbert Baker and inaugurated in 1931, replacing Calcutta as the capital of the British Raj. <d> India <r>
-Jakarta <w> capital of Indonesia [Nusantara: planned future capital] <t> Called Batavia as the Asian headquarters of the Dutch East India Company; parts of the city sink by several centimetres a year. <d> Indonesia <r>
-Tehran <w> capital of Iran <t> Churchill, Roosevelt and Stalin first met here in 1943; 52 Americans were held hostage at its US embassy for 444 days in 1979–81. <d> Iran <r>
-Baghdad <w> capital of Iraq <t> Founded in 762 as a round city by the Abbasid caliph al-Mansur; its House of Wisdom was a great centre of learning, and many Thousand and One Nights tales are set here. <d> Iraq <r>
-Jerusalem <w> capital of Israel [status disputed internationally; most embassies are in Tel Aviv] <t> Holy to Judaism, Christianity and Islam; seat of the Knesset and of Yad Vashem, the world Holocaust remembrance centre. <d> Israel <r>
-Tokyo <w> capital of Japan <t> Called Edo until 1868, when the emperor moved here from Kyoto; its Shibuya scramble crossing is one of the busiest in the world, and it hosted the Olympics in 1964 and 2021. <d> Japan <r>
-Amman <w> capital of Jordan <t> Known in antiquity as Philadelphia; originally built on seven hills, with a Roman theatre for 6,000 spectators in its centre. <d> Jordan <r>
-Astana <w> capital of Kazakhstan [named Nur-Sultan 2019–2022] <t> Replaced Almaty as capital in 1997; its name simply means 'capital', and its Bayterek tower holds a golden sphere with the first president's handprint. <d> Kazakhstan <r>
-Kuwait City <w> capital of Kuwait <t> Three blue-studded water towers on its Gulf shore are the national symbol; Iraqi forces occupied the city in 1990–91. <d> Kuwait <r>
-Bishkek <w> capital of Kyrgyzstan <t> Called Frunze from 1926 to 1991, after the Red Army commander born there; its name is said to come from a paddle used to churn fermented mare's milk. <d> Kyrgyzstan <r>
-Vientiane <w> capital of Laos <t> On the Mekong facing Thailand; its Patuxai arch was built with American cement meant for an airport, earning it the nickname 'vertical runway'. <d> Laos <r>
-Beirut <w> capital of Lebanon <t> Once called 'the Paris of the Middle East'; a huge ammonium nitrate explosion devastated its port on 4 August 2020. <d> Lebanon <r>
-Kuala Lumpur <w> capital of Malaysia [administrative centre: Putrajaya] <t> Founded around 1857 as a tin-mining settlement; its Petronas Twin Towers were the tallest buildings in the world from 1998 to 2004. <d> Malaysia <r>
-Male <w> capital of the Maldives <t> One of the most densely populated cities on Earth, packed onto an island of about 2 sq km ringed by sea walls; capital of the lowest-lying country in the world. <d> Maldives <r>
-Ulaanbaatar <w> capital of Mongolia <t> The coldest capital city in the world; about half its residents live in districts of traditional felt tents (gers), and a giant seated Genghis Khan guards its government palace. <d> Mongolia <r>
-Naypyidaw <w> capital of Myanmar (Burma) <t> Built in secret and unveiled in 2005–06; it covers several times the area of London, yet its 20-lane highway is almost empty. <d> Myanmar <r>
-Kathmandu <w> capital of Nepal <t> Its valley has seven UNESCO monument zones; a young girl chosen as the Kumari is worshipped here as a living goddess, and its Freak Street was the end of the hippie trail. <d> Nepal <r>
-Pyongyang <w> capital of North Korea <t> Its 105-floor pyramid-shaped Ryugyong Hotel, begun in 1987, has never opened; giant bronze statues of its leaders stand on Mansu Hill. <d> North Korea <r>
-Muscat <w> capital of Oman <t> Its old harbour is guarded by the 16th-century Portuguese forts Jalali and Mirani; the Sultan Qaboos Grand Mosque has one of the largest hand-woven carpets in the world. <d> Oman <r>
-Islamabad <w> capital of Pakistan <t> A planned city built in the 1960s by Greek planner Constantinos Doxiadis next to its older twin, Rawalpindi; its Faisal Mosque is shaped like a desert tent. <d> Pakistan <r>
-Manila <w> capital of the Philippines <t> The most densely populated city in the world; its walled Intramuros district was the seat of Spanish colonial power for over 300 years. <d> Philippines <r>
-Doha <w> capital of Qatar <t> Its Museum of Islamic Art was designed by I. M. Pei, and the Al Jazeera network has its headquarters here. <d> Qatar <r>
-Riyadh <w> capital of Saudi Arabia <t> Ibn Saud seized its Masmak fort in a night raid in 1902; its Kingdom Centre tower has a bridge spanning a huge opening near the top. <d> Saudi Arabia <r>
-Singapore <w> capital of Singapore <t> A city-state founded as a British trading post by Stamford Raffles in 1819; the sale of chewing gum has been banned since 1992. <d> Singapore <r>
-Seoul <w> capital of South Korea <t> Hosted the 1988 Summer Olympics; it lies only about 50 km from the Demilitarized Zone, and its Gangnam district was made famous by a 2012 hit song. <d> South Korea <r>
-Sri Jayawardenepura Kotte <w> Sri Lanka (legislative capital) <t> A suburb of the commercial capital that was a royal capital in the 15th century; its parliament stands on an island in Diyawanna Lake. <d> Sri Lanka <r>
-Colombo <w> Sri Lanka (executive and commercial capital) <t> The largest city and main port; its 350 m Lotus Tower, the tallest structure in South Asia, overlooks the seafront Galle Face Green. <d> Sri Lanka <r>
-Damascus <w> capital of Syria <t> Often called the oldest continuously inhabited capital in the world; home of the Umayyad Mosque and of the 'Street called Straight', where the Apostle Paul was sent after his conversion. <d> Syria <r>
-Dushanbe <w> capital of Tajikistan <t> Its name means 'Monday', after a weekly market; its 165 m flagpole was the tallest in the world when it was raised in 2011. <d> Tajikistan <r>
-Bangkok <w> capital of Thailand <t> Its full ceremonial name is the longest place name in the world; home of the Grand Palace and the giant Reclining Buddha of Wat Pho. <d> Thailand <r>
-Dili <w> capital of Timor-Leste (East Timor) <t> A 27 m statue of Christ, Cristo Rei, stands on a headland nearby; capital of the first new sovereign state of the 21st century. <d> Timor-Leste <r>
-Ankara <w> capital of Türkiye (Turkey) <t> Chosen as capital by Atatürk in 1923 instead of Istanbul, and site of his mausoleum Anıtkabir; Angora goats, cats and rabbits are named after its old name. <d> Türkiye <r>
-Ashgabat <w> capital of Turkmenistan <t> Holds the Guinness record for the highest density of white marble buildings; it was almost completely destroyed by an earthquake in 1948. <d> Turkmenistan <r>
-Abu Dhabi <w> capital of the United Arab Emirates <t> Its Sheikh Zayed Grand Mosque has one of the largest chandeliers in the world, a branch of the Louvre opened here in 2017, and its emirate holds most of the federation's oil. <d> United Arab Emirates <r>
-Tashkent <w> capital of Uzbekistan <t> Rebuilt after a 1966 earthquake; its ornate metro, opened in 1977, was the first in Central Asia, and photographing it was banned until 2018. <d> Uzbekistan <r>
-Hanoi <w> capital of Vietnam <t> Ho Chi Minh's embalmed body lies in a mausoleum here; trains squeeze between houses on its 'train street', and the Turtle Tower stands in Hoan Kiem Lake. <d> Vietnam <r>
-Sanaa <w> capital of Yemen [recognised government based in Aden] <t> At about 2,250 m, its old city of multi-storey rammed-earth tower houses with white gypsum friezes has been inhabited for over 2,500 years. <d> Yemen <r>
-
-# ===== Capitals: Africa =====
-Algiers <w> capital of Algeria <t> Called 'the White' for its whitewashed buildings rising from the bay; its UNESCO-listed Casbah was the setting of a celebrated 1966 film about the independence war. <d> Algeria <r>
-Luanda <w> capital of Angola <t> Founded by the Portuguese in 1576; in the 2010s it was repeatedly ranked the most expensive city in the world for expatriates. <d> Angola <r>
-Porto-Novo <w> capital of Benin [seat of government: Cotonou] <t> The official capital, on a lagoon near the Nigerian border, while the government sits in a larger rival city; once the seat of the kingdom of Hogbonou. <d> Benin <r>
-Gaborone <w> capital of Botswana <t> Built almost from scratch around independence in 1966; the setting of the novels of 'The No. 1 Ladies' Detective Agency'. <d> Botswana <r>
-Ouagadougou <w> capital of Burkina Faso <t> Hosts FESPACO, the largest film festival in Africa, every two years; a monument to film-makers stands in one of its squares. <d> Burkina Faso <r>
-Gitega <w> capital of Burundi [economic capital: Bujumbura] <t> Became the political capital in 2019; a former royal capital with the national museum, and the royal drum sanctuary of Gishora lies nearby. <d> Burundi <r>
-Praia <w> capital of Cabo Verde (Cape Verde) <t> Its old centre sits on a flat-topped plateau known simply as the Plateau; nearby Cidade Velha was the first European colonial town in the tropics. <d> Cabo Verde <r>
-Yaounde <w> capital of Cameroon <t> Founded as a German military post in 1889 and built on seven hills; its Reunification Monument marks the joining of the former French and British territories. <d> Cameroon <r>
-Bangui <w> capital of the Central African Republic <t> A riverside city facing the DR Congo; Pope Francis opened the first Holy Door of the 2015 Jubilee Year in its cathedral, before doing so in Rome. <d> Central African Republic <r>
-N'Djamena <w> capital of Chad <t> Called Fort-Lamy until 1973; it lies where the Chari meets the Logone, right on the border with Cameroon. <d> Chad <r>
-Moroni <w> capital of the Comoros <t> Lies at the foot of Mount Karthala, one of the largest active volcanoes in the world; its Old Friday Mosque dates from 1427. <d> Comoros <r>
-Kinshasa <w> capital of the Democratic Republic of the Congo (DR Congo) <t> Called Léopoldville until 1966; it hosted the 1974 'Rumble in the Jungle' between Ali and Foreman and is the largest French-speaking city in the world. <d> Democratic Republic of the Congo <r>
-Brazzaville <w> capital of the Republic of the Congo <t> Faces another capital across the river, the closest pair of capitals apart from Rome and Vatican City; it was the capital of Free France in 1940–43. <d> Republic of the Congo <r>
-Yamoussoukro <w> capital of Côte d'Ivoire (Ivory Coast) [economic capital: Abidjan] <t> Birthplace of President Houphouët-Boigny, who built here the Basilica of Our Lady of Peace, modelled on St Peter's and one of the largest churches in the world. <d> Côte d'Ivoire <r>
-Djibouti <w> capital of Djibouti <t> Hosts Camp Lemonnier, the only permanent US military base in Africa, and China's first overseas military base, opened in 2017. <d> Djibouti <r>
-Cairo <w> capital of Egypt <t> The largest city in the Arab world; its Al-Azhar University dates from the 970s, and the Giza pyramids stand at its western edge. <d> Egypt <r>
-Ciudad de la Paz <w> capital of Equatorial Guinea [capital was Malabo until January 2026] <t> A planned city carved out of the mainland rainforest, formerly called Oyala, declared the national capital in January 2026 while still under construction. <d> Equatorial Guinea <r>
-Asmara <w> capital of Eritrea <t> Its Italian-era modernist architecture, including a service station shaped like an aeroplane, became a UNESCO World Heritage Site in 2017. <d> Eritrea <r>
-Mbabane <w> Eswatini (Swaziland; administrative capital) <t> Grew from a British administrative post set up in 1902; nearby Sibebe is one of the largest exposed granite domes in the world. <d> Eswatini <r>
-Lobamba <w> Eswatini (Swaziland; legislative and royal capital) <t> Home of Parliament and the queen mother's royal village, where tens of thousands of young women perform the annual Umhlanga reed dance. <d> Eswatini <r>
-Addis Ababa <w> capital of Ethiopia <t> Founded in 1886 by Menelik II and Empress Taytu; seat of the African Union, and its National Museum keeps the fossil skeleton 'Lucy'. <d> Ethiopia <r>
-Libreville <w> capital of Gabon <t> Founded in 1849 by Africans freed from an intercepted slave ship, on the Komo estuary just north of the Equator. <d> Gabon <r>
-Banjul <w> capital of the Gambia <t> Called Bathurst until 1973; it sits on St Mary's Island at the mouth of the river that gives the country its name. <d> Gambia <r>
-Accra <w> capital of Ghana <t> W. E. B. Du Bois spent his last years and is buried here; Kwame Nkrumah's mausoleum stands where he proclaimed independence in 1957. <d> Ghana <r>
-Conakry <w> capital of Guinea <t> Founded on Tombo Island, now joined to the Kaloum peninsula; the forested Îles de Los lie just offshore. <d> Guinea <r>
-Bissau <w> capital of Guinea-Bissau <t> The 1959 massacre of striking dockworkers at its Pidjiguiti quay sparked the independence war led by Amílcar Cabral. <d> Guinea-Bissau <r>
-Nairobi <w> capital of Kenya <t> Its name comes from a Maasai phrase for 'cool water'; lions and rhinos roam a national park inside the city limits, with skyscrapers in view. <d> Kenya <r>
-Maseru <w> capital of Lesotho <t> Lies on the Caledon River, right on the border of the country that entirely surrounds this one; its craft centre is shaped like a conical Basotho hat. <d> Lesotho <r>
-Monrovia <w> capital of Liberia <t> Founded in 1822 by freed African Americans sent by the American Colonization Society; the only capital outside the US named after an American president. <d> Liberia <r>
-Tripoli <w> capital of Libya <t> Founded by the Phoenicians as Oea; its Red Castle overlooks the harbour, and a port city in Lebanon shares its name. <d> Libya <r>
-Antananarivo <w> capital of Madagascar <t> Its name means 'city of the thousand' after the soldiers who guarded it; the Rova royal palace crowns the highest of its hills. <d> Madagascar <r>
-Lilongwe <w> capital of Malawi <t> Replaced Zomba as capital in 1975 and was built with South African funding; its Old Town and new City Centre lie several kilometres apart. <d> Malawi <r>
-Bamako <w> capital of Mali <t> Its name is said to mean 'crocodile river'; it lies on the Niger, and its National Museum displays treasures of the region's ancient empires. <d> Mali <r>
-Nouakchott <w> capital of Mauritania <t> Built from a small village around 1958 ahead of independence; it is squeezed between advancing Sahara dunes and the Atlantic. <d> Mauritania <r>
-Port Louis <w> capital of Mauritius <t> Its post office issued the 1847 'Post Office' stamps, among the rarest in the world; Aapravasi Ghat, where indentured labourers from India landed, is UNESCO-listed. <d> Mauritius <r>
-Rabat <w> capital of Morocco <t> Its unfinished 12th-century Hassan Tower was meant to be the largest minaret in the world; Casablanca, not this city, is the country's largest. <d> Morocco <r>
-Maputo <w> capital of Mozambique <t> Called Lourenço Marques until 1976; its prefabricated Iron House is attributed to Gustave Eiffel. <d> Mozambique <r>
-Windhoek <w> capital of Namibia <t> Its German colonial Christuskirche stands at about 1,650 m in the central highlands, and its brewery still follows the 1516 German beer purity law. <d> Namibia <r>
-Niamey <w> capital of Niger <t> Its national museum keeps the remains of the Tree of Ténéré, once the most isolated tree on Earth, knocked down by a truck driver in 1973. <d> Niger <r>
-Abuja <w> capital of Nigeria <t> Purpose-built in the 1980s in the centre of the country, it replaced Lagos as capital in 1991; Aso Rock, a 400 m granite monolith, towers over it. <d> Nigeria <r>
-Kigali <w> capital of Rwanda <t> Considered one of the cleanest cities in Africa, helped by Umuganda, a monthly morning of community work; its genocide memorial holds the remains of over 250,000 victims. <d> Rwanda <r>
-Sao Tome <w> capital of São Tomé and Príncipe <t> A small port near the Equator on the larger of two islands in the Gulf of Guinea; its Fort of São Sebastião from 1575 houses the national museum. <d> São Tomé and Príncipe <r>
-Dakar <w> capital of Senegal <t> At the westernmost point of mainland Africa; famous as the finish of a desert rally from Paris until 2007, with the slave-trade island of Gorée just offshore. <d> Senegal <r>
-Victoria <w> capital of the Seychelles <t> One of the smallest capitals in the world; its silver clock tower is a replica of one in London and is nicknamed 'Little Ben'. <d> Seychelles <r>
-Freetown <w> capital of Sierra Leone <t> Founded in 1792 by freed slaves who came from Nova Scotia; its giant Cotton Tree, a landmark for over 200 years, was felled by a storm in 2023. <d> Sierra Leone <r>
-Mogadishu <w> capital of Somalia <t> A medieval trading city visited by Ibn Battuta in 1331; its 1993 battle inspired the film 'Black Hawk Down'. <d> Somalia <r>
-Pretoria <w> South Africa (executive capital) <t> Nelson Mandela was inaugurated at its Union Buildings in 1994; thousands of jacaranda trees turn its streets purple every spring. <d> South Africa <r>
-Cape Town <w> South Africa (legislative capital) <t> Lies below flat-topped Table Mountain; Robben Island, where Nelson Mandela was imprisoned for 18 years, is in its bay. <d> South Africa <r>
-Bloemfontein <w> South Africa (judicial capital) <t> J. R. R. Tolkien was born here in 1892; seat of the Supreme Court of Appeal, it is known as the City of Roses. <d> South Africa <r>
-Juba <w> capital of South Sudan <t> A city on the White Nile that became the capital of the world's newest country at independence in 2011. <d> South Sudan <r>
-Khartoum <w> capital of Sudan <t> Lies where the Blue Nile and the White Nile meet; General Gordon was killed here in 1885 when Mahdist forces took the city. <d> Sudan <r>
-Dodoma <w> capital of Tanzania [largest city and former capital: Dar es Salaam] <t> Chosen as capital in 1973 for its central location, but the government only completed its move here around 2019; centre of the country's wine growing. <d> Tanzania <r>
-Lome <w> capital of Togo <t> Lies on the coast right at the border with Ghana; its Akodessewa fetish market is one of the largest voodoo markets in the world. <d> Togo <r>
-Tunis <w> capital of Tunisia <t> The ruins of ancient Carthage lie in its suburbs, and its Bardo Museum holds one of the largest collections of Roman mosaics. <d> Tunisia <r>
-Kampala <w> capital of Uganda <t> Originally built on seven hills near Lake Victoria; the Kasubi Tombs of its traditional kings, the kabakas, are UNESCO-listed, and motorbike taxis called boda-bodas fill its streets. <d> Uganda <r>
-Lusaka <w> capital of Zambia <t> Replaced Livingstone as capital in 1935, growing from a small railway siding into one of the largest cities in southern Africa. <d> Zambia <r>
-Harare <w> capital of Zimbabwe <t> Called Salisbury until 1982; its Eastgate Centre is cooled without conventional air conditioning by a design inspired by termite mounds. <d> Zimbabwe <r>
-
-# ===== Capitals: North and Central America, Caribbean =====
-St. John's <w> capital of Antigua and Barbuda <t> Its Anglican cathedral with twin baroque towers has been rebuilt after several earthquakes; the island it lies on claims to have 365 beaches. <d> Antigua and Barbuda <r>
-Nassau <w> capital of the Bahamas <t> In the early 1700s it was the base of a 'Republic of Pirates' including Blackbeard; the Paradise Island resort lies across its harbour. <d> Bahamas <r>
-Bridgetown <w> capital of Barbados <t> George Washington's only trip abroad, in 1751, was here; pop star Rihanna grew up in the city. <d> Barbados <r>
-Belmopan <w> capital of Belize <t> Built in the 1960s about 80 km inland after Hurricane Hattie (1961) devastated the old coastal capital; one of the smallest capitals in the Americas. <d> Belize <r>
-Ottawa <w> capital of Canada <t> Chosen by Queen Victoria in 1857; in winter its Rideau Canal becomes the largest naturally frozen skating rink in the world. <d> Canada <r>
-San Jose <w> capital of Costa Rica <t> In 1884 it became one of the first cities in the world with electric street lighting; capital of a country that abolished its army in 1948. <d> Costa Rica <r>
-Havana <w> capital of Cuba <t> Famous for its 1950s American cars and its seafront Malecón; Hemingway lived for two decades at his Finca Vigía estate on its outskirts. <d> Cuba <r>
-Roseau <w> capital of Dominica <t> In its Botanic Gardens lies a school bus crushed by a baobab tree that Hurricane David toppled in 1979. <d> Dominica <r>
-Santo Domingo <w> capital of the Dominican Republic <t> Founded in 1496, the oldest continuously inhabited European city in the Americas, with the first cathedral of the New World. <d> Dominican Republic <r>
-San Salvador <w> capital of El Salvador <t> Archbishop Óscar Romero was shot while saying Mass here in 1980; the city lies at the foot of an active volcano. <d> El Salvador <r>
-St. George's <w> capital of Grenada <t> Its horseshoe-shaped harbour, the Carenage, is ringed by pastel buildings, and an underwater sculpture park lies offshore. <d> Grenada <r>
-Guatemala City <w> capital of Guatemala <t> Founded in 1776 after earthquakes destroyed the old capital, Antigua; a 2010 sinkhole in the city swallowed a three-storey building. <d> Guatemala <r>
-Port-au-Prince <w> capital of Haiti <t> Devastated by the January 2010 earthquake; its red Iron Market was prefabricated in France in 1891. <d> Haiti <r>
-Tegucigalpa <w> capital of Honduras <t> Its Toncontín airport has one of the most dangerous approaches in the world; it forms a single Central District with its twin city Comayagüela. <d> Honduras <r>
-Kingston <w> capital of Jamaica <t> Home of the Bob Marley Museum; its huge natural harbour is guarded by Port Royal, the pirate town that sank in the 1692 earthquake. <d> Jamaica <r>
-Mexico City <w> capital of Mexico <t> Built on the drained lake bed of the Aztec capital Tenochtitlan, parts of it sink by more than 20 cm a year. <d> Mexico <r>
-Managua <w> capital of Nicaragua <t> Its centre was destroyed by the 1972 earthquake and never fully rebuilt; giant metal 'Trees of Life' sculptures line its avenues. <d> Nicaragua <r>
-Panama City <w> capital of Panama <t> Lies at the Pacific entrance of the interoceanic canal; its original site was sacked and burned by the pirate Henry Morgan in 1671. <d> Panama <r>
-Basseterre <w> capital of Saint Kitts and Nevis <t> One of the oldest towns in the Eastern Caribbean; its roundabout with a Victorian clock, the Circus, was modelled on London's Piccadilly Circus. <d> Saint Kitts and Nevis <r>
-Castries <w> capital of Saint Lucia <t> Rebuilt after a great fire in 1948; birthplace of two Nobel laureates, the poet Derek Walcott and the economist Arthur Lewis. <d> Saint Lucia <r>
-Kingstown <w> capital of Saint Vincent and the Grenadines <t> Its botanical garden, founded in 1765, is the oldest in the Western Hemisphere; a breadfruit tree descended from Captain Bligh's 1793 cargo still grows there. <d> Saint Vincent and the Grenadines <r>
-Port of Spain <w> capital of Trinidad and Tobago <t> Hosts one of the largest Carnivals in the world; the steelpan, made from oil drums, was invented in its neighbourhoods in the 1930s–40s. <d> Trinidad and Tobago <r>
-Washington, D.C. <w> capital of the United States <t> Laid out in the 1790s on land ceded by Maryland and Virginia; its residents have no voting member in Congress, and the Smithsonian museums line its National Mall. <d> United States <r>
-
-# ===== Capitals: South America =====
-Buenos Aires <w> capital of Argentina <t> Its Avenida 9 de Julio is one of the widest avenues in the world; tango was born in its port districts, and its residents are called porteños. <d> Argentina <r>
-Sucre <w> Bolivia (constitutional capital) <t> Independence was declared here in 1825; known as the White City, with thousands of dinosaur footprints on the nearby Cal Orck'o cliff. <d> Bolivia <r>
-La Paz <w> Bolivia (seat of government) <t> At about 3,600 m, the highest seat of government in the world; its cable-car network is the longest urban cable-car system in the world. <d> Bolivia <r>
-Brasilia <w> capital of Brazil <t> Built in 41 months and inaugurated in 1960; Lúcio Costa's plan looks like an aeroplane, and Oscar Niemeyer designed its modernist buildings. <d> Brazil <r>
-Santiago <w> capital of Chile <t> Founded by Pedro de Valdivia in 1541 below the Andes; its Gran Torre Costanera is the tallest building in South America. <d> Chile <r>
-Bogota <w> capital of Colombia <t> At about 2,640 m; its Gold Museum has the largest collection of pre-Hispanic gold in the world, and every Sunday its Ciclovía closes main roads to cars. <d> Colombia <r>
-Quito <w> capital of Ecuador <t> The capital closest to the Equator, about 25 km south of it; its historic centre was among the first UNESCO World Heritage Sites, in 1978. <d> Ecuador <r>
-Georgetown <w> capital of Guyana <t> Lies below high-tide level behind a Dutch-built sea wall; its Anglican cathedral is one of the tallest wooden buildings in the world. <d> Guyana <r>
-Asuncion <w> capital of Paraguay <t> Founded in 1537, it is called the 'Mother of Cities' because expeditions from it founded others, including the second founding of Buenos Aires. <d> Paraguay <r>
-Lima <w> capital of Peru <t> Founded by Francisco Pizarro in 1535 as the 'City of Kings'; one of the driest capitals, where it almost never rains although the sky is often grey. <d> Peru <r>
-Paramaribo <w> capital of Suriname <t> Its Dutch colonial wooden centre is UNESCO-listed, and a large mosque and a synagogue stand side by side on the same street. <d> Suriname <r>
-Montevideo <w> capital of Uruguay <t> Hosted the first FIFA World Cup final in 1930 at the Estadio Centenario, where the home team won. <d> Uruguay <r>
-Caracas <w> capital of Venezuela <t> Birthplace of Simón Bolívar; it lies in a narrow valley below the Ávila mountain, which a cable car climbs. <d> Venezuela <r>
-
-# ===== Capitals: Oceania =====
-Canberra <w> capital of Australia <t> A planned capital designed by the Americans Walter Burley Griffin and Marion Mahony Griffin, chosen as a compromise between Sydney and Melbourne. <d> Australia <r>
-Suva <w> capital of Fiji <t> One of the largest cities of the South Pacific islands and home of the main campus of the University of the South Pacific. <d> Fiji <r>
-South Tarawa <w> capital of Kiribati <t> A chain of low islets on an atoll, including Betio, where US Marines fought one of the bloodiest battles of the Pacific War in 1943. <d> Kiribati <r>
-Majuro <w> capital of the Marshall Islands <t> An atoll capital where a single road runs about 50 km along a narrow ring of islets, often only a few hundred metres wide. <d> Marshall Islands <r>
-Palikir <w> capital of Micronesia <t> A small administrative capital on Pohnpei island, which also has the ancient basalt city ruins of Nan Madol. <d> Micronesia <r>
-Yaren <w> capital of Nauru [no official capital; Yaren is the seat of government] <t> Seat of government of the smallest island nation in the world, an island of about 21 sq km with one ring road and a landscape scarred by phosphate mining. <d> Nauru <r>
-Wellington <w> capital of New Zealand <t> The southernmost capital of a sovereign state, famous for its strong winds; the special effects for 'The Lord of the Rings' were made here. <d> New Zealand <r>
-Ngerulmud <w> capital of Palau <t> One of the least populated capitals in the world, essentially a government complex on Babeldaob island that replaced Koror in 2006. <d> Palau <r>
-Port Moresby <w> capital of Papua New Guinea <t> The Kokoda Track, fought over in 1942, starts in the hills behind it; delegates to the 2018 APEC summit were housed on cruise ships in its harbour. <d> Papua New Guinea <r>
-Apia <w> capital of Samoa <t> Robert Louis Stevenson spent his last years at his Vailima estate here and is buried on Mount Vaea above the town. <d> Samoa <r>
-Honiara <w> capital of the Solomon Islands <t> Grew from an American base of the Second World War Guadalcanal campaign; its airport is the former Henderson Field. <d> Solomon Islands <r>
-Nuku'alofa <w> capital of Tonga <t> Its white wooden Victorian Royal Palace faces the sea; capital of the only Pacific island kingdom never formally colonised. <d> Tonga <r>
-Funafuti <w> capital of Tuvalu <t> Its airstrip doubles as the town's playground and football pitch; the country earns much of its income from the '.tv' internet domain. <d> Tuvalu <r>
-Port Vila <w> capital of Vanuatu <t> Visitors can snorkel to an underwater post office on a reef just offshore; the city was heavily damaged by Cyclone Pam in 2015. <d> Vanuatu <r>
-
-# ===== Capitals: UN observer states and states with limited recognition =====
-Vatican City <w> capital of Vatican City <t> The smallest state in the world, about 0.44 sq km, home of St Peter's Basilica and the Sistine Chapel, whose ceiling Michelangelo painted. <d> Vatican City <r>
-East Jerusalem <w> Palestine (proclaimed capital) <t> Contains the walled Old City with the Dome of the Rock and al-Aqsa Mosque; held by Jordan from 1948 to 1967 and by Israel since. <d> Palestine <r>
-Ramallah <w> Palestine (administrative centre) <t> Yasser Arafat is buried in its Muqata'a presidential compound; the town was founded by Christian Arab families in the 16th century. <d> Palestine <r>
-Pristina <w> capital of Kosovo <t> A boulevard here is named after Bill Clinton and has a large statue of him; the NEWBORN monument was unveiled on independence day in 2008. <d> Kosovo <r>
-Taipei <w> capital of Taiwan <t> Its 101-floor skyscraper was the tallest in the world from 2004 to 2010, steadied by a giant golden tuned mass damper ball. <d> Taiwan <r>
-
 # ===== Places: Europe =====
+Grossglockner <w> highest mountain of Austria <t> At 3,798 m; a scenic high Alpine road built in the 1930s leads to the Pasterze, the country's longest glacier, at its foot. <d> Austria <r>
+Hallstatt <w> lakeside salt-mining village in the Salzkammergut <t> Salt has been mined here for about 7,000 years; a full-size copy of the village was built in China in 2012. <d> Austria <r>
+Schönbrunn <w> Habsburg summer palace in Vienna <t> A six-year-old Mozart played for Empress Maria Theresa here, and its zoo, founded in 1752, is the oldest still operating. <d> Austria <r>
+Melk (Abbey) <w> Baroque Benedictine abbey at the gateway to the Wachau valley <t> Monks have lived here since 1089, and the narrator of Umberto Eco's 'The Name of the Rose' is a novice from this abbey. <d> Austria <r>
+Brest (Fortress) <w> 19th-century fortress on the Belarus–Poland border <t> Its Soviet garrison held out for weeks after the German invasion of June 1941. <d> Belarus <r>
+Waterloo <w> battlefield south of Brussels where Napoleon was finally defeated <t> Its 1815 battle gave English a phrase for a decisive defeat and gave ABBA the song that won Eurovision in 1974. <d> Belgium <r>
+Menin Gate <w> memorial gate in Ypres <t> Engraved with the names of over 54,000 missing Commonwealth soldiers; buglers sound the Last Post beneath it every evening at 8 pm. <d> Belgium <r>
+Stari Most <w> rebuilt Ottoman bridge in Mostar <t> Built in 1566, destroyed by shelling in 1993 and rebuilt in 2004; every summer divers leap from it into the Neretva. <d> Bosnia and Herzegovina <r>
+Musala <w> highest mountain of the Balkan Peninsula <t> At 2,925 m in the Rila range, it is just 7 m higher than Mount Olympus. <d> Bulgaria <r>
+Rila (Monastery) <w> largest Orthodox monastery in Bulgaria <t> Founded by a 10th-century hermit, it kept the country's culture alive under Ottoman rule; its courtyard is ringed by striped arcades. <d> Bulgaria <r>
+Plitvice (Lakes) <w> terraced lakes national park of Croatia <t> Sixteen lakes linked by waterfalls, held back by travertine barriers that are still growing. <d> Croatia <r>
+Dubrovnik <w> walled city known as the 'Pearl of the Adriatic' <t> Its walls, almost 2 km around, played King's Landing in 'Game of Thrones'; it was the independent Republic of Ragusa until 1808. <d> Croatia <r>
+Diocletian's Palace <w> Roman emperor's retirement palace in Split <t> Built around AD 300, it later became the centre of a city, and people still live and run shops inside its walls. <d> Croatia <r>
+Vltava <w> river flowing through Prague <t> Smetana's symphonic poem follows it from its two springs to the capital, where Charles Bridge crosses it. <d> Czechia <r>
+Prague Castle <w> largest ancient castle complex on Earth, seat of the Czech head of state <t> Seat of Czech kings and presidents, it contains St Vitus Cathedral and Golden Lane, where Kafka once wrote. <d> Czechia <r>
+Sedlec (Ossuary) <w> bone chapel near Kutná Hora <t> Decorated with the bones of some 40,000 people, including a chandelier that contains every bone of the human body. <d> Czechia <r>
+Greenland <w> largest island on Earth <t> About 80% is covered by an ice sheet up to 3 km thick; it belongs to the Danish realm, although Viking settlers gave it a deceptively inviting name. <d> Denmark <r>
+Kronborg <w> castle at Helsingør guarding the Øresund <t> Shakespeare set 'Hamlet' in it as Elsinore; for centuries every ship passing it had to pay the Sound Dues. <d> Denmark <r>
+Jelling (stones) <w> runestones known as Denmark's birth certificate <t> King Harald Bluetooth raised the larger stone around 965, boasting that he had made the Danes Christian; Bluetooth technology is named after him. <d> Denmark <r>
 Saimaa <w> largest lake of Finland <t> A labyrinth of some 14,000 islands, home of one of the rarest seals in the world, a ringed seal that lives only in this lake. <d> Finland <r>
 Kemijoki <w> longest river of Finland <t> Flows about 550 km from the fells of Lapland past Rovaniemi to the Gulf of Bothnia, and produces about a third of the country's hydropower. <d> Finland <r>
 Halti <w> fell holding the highest point of Finland <t> Its true summit, at 1,365 m, lies just across the border in Norway; a popular campaign to give that summit to its neighbour as a 2017 centenary gift was turned down. <d> Finland <r>
 Åland <w> autonomous Swedish-speaking islands of Finland <t> Demilitarised since 1856 and made autonomous by a League of Nations decision in 1921, it has its own flag, stamps and internet domain .ax. <d> Finland <r>
-Vänern <w> largest lake of Sweden <t> The largest lake in the European Union, draining to the Kattegat through the Göta älv; the Göta Canal links it to the Baltic. <d> Sweden <r>
-Kebnekaise <w> highest mountain of Sweden <t> Its ice-capped southern peak melted so much that in 2018 the rocky northern peak became the highest point in the country. <d> Sweden <r>
+Suomenlinna <w> sea fortress on islands off Helsinki <t> Begun by Sweden in 1748 against Russia, it surrendered to Russian forces after a brief siege in 1808; about 800 people still live on its islands. <d> Finland <r>
+Olavinlinna <w> medieval island castle in Savonlinna <t> Founded in 1475, the northernmost medieval stone fortress still standing; every summer it hosts an opera festival. <d> Finland <r>
+Seine <w> river flowing through Paris and Rouen <t> Swimming in it was banned in 1923; after a huge clean-up, Olympic triathletes swam in it in 2024. <d> France <r>
+Loire <w> longest river of France <t> Lined with Renaissance châteaux such as Chambord and Chenonceau, it is often called the last wild river of France. <d> France <r>
+Mont-Saint-Michel <w> tidal island abbey off Normandy <t> Its bay has some of the highest tides in Europe, said to rush in 'at the speed of a galloping horse' and cut the rock off from the mainland. <d> France <r>
+Versailles <w> royal palace southwest of Paris <t> The German Empire was proclaimed in its Hall of Mirrors in 1871, and the treaty ending the First World War was signed there in 1919. <d> France <r>
+Eiffel Tower <w> wrought-iron tower on the Champ de Mars in Paris <t> The tallest man-made structure in the world until 1930; its designer kept a private apartment near the top, and it is repainted about every seven years. <d> France <r>
+Notre-Dame <w> Gothic cathedral on the Île de la Cité in Paris <t> Its spire collapsed in a fire in April 2019; it reopened in December 2024 after a five-year restoration. <d> France <r>
+Lascaux <w> painted Palaeolithic cave in the Dordogne <t> Found by four teenagers in 1940; its 17,000-year-old animal paintings were closed to visitors in 1963 and are now seen in replicas. <d> France <r>
+Carcassonne <w> double-walled medieval citadel in Languedoc <t> Restored by Viollet-le-Duc in the 19th century, it has 52 towers and inspired a popular board game. <d> France <r>
+Pont du Gard <w> three-tiered Roman aqueduct bridge near Nîmes <t> Built in the 1st century AD without mortar, it is the tallest surviving Roman aqueduct bridge, about 49 m high. <d> France <r>
+Omaha (Beach) <w> bloodiest of the D-Day landing beaches in Normandy <t> The opening of 'Saving Private Ryan' recreates the landing here; the American cemetery on the bluff above holds over 9,000 graves. <d> France <r>
+Chartres (Cathedral) <w> Gothic cathedral southwest of Paris famous for its blue stained glass <t> Most of its 12th–13th-century stained glass survives, and pilgrims walk the labyrinth set into its floor. <d> France <r>
+Chambord <w> Francis I's huge Renaissance château near Blois <t> Built for Francis I, it has a double-helix staircase, possibly designed by Leonardo da Vinci, on which two people can climb without meeting. <d> France <r>
+Palace of the Popes <w> 14th-century papal residence in Avignon <t> Seven pontiffs lived here while the papacy was away from Rome; it is one of the largest Gothic buildings in Europe. <d> France <r>
+Verdun <w> fortress town of the longest battle of the First World War <t> French and German armies fought here for about ten months in 1916, and the watchword 'They shall not pass' was born here. <d> France <r>
+Zugspitze <w> highest mountain of Germany <t> At 2,962 m on the Austrian border; cable cars and a rack railway reach its summit, and one cable car set world records when it opened in 2017. <d> Germany <r>
+Spree <w> river flowing past the Reichstag in Berlin <t> An island in it holds five world-famous museums, and the longest surviving stretch of the Berlin Wall, the East Side Gallery, runs along its bank. <d> Germany <r>
+Neuschwanstein <w> fairy-tale castle of King Ludwig II in Bavaria <t> Begun in 1869 for a reclusive king who died mysteriously in 1886, it inspired Disney's Sleeping Beauty Castle. <d> Germany <r>
+Brandenburg Gate <w> neoclassical gate at the end of Unter den Linden in Berlin <t> Napoleon carried off the Quadriga on its top to Paris in 1806; it stood in no-man's-land between East and West until 1989. <d> Germany <r>
+Cologne Cathedral <w> twin-spired Gothic cathedral in the Rhineland <t> Begun in 1248 and finished only in 1880, it holds a golden shrine said to contain the relics of the Three Kings. <d> Germany <r>
+Wartburg <w> castle above Eisenach in Thuringia <t> Martin Luther hid here in 1521–22 and translated the New Testament into German. <d> Germany <r>
+Aachen (Cathedral) <w> Charlemagne's palace chapel near the Belgian and Dutch borders <t> Charlemagne is buried here, German kings were crowned in it for about 600 years, and it was among the first UNESCO World Heritage Sites. <d> Germany <r>
+Sanssouci <w> Frederick the Great's summer palace in Potsdam <t> Its name means 'without worries'; visitors leave potatoes on its builder's grave to thank him for promoting the crop. <d> Germany <r>
+Checkpoint Charlie <w> former Cold War crossing point between East and West Berlin <t> In October 1961 American and Soviet tanks faced each other here at point-blank range. <d> Germany <r>
+Colditz (Castle) <w> Saxon castle used as a Second World War prison for officers <t> Allied officers who had escaped from other camps were held here; prisoners secretly built a glider in its attic. <d> Germany <r>
+(Mount) Olympus <w> highest mountain of Greece <t> At 2,918 m, its Mytikas summit was believed to be the home of Zeus and the other gods. <d> Greece <r>
+Santorini <w> volcanic crescent island in the Cyclades <t> A Bronze Age eruption around 1600 BC left a flooded caldera and may have inspired the Atlantis legend; white villages cling to its cliffs. <d> Greece <r>
+Meteora <w> rock-top monasteries in Thessaly <t> Monks built monasteries on top of sandstone pillars, once reachable only by ladders or by nets hauled up on ropes. <d> Greece <r>
+Parthenon <w> temple of Athena on the Acropolis <t> Built in 447–432 BC, it was blown apart in 1687 when a Venetian shell hit Ottoman gunpowder stored inside. <d> Greece <r>
+Delphi <w> sanctuary of Apollo on Mount Parnassus <t> Its priestess, the Pythia, gave oracles that kings travelled far to hear, and the ancients considered it the navel of the world. <d> Greece <r>
+Knossos <w> Minoan palace on Crete <t> Excavated by Arthur Evans from 1900; its maze of rooms may have inspired the myth of the labyrinth and the Minotaur. <d> Greece <r>
+Olympia <w> sanctuary of Zeus in the Peloponnese where the ancient Games were held <t> The flame for every modern Games is lit here from the sun's rays, focused by a parabolic mirror. <d> Greece <r>
+(Mount) Athos <w> monastic peninsula in northern Greece <t> About 20 Orthodox monasteries govern it, and women have been barred from entering for over a thousand years. <d> Greece <r>
+Corinth (Canal) <w> canal across the isthmus joining the Peloponnese to mainland Greece <t> Opened in 1893, it is only about 21 m wide between rock walls up to 90 m high; Emperor Nero had tried to dig it in AD 67. <d> Greece <r>
+Thermopylae <w> mountain pass where the 300 Spartans fought <t> In 480 BC King Leonidas and a small Greek force held off the Persian army here for three days. <d> Greece <r>
+Mycenae <w> Bronze Age citadel of Agamemnon in the Peloponnese <t> Visitors enter through its Lion Gate; Heinrich Schliemann found a gold death mask here that he believed belonged to the king of the Iliad. <d> Greece <r>
+(Lake) Balaton <w> largest lake of Central Europe <t> So shallow, on average about 3 m, that it warms quickly in summer; when it freezes, people race ice yachts on it. <d> Hungary <r>
+Eyjafjallajökull <w> Icelandic volcano that grounded European flights in 2010 <t> Its ash cloud cancelled about 100,000 flights, while newsreaders around the world struggled to pronounce its name. <d> Iceland <r>
+Gullfoss <w> two-tiered waterfall on Iceland's Golden Circle <t> A farmer's daughter, Sigríður Tómasdóttir, is said to have threatened to throw herself into it if it were dammed for hydropower. <d> Iceland <r>
+Thingvellir <w> rift valley where Iceland's first parliament met <t> The Althing assembly first gathered here in 930, in a valley where the North American and Eurasian plates are pulling apart. <d> Iceland <r>
+Blue Lagoon <w> geothermal spa near Grindavík <t> Its milky turquoise water is runoff from a neighbouring geothermal power plant; volcanic eruptions nearby since 2023 have repeatedly forced it to close. <d> Iceland <r>
+Shannon <w> longest river of Ireland <t> At about 360 km the longest river in the British Isles, it widens into Lough Ree and Lough Derg before reaching the Atlantic. <d> Ireland <r>
+Carrauntoohil <w> highest mountain of Ireland <t> At 1,038 m in the MacGillycuddy's Reeks of County Kerry, its summit is marked by a large steel cross. <d> Ireland <r>
+(Cliffs of) Moher <w> sea cliffs of County Clare <t> Rising up to 214 m above the Atlantic, they played the 'Cliffs of Insanity' in the film 'The Princess Bride'. <d> Ireland <r>
+Newgrange <w> Neolithic passage tomb in the Boyne Valley <t> At the winter solstice, sunrise shines through a roof-box and lights up its inner chamber; it is older than Stonehenge and the pyramids of Giza. <d> Ireland <r>
+Rock of Cashel <w> hilltop cluster of medieval buildings in County Tipperary <t> Legend says St Patrick converted the king of Munster here in the 5th century. <d> Ireland <r>
+Skellig Michael <w> rocky Atlantic island with an early Christian monastery off County Kerry <t> Monks lived in its stone beehive huts for centuries; it appeared as Luke Skywalker's hideaway in 'Star Wars'. <d> Ireland <r>
+(Mount) Etna <w> highest active volcano of Europe <t> One of the most active volcanoes in the world, on a large Mediterranean island; the Greeks placed the forge of the god Hephaestus beneath it. <d> Italy <r>
+(Mount) Vesuvius <w> volcano overlooking the Bay of Naples <t> Its eruption in AD 79 buried Pompeii and Herculaneum, and Pliny the Younger described it in two letters. <d> Italy <r>
+Po <w> longest river of Italy <t> Flows about 650 km from Monte Viso to a delta on the Adriatic, crossing the country's agricultural heartland. <d> Italy <r>
+Tiber <w> river flowing through Rome <t> Legend says the twin founders of an ancient city were set adrift on it in a basket and rescued by a she-wolf. <d> Italy <r>
+(Lake) Garda <w> largest lake of Italy <t> The ruins of a huge Roman villa linked to the poet Catullus stand on the tip of its Sirmione peninsula. <d> Italy <r>
+Pompeii <w> largest Roman town buried by the eruption of AD 79 <t> Rediscovered in 1748; plaster casts of its victims were made by filling the hollows their bodies left in the ash. <d> Italy <r>
+Sicily <w> largest island of the Mediterranean <t> Ruled in turn by Greeks, Arabs and Normans; key scenes of 'The Godfather' were filmed in its villages. <d> Italy <r>
+Venice <w> Italian city of canals built in a lagoon <t> Built on about 118 small islands; its MOSE flood barriers were raised for the first time in 2020 against the high tides. <d> Italy <r>
+Colosseum <w> largest amphitheatre ever built, in Rome <t> Opened in AD 80 under Emperor Titus with 100 days of games, it could hold some 50,000 spectators. <d> Italy <r>
+Leaning Tower (of Pisa) <w> freestanding tilted bell tower in Tuscany <t> It began to tilt during construction in 1178 because of soft ground; engineers reduced the lean by about 40 cm in 1990–2001. <d> Italy <r>
+Pantheon <w> domed Roman temple in Rome <t> Its 43 m dome of unreinforced concrete, open at the top, is still the largest of its kind after almost 1,900 years; Raphael is buried inside. <d> Italy <r>
+Trevi (Fountain) <w> Baroque fountain in Rome where tourists throw coins <t> About 3,000 euros are thrown into it every day and given to charity; Anita Ekberg waded into it in 'La Dolce Vita'. <d> Italy <r>
+Matera <w> cave city of Basilicata <t> Its Sassi cave dwellings were evacuated in the 1950s as a national disgrace; now restored, the city was European Capital of Culture in 2019. <d> Italy <r>
+Alberobello <w> Apulian town of trulli <t> Its whitewashed houses have conical stone roofs built without mortar, supposedly so they could be taken apart quickly to avoid taxes. <d> Italy <r>
+Cinque Terre <w> five cliffside villages on the Ligurian coast <t> Pastel-coloured villages built on steep vineyard terraces, linked by a coastal footpath and a railway. <d> Italy <r>
+Valley of the Temples <w> Greek temple ruins near Agrigento <t> Its Temple of Concordia is one of the best-preserved Greek temples in the world. <d> Italy <r>
+Hill of Crosses <w> pilgrimage site near Šiauliai <t> Pilgrims have left hundreds of thousands of crucifixes and rosaries on a small mound; Soviet authorities bulldozed it several times, but people kept bringing more. <d> Lithuania <r>
+Trakai (Castle) <w> red-brick island castle in a lake west of Vilnius <t> Built by grand dukes in the 14th–15th centuries; the Karaim people, brought from Crimea, still live in the town. <d> Lithuania <r>
+Ggantija <w> megalithic temples on the island of Gozo <t> Built around 3600 BC, they are older than Stonehenge and the pyramids; legend says a giantess built them. <d> Malta <r>
+(Bay of) Kotor <w> fjord-like bay of Montenegro <t> Often called the southernmost fjord in Europe, it is actually a drowned river canyon; the walls of its old town climb the mountain behind it. <d> Montenegro <r>
+Afsluitdijk <w> dike that closed off the Zuiderzee <t> A 32 km barrier completed in 1932, which turned a sea inlet into the freshwater IJsselmeer. <d> Netherlands <r>
+Kinderdijk <w> group of 19 windmills near Rotterdam <t> Built around 1740 to drain the polders; legend says a cradle carrying a baby and a cat washed up here after the flood of 1421. <d> Netherlands <r>
 Glomma <w> longest river of Norway <t> Flows about 600 km from near Røros to the Skagerrak at Fredrikstad; huge amounts of timber were once floated down it. <d> Norway <r>
 Galdhøpiggen <w> highest mountain of Scandinavia <t> Rises to 2,469 m in the Jotunheimen, the 'home of the giants'; for years its neighbour Glittertind, with its thick snowcap, was thought to be higher. <d> Norway <r>
 Geirangerfjord <w> fjord with the Seven Sisters waterfall in Norway <t> Cruise ships squeeze into this narrow 15 km arm of the sea between sheer cliffs; an unstable mountainside nearby could one day trigger a tsunami. <d> Norway <r>
 Svalbard <w> Norwegian Arctic archipelago with the Global Seed Vault <t> Burials in its main town stopped in the 1950s because bodies do not decompose in the permafrost; anyone leaving town must carry protection against polar bears. <d> Norway <r>
-Greenland <w> largest island on Earth <t> About 80% is covered by an ice sheet up to 3 km thick; it belongs to the Danish realm, although Viking settlers gave it a deceptively inviting name. <d> Denmark <r>
-Eyjafjallajökull <w> Icelandic volcano that grounded European flights in 2010 <t> Its ash cloud cancelled about 100,000 flights, while newsreaders around the world struggled to pronounce its name. <d> Iceland <r>
-Gullfoss <w> two-tiered waterfall on Iceland's Golden Circle <t> A farmer's daughter, Sigríður Tómasdóttir, is said to have threatened to throw herself into it if it were dammed for hydropower. <d> Iceland <r>
+Bryggen <w> Hanseatic wharf of colourful wooden houses in Bergen <t> German merchants of the Hanseatic League ran a trading office here for nearly 400 years; its wooden buildings have burned and been rebuilt many times. <d> Norway <r>
+Nidaros (Cathedral) <w> cathedral in Trondheim built over the grave of St Olav <t> The northernmost medieval cathedral in the world and the traditional coronation church of the country's kings. <d> Norway <r>
+North Cape <w> 307 m cliff on the island of Magerøya in Finnmark <t> Tourists gather here to watch the midnight sun at what is marketed as the top of Europe, although a nearby headland, Knivskjellodden, reaches farther north. <d> Norway <r>
+Vistula <w> longest river of Poland <t> The longest river flowing into the Baltic Sea, passing Kraków and the capital on the way. <d> Poland <r>
+Wieliczka <w> historic salt mine near Kraków <t> Mined from the 13th century; miners carved chapels, chandeliers and statues out of rock salt deep underground. <d> Poland <r>
+Malbork <w> largest castle on Earth by land area <t> Built by the Teutonic Knights from the 13th century as their headquarters on the Nogat river. <d> Poland <r>
+Wawel <w> royal castle and cathedral on a hill in Kraków <t> Polish kings were crowned and buried here; legend says a dragon lived in a cave beneath the hill. <d> Poland <r>
+Cabo da Roca <w> westernmost point of mainland Europe <t> The poet Camões called it the place 'where the land ends and the sea begins'. <d> Portugal <r>
+Pena (Palace) <w> Romantic hilltop palace in Sintra <t> Painted bright yellow and red, it was built in the 19th century for King Ferdinand II on the ruins of a monastery. <d> Portugal <r>
+Belem (Tower) <w> Manueline fortified tower on the Lisbon waterfront <t> Built in 1514–19 to guard the harbour of the great voyages of discovery; one of its stone carvings shows a rhinoceros. <d> Portugal <r>
+Bran (Castle) <w> castle in Transylvania marketed as Dracula's <t> Bram Stoker never visited it and Vlad the Impaler probably never lived in it, yet it is sold as the vampire's home. <d> Romania <r>
+Volga <w> longest river of Europe <t> About 3,530 km long, it flows entirely within one country into the Caspian Sea and is lovingly called 'Mother'. <d> Russia <r>
+(Mount) Elbrus <w> highest mountain of Europe <t> A dormant double-coned volcano of 5,642 m in the Caucasus, one of the Seven Summits. <d> Russia <r>
+(Lake) Ladoga <w> largest lake of Europe <t> During the Second World War siege of Leningrad, a 'Road of Life' across its ice kept the city supplied. <d> Russia <r>
+(Lake) Baikal <w> deepest lake on Earth <t> Holds about a fifth of the unfrozen fresh surface water on Earth and is home to the only seal species that lives solely in fresh water. <d> Russia <r>
+Hermitage <w> art museum in the Winter Palace in St Petersburg <t> Founded by Catherine the Great in 1764, it keeps a colony of cats to protect its collections from mice. <d> Russia <r>
+Peterhof <w> palace of fountains on the Gulf of Finland <t> Peter the Great built it as a rival to Versailles; its Grand Cascade of more than 60 fountains works without pumps. <d> Russia <r>
+Kizhi <w> island in Lake Onega with wooden churches <t> Its Church of the Transfiguration, built in 1714, has 22 wooden domes and is said to contain not a single nail. <d> Russia <r>
+Mamayev Kurgan <w> hill overlooking Volgograd <t> Fiercely fought over in the Battle of Stalingrad; 'The Motherland Calls', once the tallest statue in the world, stands on top of it. <d> Russia <r>
+Spiš (Castle) <w> vast castle ruin on a limestone hill in eastern Slovakia <t> One of the largest castle sites in Central Europe; scenes of the 1996 film 'Dragonheart' were shot among its ruins. <d> Slovakia <r>
+Triglav <w> highest mountain of Slovenia <t> Its three-headed summit appears on the national flag, and tradition says every true citizen should climb it at least once. <d> Slovenia <r>
+(Mount) Teide <w> highest mountain of Spain <t> A volcano rising 3,715 m on a Canary Island; measured from the ocean floor, it is one of the tallest volcanoes on Earth. <d> Spain <r>
+Alhambra <w> Moorish palace fortress in Granada <t> Built mainly by the Nasrid dynasty; an American writer who lived in it in 1829 published a famous book of tales about it. <d> Spain <r>
+Sagrada Familia <w> Gaudí's unfinished basilica in Barcelona <t> Under construction since 1882; Pope Benedict XVI consecrated it in 2010 although it was still far from complete. <d> Spain <r>
+Mezquita <w> mosque–cathedral of Córdoba <t> A forest of over 850 columns with red-and-white striped arches; a Renaissance cathedral was built in the middle of it in the 16th century. <d> Spain <r>
+Santiago de Compostela <w> Galician city at the end of the Camino pilgrimage <t> Tradition holds that the apostle St James is buried in its cathedral, where a giant censer, the botafumeiro, swings over the crowds. <d> Spain <r>
+El Escorial <w> royal monastery-palace northwest of Madrid <t> Built for Philip II in 1563–84 as a palace, monastery and royal pantheon, where most of the country's later kings are buried. <d> Spain <r>
+Altamira <w> Palaeolithic painted cave in Cantabria <t> Its bison paintings were so vivid that experts at first refused to believe they were prehistoric; the girl who first noticed them in 1879 was eight. <d> Spain <r>
+Guggenheim (Bilbao) <w> Frank Gehry's titanium-clad museum in the Basque Country <t> Opened in 1997 beside the Nervión river; its success in reviving an industrial city gave urban planners a term named after that city. <d> Spain <r>
+(Aqueduct of) Segovia <w> Roman aqueduct in a Castilian city northwest of Madrid <t> About 20,000 granite blocks, held together without mortar, form its 167 arches, up to 28 m high. <d> Spain <r>
+Vänern <w> largest lake of Sweden <t> The largest lake in the European Union, draining to the Kattegat through the Göta älv; the Göta Canal links it to the Baltic. <d> Sweden <r>
+Kebnekaise <w> highest mountain of Sweden <t> Its ice-capped southern peak melted so much that in 2018 the rocky northern peak became the highest point in the country. <d> Sweden <r>
+Icehotel <w> hotel rebuilt from ice every winter in Jukkasjärvi <t> Built anew each winter since 1989 from blocks cut from the Torne River, then left to melt back into the river in spring. <d> Sweden <r>
+Visby <w> walled Hanseatic town on Gotland <t> Its 3.4 km medieval ring wall is one of the best preserved in Europe, and it holds a Medieval Week every August. <d> Sweden <r>
+Rhine Falls <w> waterfall near Schaffhausen <t> Formed about 15,000 years ago; boats take visitors to a rock in the middle of its 23 m drop. <d> Switzerland <r>
+Chillon (Castle) <w> lakeside island castle near Montreux <t> Lord Byron carved his name on a pillar in its dungeon and wrote a poem about its prisoner, François Bonivard. <d> Switzerland <r>
+Gotthard (Base Tunnel) <w> longest railway tunnel on Earth, under the Swiss Alps <t> Opened in 2016 after 17 years of work, its 57 km run beneath the mountains without any steep climb. <d> Switzerland <r>
+Hagia Sophia <w> great domed church turned mosque in Istanbul <t> Built under Justinian in 537, it was the largest cathedral on Earth for nearly a thousand years; it became a mosque again in 2020. <d> Türkiye <r>
+Troy <w> legendary city of the Trojan War near the Dardanelles <t> Heinrich Schliemann dug through its many layers in the 1870s, and a replica wooden horse now stands at the site. <d> Türkiye <r>
+Ephesus <w> ancient Greco-Roman city near Selçuk <t> Its Temple of Artemis was one of the Seven Wonders, and the two-storey facade of the Library of Celsus still stands. <d> Türkiye <r>
+Gallipoli <w> peninsula of the 1915 Dardanelles campaign <t> The failed Allied landings of 1915 shaped the national identity of Australia, New Zealand and Türkiye, and Anzac Day remembers them. <d> Türkiye <r>
+(Mount) Nemrut <w> mountain topped by colossal stone heads in south-eastern Türkiye <t> King Antiochus I of Commagene built a tomb-sanctuary on its summit in the 1st century BC, guarded by giant statues of gods. <d> Türkiye <r>
+Chernobyl <w> site of the 1986 nuclear disaster in northern Ukraine <t> Its reactor no. 4 was covered by a huge steel arch in 2016, and wolves and wild horses roam the exclusion zone around it. <d> Ukraine <r>
 Thames <w> river flowing through central London past Westminster <t> In the hot summer of 1858 its 'Great Stink' was so bad that Parliament funded a modern sewer system. <d> United Kingdom <r>
 Severn <w> longest river of Great Britain <t> Rises in the Welsh mountains; its estuary has one of the highest tidal ranges in the world, sending a tidal bore upstream that surfers ride. <d> United Kingdom <r>
 Ben Nevis <w> highest mountain of the United Kingdom <t> At 1,345 m in the Scottish Highlands, its summit had a weather observatory staffed all year round from 1883 to 1904. <d> United Kingdom <r>
 (Loch) Ness <w> largest lake of Great Britain by volume <t> Holds more water than all the lakes of England and Wales combined; a famous 1934 photograph of its 'monster' was revealed as a hoax in 1994. <d> United Kingdom <r>
 Stonehenge <w> prehistoric stone circle on Salisbury Plain <t> Its smaller bluestones were brought about 225 km from the Preseli Hills in Wales, and its axis lines up with the midsummer sunrise. <d> United Kingdom <r>
 Giant's Causeway <w> basalt-column coast of Northern Ireland <t> About 40,000 interlocking, mostly hexagonal columns; legend says the warrior Finn McCool built it to cross the sea to Scotland. <d> United Kingdom <r>
-Shannon <w> longest river of Ireland <t> At about 360 km the longest river in the British Isles, it widens into Lough Ree and Lough Derg before reaching the Atlantic. <d> Ireland <r>
-Carrauntoohil <w> highest mountain of Ireland <t> At 1,038 m in the MacGillycuddy's Reeks of County Kerry, its summit is marked by a large steel cross. <d> Ireland <r>
-(Cliffs of) Moher <w> sea cliffs of County Clare <t> Rising up to 214 m above the Atlantic, they played the 'Cliffs of Insanity' in the film 'The Princess Bride'. <d> Ireland <r>
-Mont Blanc <w> highest mountain of the Alps <t> First climbed in 1786 by Balmat and Paccard; its summit height changes by a metre or more from year to year as its ice cap shifts. <d> France <r>
-Seine <w> river flowing through Paris past Notre-Dame <t> Swimming in it was banned in 1923; after a huge clean-up, Olympic triathletes swam in it in 2024. <d> France <r>
-Loire <w> longest river of France <t> Lined with Renaissance châteaux such as Chambord and Chenonceau, it is often called the last wild river of France. <d> France <r>
-Mont-Saint-Michel <w> tidal island abbey off Normandy <t> Its bay has some of the highest tides in Europe, said to rush in 'at the speed of a galloping horse' and cut the rock off from the mainland. <d> France <r>
-Versailles <w> royal palace southwest of Paris <t> The German Empire was proclaimed in its Hall of Mirrors in 1871, and the treaty ending the First World War was signed there in 1919. <d> France <r>
-Waterloo <w> battlefield south of Brussels where Napoleon was finally defeated <t> Its 1815 battle gave English a phrase for a decisive defeat and gave ABBA the song that won Eurovision in 1974. <d> Belgium <r>
-Afsluitdijk <w> dike that closed off the Zuiderzee <t> A 32 km barrier completed in 1932, which turned a sea inlet into the freshwater IJsselmeer. <d> Netherlands <r>
-Zugspitze <w> highest mountain of Germany <t> At 2,962 m on the Austrian border; cable cars and a rack railway reach its summit, and one cable car set world records when it opened in 2017. <d> Germany <r>
-Rhine <w> river flowing past Cologne Cathedral <t> Legend says a siren on the Lorelei rock above its gorge lured boatmen to their deaths. <d> Germany <r>
-Elbe <w> river flowing through Dresden and Hamburg <t> Rises in the Czech Giant Mountains; American and Soviet troops first met on its banks at Torgau in April 1945. <d> Germany <r>
-Spree <w> river flowing past the Reichstag in Berlin <t> An island in it holds five world-famous museums, and the longest surviving stretch of the Berlin Wall, the East Side Gallery, runs along its bank. <d> Germany <r>
-Neuschwanstein <w> fairy-tale castle of King Ludwig II in Bavaria <t> Begun in 1869 for a reclusive king who died mysteriously in 1886, it inspired Disney's Sleeping Beauty Castle. <d> Germany <r>
-(Lake) Constance <w> lake where Germany, Austria and Switzerland meet <t> One of the few places in Europe where the borders on the water have never been formally agreed; the Rhine flows through it. <d> Germany <r>
-Danube <w> river flowing through Vienna and Budapest <t> Passes through more capital cities than any other river and ends in a delta on the Black Sea; Johann Strauss II named his most famous waltz after it. <d> Austria <r>
-Grossglockner <w> highest mountain of Austria <t> At 3,798 m; a scenic high Alpine road built in the 1930s leads to the Pasterze, the country's longest glacier, at its foot. <d> Austria <r>
-Hallstatt <w> lakeside salt-mining village in the Salzkammergut <t> Salt has been mined here for about 7,000 years; a full-size copy of the village was built in China in 2012. <d> Austria <r>
-Matterhorn <w> pyramid-shaped Alpine peak above Zermatt <t> First climbed in 1865 by Edward Whymper's party, four of whom fell to their deaths on the way down; its silhouette was on Toblerone packaging until 2023. <d> Switzerland <r>
-(Lake) Geneva <w> crescent-shaped lake on the Swiss–French border with Lausanne and Montreux on its shore <t> Deep Purple's 'Smoke on the Water' describes a casino fire on its shore in 1971; the Jet d'Eau fountain shoots water 140 m into the air. <d> Switzerland <r>
-Rhine Falls <w> waterfall near Schaffhausen <t> Formed about 15,000 years ago; boats take visitors to a rock in the middle of its 23 m drop. <d> Switzerland <r>
-(Mount) Etna <w> highest active volcano of Europe <t> One of the most active volcanoes in the world, on a large Mediterranean island; the Greeks placed the forge of the god Hephaestus beneath it. <d> Italy <r>
-(Mount) Vesuvius <w> volcano overlooking the Bay of Naples <t> Its eruption in AD 79 buried Pompeii and Herculaneum, and Pliny the Younger described it in two letters. <d> Italy <r>
-Po <w> longest river of Italy <t> Flows about 650 km from Monte Viso to a delta on the Adriatic, crossing the country's agricultural heartland. <d> Italy <r>
-Tiber <w> river flowing through Rome <t> Legend says the twin founders of an ancient city were set adrift on it in a basket and rescued by a she-wolf. <d> Italy <r>
-(Lake) Garda <w> largest lake of Italy <t> The ruins of a huge Roman villa linked to the poet Catullus stand on the tip of its Sirmione peninsula. <d> Italy <r>
-Pompeii <w> largest Roman town buried by Vesuvius in AD 79 <t> Rediscovered in 1748; plaster casts of its victims were made by filling the hollows their bodies left in the ash. <d> Italy <r>
-Sicily <w> largest island of the Mediterranean <t> Ruled in turn by Greeks, Arabs and Normans; key scenes of 'The Godfather' were filmed in its villages. <d> Italy <r>
-Venice <w> Italian city of canals built in a lagoon <t> Built on about 118 small islands; its MOSE flood barriers were raised for the first time in 2020 against the high tides. <d> Italy <r>
-(Mount) Teide <w> highest mountain of Spain <t> A volcano rising 3,715 m on a Canary Island; measured from the ocean floor, it is one of the tallest volcanoes on Earth. <d> Spain <r>
-Tagus <w> longest river of the Iberian Peninsula <t> Flows about 1,000 km, curling around the rock of Toledo before reaching the sea at Lisbon. <d> Spain <r>
-Alhambra <w> Moorish palace fortress in Granada <t> Built mainly by the Nasrid dynasty; an American writer who lived in it in 1829 published a famous book of tales about it. <d> Spain <r>
-Sagrada Familia <w> Gaudí's unfinished basilica in Barcelona <t> Under construction since 1882; Pope Benedict XVI consecrated it in 2010 although it was still far from complete. <d> Spain <r>
-(Strait of) Gibraltar <w> strait between Spain and Morocco <t> Only about 14 km wide at its narrowest; the ancients called the rocks on either side the Pillars of Hercules. <d> Spain <r>
-Douro <w> port-wine river reaching the Atlantic at Porto <t> Its terraced valley is the oldest demarcated wine region in the world, defined in 1756. <d> Portugal <r>
-Cabo da Roca <w> westernmost point of mainland Europe <t> The poet Camões called it the place 'where the land ends and the sea begins'. <d> Portugal <r>
-(Mount) Olympus <w> highest mountain of Greece <t> At 2,918 m, its Mytikas summit was believed to be the home of Zeus and the other gods. <d> Greece <r>
-Santorini <w> volcanic crescent island in the Cyclades <t> A Bronze Age eruption around 1600 BC left a flooded caldera and may have inspired the Atlantis legend; white villages cling to its cliffs. <d> Greece <r>
-Meteora <w> rock-top monasteries in Thessaly <t> Monks built monasteries on top of sandstone pillars, once reachable only by ladders or by nets hauled up on ropes. <d> Greece <r>
-Triglav <w> highest mountain of Slovenia <t> Its three-headed summit appears on the national flag, and tradition says every true citizen should climb it at least once. <d> Slovenia <r>
-Plitvice (Lakes) <w> terraced lakes national park of Croatia <t> Sixteen lakes linked by waterfalls, held back by travertine barriers that are still growing. <d> Croatia <r>
-(Lake) Ohrid <w> lake on the North Macedonia–Albania border <t> Over a million years old, one of the oldest lakes in Europe; a town on its shore was said to have 365 churches, one for each day of the year. <d> North Macedonia <r>
-(Bay of) Kotor <w> fjord-like bay of Montenegro <t> Often called the southernmost fjord in Europe, it is actually a drowned river canyon; the walls of its old town climb the mountain behind it. <d> Montenegro <r>
-Musala <w> highest mountain of the Balkan Peninsula <t> At 2,925 m in the Rila range, it is just 7 m higher than Mount Olympus. <d> Bulgaria <r>
-Bran (Castle) <w> castle in Transylvania marketed as Dracula's <t> Bram Stoker never visited it and Vlad the Impaler probably never lived in it, yet it is sold as the vampire's home. <d> Romania <r>
-Vltava <w> river flowing through Prague <t> Smetana's symphonic poem follows it from its two springs to the capital, where Charles Bridge crosses it. <d> Czechia <r>
-Vistula <w> longest river of Poland <t> The longest river flowing into the Baltic Sea, passing Kraków and the capital on the way. <d> Poland <r>
-Wieliczka <w> historic salt mine near Kraków <t> Mined from the 13th century; miners carved chapels, chandeliers and statues out of rock salt deep underground. <d> Poland <r>
-(Lake) Balaton <w> largest lake of Central Europe <t> So shallow, on average about 3 m, that it warms quickly in summer; when it freezes, people race ice yachts on it. <d> Hungary <r>
-Curonian (Spit) <w> sand-dune spit shared by Lithuania and Russia <t> A 98 km strip of sand between a lagoon and the Baltic, with some of the highest drifting dunes in Europe. <d> Lithuania <r>
-Hill of Crosses <w> pilgrimage site near Šiauliai <t> Pilgrims have left hundreds of thousands of crucifixes and rosaries on a small mound; Soviet authorities bulldozed it several times, but people kept bringing more. <d> Lithuania <r>
-(Lake) Peipus <w> lake on the Estonia–Russia border <t> Alexander Nevsky is said to have defeated the Teutonic Knights on its ice in 1242, in the Battle on the Ice. <d> Estonia <r>
-Daugava <w> river flowing through Riga <t> Called the 'river of fate' in folk songs; it rises in Russia's Valdai Hills and crosses Belarus before reaching the sea. <d> Latvia <r>
-Dnipro <w> river flowing through Kyiv <t> The fourth-longest river in Europe; Gogol wrote that only a rare bird could fly to its middle. <d> Ukraine <r>
-Volga <w> longest river of Europe <t> About 3,530 km long, it flows entirely within one country into the Caspian Sea and is lovingly called 'Mother'. <d> Russia <r>
-(Mount) Elbrus <w> highest mountain of Europe <t> A dormant double-coned volcano of 5,642 m in the Caucasus, one of the Seven Summits. <d> Russia <r>
-(Lake) Ladoga <w> largest lake of Europe <t> During the Second World War siege of Leningrad, a 'Road of Life' across its ice kept the city supplied. <d> Russia <r>
-(Lake) Baikal <w> deepest lake on Earth <t> Holds about a fifth of the unfrozen fresh surface water on Earth and is home to the only seal species that lives solely in fresh water. <d> Russia <r>
+Tower of London <w> royal fortress in the English capital that keeps the Crown Jewels <t> Begun by William the Conqueror; legend says the kingdom will fall if its ravens ever leave. <d> United Kingdom <r>
+Hadrian's Wall <w> Roman frontier wall across northern England <t> Built from AD 122, it ran about 117 km from coast to coast; a famous sycamore growing in a gap beside it was illegally felled in 2023. <d> United Kingdom <r>
+Edinburgh Castle <w> fortress on Castle Rock in the Scottish capital <t> It keeps the Honours of Scotland, the oldest crown jewels in Britain; a gun is fired from it at one o'clock every day except Sunday. <d> United Kingdom <r>
+Bletchley Park <w> Second World War codebreaking centre in Buckinghamshire <t> Alan Turing and thousands of others worked here in secret to break the German Enigma cipher. <d> United Kingdom <r>
+Windsor Castle <w> oldest and largest occupied castle in the world <t> A royal residence for nearly 1,000 years, it gave its name to the royal family in 1917; Elizabeth II is buried in its St George's Chapel. <d> United Kingdom <r>
+Canterbury Cathedral <w> mother church of the worldwide Anglican Communion <t> Archbishop Thomas Becket was murdered inside it in 1170, and Chaucer's pilgrims were travelling to his shrine. <d> United Kingdom <r>
+Skara Brae <w> Neolithic stone village in Orkney <t> A storm in 1850 uncovered its houses, complete with stone beds and dressers; it is older than Stonehenge and the Great Pyramid. <d> United Kingdom <r>
+Big Ben <w> great bell in the clock tower of the Palace of Westminster <t> Its 13.7-tonne bell has struck the hours since 1859; the tower that houses it was renamed Elizabeth Tower in 2012. <d> United Kingdom <r>
+Sistine Chapel <w> papal sanctuary with ceiling frescoes by Michelangelo <t> Cardinals are locked inside to elect each new pope, and smoke from its chimney announces the result. <d> Vatican City <r>
+# --- Europe: shared between countries ---
+Mont Blanc <w> highest mountain of the Alps <t> First climbed in 1786 by Balmat and Paccard; its summit height changes by a metre or more from year to year as its ice cap shifts. <d>
+Rhine <w> river flowing through Basel and Cologne <t> Legend says a siren on the Lorelei rock above its gorge lured boatmen to their deaths. <d>
+Elbe <w> river flowing through Dresden and Hamburg <t> Rises in the Czech Giant Mountains; American and Soviet troops first met on its banks at Torgau in April 1945. <d>
+(Lake) Constance <w> lake where Germany, Austria and Switzerland meet <t> One of the few places in Europe where the borders on the water have never been formally agreed; the Rhine flows through it. <d>
+Danube <w> river flowing through Vienna and Budapest <t> Passes through more capital cities than any other river and ends in a delta on the Black Sea; Johann Strauss II named his most famous waltz after it. <d>
+Matterhorn <w> pyramid-shaped Alpine peak above Zermatt <t> First climbed in 1865 by Edward Whymper's party, four of whom fell to their deaths on the way down; its silhouette was on Toblerone packaging until 2023. <d>
+(Lake) Geneva <w> crescent-shaped lake on the Swiss–French border with Lausanne and Montreux on its shore <t> Deep Purple's 'Smoke on the Water' describes a casino fire on its shore in 1971; the Jet d'Eau fountain shoots water 140 m into the air. <d>
+Tagus <w> longest river of the Iberian Peninsula <t> Flows about 1,000 km, curling around the rock of Toledo before reaching the sea at Lisbon. <d>
+(Strait of) Gibraltar <w> strait between Spain and Morocco <t> Only about 14 km wide at its narrowest; the ancients called the rocks on either side the Pillars of Hercules. <d>
+Douro <w> port-wine river reaching the Atlantic at Porto <t> Its terraced valley is the oldest demarcated wine region in the world, defined in 1756. <d>
+(Lake) Ohrid <w> lake on the North Macedonia–Albania border <t> Over a million years old, one of the oldest lakes in Europe; a town on its shore was said to have 365 churches, one for each day of the year. <d>
+Curonian (Spit) <w> sand-dune spit shared by Lithuania and Russia <t> A 98 km strip of sand between a lagoon and the Baltic, with some of the highest drifting dunes in Europe. <d>
+(Lake) Peipus <w> lake on the Estonia–Russia border <t> Alexander Nevsky is said to have defeated the Teutonic Knights on its ice in 1242, in the Battle on the Ice. <d>
+Daugava <w> river flowing through Riga <t> Called the 'river of fate' in folk songs; it rises in Russia's Valdai Hills and crosses Belarus before reaching the sea. <d>
+Dnipro <w> river flowing through Kyiv <t> The fourth-longest river in Europe; Gogol wrote that only a rare bird could fly to its middle. <d>
 
 # ===== Places: Asia =====
-(Mount) Ararat <w> highest mountain of Türkiye <t> A snow-capped dormant volcano of 5,137 m; tradition says Noah's Ark came to rest on it, and it is the national symbol of a neighbouring country. <d> Türkiye <r>
-Bosphorus <w> strait dividing Istanbul between Europe and Asia <t> About 30 km long and under 1 km wide at its narrowest, it links the Black Sea to the Sea of Marmara. <d> Türkiye <r>
-Cappadocia <w> region of fairy chimneys and hot-air balloons in central Anatolia <t> Early Christians carved churches and underground cities up to eight levels deep into its soft volcanic rock. <d> Türkiye <r>
-Pamukkale <w> white travertine terraces in western Türkiye <t> Its name means 'cotton castle'; above the terraces, visitors swim among sunken Roman columns in the ruins of Hierapolis. <d> Türkiye <r>
-Göbekli Tepe <w> oldest known monumental temple site <t> Built around 9500 BC by hunter-gatherers, some 6,000 years before Stonehenge and before farming began. <d> Türkiye <r>
-Euphrates <w> longest river of Western Asia <t> With its twin river it framed ancient Mesopotamia; Babylon stood on its banks. <d> Iraq <r>
-Tigris <w> river flowing through Baghdad and Mosul <t> The eastern of Mesopotamia's two great rivers; the Assyrian capital Nineveh stood on its banks. <d> Iraq <r>
-Dead Sea <w> lowest point on land on Earth <t> Its shore lies more than 430 m below sea level, and its water is so salty that swimmers float without effort. <d> Jordan <r>
-Jordan <w> river where Jesus is said to have been baptised <t> Fed by springs below Mount Hermon, it flows through the Sea of Galilee and ends in a salt lake with no outlet. <d> Jordan <r>
-Petra <w> rock-cut Nabataean city in southern Jordan <t> Its Treasury, carved into rose-red sandstone, appeared in 'Indiana Jones and the Last Crusade'. <d> Jordan <r>
-(Sea of) Galilee <w> lowest freshwater lake on Earth <t> About 210 m below sea level; the Gospels say Jesus walked on its water and calmed a storm on it. <d> Israel <r>
-Masada <w> clifftop fortress above the Dead Sea <t> Built by King Herod; Jewish rebels held out here against the Roman legions until AD 73 or 74. <d> Israel <r>
-Palmyra <w> ancient caravan city in the Syrian desert <t> Queen Zenobia ruled an empire from it in the 3rd century; ISIS blew up several of its temples in 2015. <d> Syria <r>
-(Mount) Sinai <w> mountain where Moses received the Ten Commandments <t> Pilgrims climb its 3,750 'Steps of Penitence' at night to watch the sunrise; St Catherine's Monastery lies at its foot. <d> Egypt <r>
-Burj Khalifa <w> tallest building on Earth, in Dubai <t> At 828 m it has held the record since 2010; Tom Cruise climbed its outside in a 'Mission: Impossible' film. <d> United Arab Emirates <r>
-Rub' al Khali <w> largest sand desert of the Arabian Peninsula <t> The largest continuous sand desert on Earth; the explorer Wilfred Thesiger crossed it twice in the 1940s. <d> Saudi Arabia <r>
-Socotra <w> Yemeni island famous for its unique plants <t> About a third of its plants grow nowhere else, including umbrella-shaped trees that bleed red resin. <d> Yemen <r>
-(Mount) Damavand <w> highest mountain of Iran <t> A dormant volcano of about 5,600 m near the capital; in Persian legend the dragon king Zahhak is chained inside it. <d> Iran <r>
-Persepolis <w> ceremonial capital of the Achaemenid Empire <t> Founded by Darius I around 518 BC and burned by Alexander the Great in 330 BC. <d> Iran <r>
+Bamiyan <w> valley of the destroyed giant Buddhas in Afghanistan <t> Two statues, 55 m and 38 m tall, carved into its cliffs in the 6th century, were dynamited in March 2001. <d> Afghanistan <r>
 (Lake) Sevan <w> largest lake of the Caucasus <t> A high mountain lake at about 1,900 m whose level fell by about 20 m because of Soviet irrigation schemes. <d> Armenia <r>
 Yanar Dag <w> burning hillside near Baku <t> Natural gas seeping from the sandstone has fed flames along a 10 m stretch of hillside for decades, even in rain and snow. <d> Azerbaijan <r>
-Caspian (Sea) <w> largest lake on Earth <t> Called a sea, it is the largest enclosed body of water on Earth and the main home of the beluga sturgeon and its caviar. <d> Kazakhstan <r>
-Baikonur <w> first and largest spaceport, in the Kazakh steppe <t> Yuri Gagarin was launched from here in 1961; Russia leases the site and the town around it. <d> Kazakhstan <r>
-(Lake) Issyk-Kul <w> largest lake of Kyrgyzstan <t> Lying at about 1,600 m among snowy mountains, it never freezes because its water is slightly salty. <d> Kyrgyzstan <r>
-Aral (Sea) <w> shrunken lake on the Kazakhstan–Uzbekistan border <t> Once the fourth-largest lake on Earth, it shrank to about a tenth of its size after Soviet irrigation diverted its rivers, leaving ships stranded in the desert. <d> Uzbekistan <r>
-Samarkand <w> Silk Road city of Uzbekistan that was Timur's capital <t> Its Registan square is framed by three tile-covered madrasas, and Ulugh Beg built a great observatory here in the 1420s. <d> Uzbekistan <r>
-Darvaza <w> burning gas crater in the Karakum Desert <t> Nicknamed the 'Door to Hell', it is said to have been set alight by Soviet geologists in 1971 and has burned ever since. <d> Turkmenistan <r>
-(Mount) Everest <w> highest mountain on Earth <t> First climbed in 1953 by Edmund Hillary and Tenzing Norgay; its height was officially set at 8,848.86 m in 2020. <d> Nepal <r>
-Annapurna <w> first 8,000 m peak ever climbed <t> A French expedition reached its summit in 1950; it has long had one of the highest death rates of the world's tallest peaks. <d> Nepal <r>
-Lumbini <w> birthplace of the Buddha <t> Emperor Ashoka put up a stone pillar here in 249 BC to mark the spot of a famous birth. <d> Nepal <r>
-K2 <w> second-highest mountain on Earth <t> Called the 'Savage Mountain'; first climbed by Italians in 1954, but not in winter until 2021, by a Nepali team. <d> Pakistan <r>
-Indus <w> longest river of Pakistan <t> It gave its name to a whole subcontinent, and the Harappan civilisation flourished in its valley. <d> Pakistan <r>
-Ganges <w> holy river flowing past Varanasi <t> Hindus believe bathing in it washes away sins; with the Brahmaputra it forms the largest delta on Earth. <d> India <r>
-Taj Mahal <w> white marble mausoleum in Agra <t> Built by Emperor Shah Jahan for his favourite wife, who died in childbirth in 1631. <d> India <r>
-Golden Temple <w> holiest gurdwara of Sikhism, in Amritsar <t> Its community kitchen serves free meals to up to 100,000 people a day. <d> India <r>
-Kangchenjunga <w> third-highest mountain on Earth <t> Climbers traditionally stop just short of its summit out of respect for the local belief that gods live there. <d> India <r>
-Sigiriya <w> rock fortress in central Sri Lanka <t> A 5th-century king built a palace on top of a 180 m rock, entered between the paws of a giant stone lion. <d> Sri Lanka <r>
 Tiger's Nest <w> cliffside monastery above the Paro valley <t> Guru Rinpoche is said to have meditated in a cave here in the 8th century; the monastery clings to a cliff about 900 m above the valley floor. <d> Bhutan <r>
-Sundarbans <w> largest mangrove forest on Earth <t> Spread across the Ganges delta, it is home to Bengal tigers that swim between its islands. <d> Bangladesh <r>
+Angkor Wat <w> largest religious monument on Earth <t> Built in the early 12th century for Vishnu and later used by Buddhists; it appears on the national flag. <d> Cambodia <r>
+Tonle Sap <w> largest lake of Southeast Asia <t> In the rainy season the river draining it reverses its flow, swelling the lake to several times its dry-season size. <d> Cambodia <r>
 Yangtze <w> longest river of Asia <t> Its Three Gorges Dam is the largest power station in the world by capacity. <d> China <r>
 Yellow River <w> second-longest river of China <t> The loess silt it carries gives it its colour; its catastrophic floods earned it the name 'China's Sorrow'. <d> China <r>
 Great Wall <w> fortification across northern China <t> Contrary to a popular myth, it cannot be seen with the naked eye from the Moon; its best-known sections were built of brick under the Ming. <d> China <r>
 Terracotta Army <w> buried clay soldiers near Xi'an <t> Found by farmers digging a well in 1974; about 8,000 life-size figures guard the tomb of the first emperor. <d> China <r>
 Zhangjiajie <w> forest of sandstone pillars in Hunan <t> Its towering pillars inspired the floating mountains in the film 'Avatar', and a glass bridge spans one of its canyons. <d> China <r>
 (Mount) Kailash <w> sacred unclimbed mountain in Tibet <t> Holy to four religions; climbing it is forbidden, so pilgrims walk a 52 km circuit around it instead. <d> China <r>
-Gobi <w> desert of southern Mongolia and northern China <t> In the 1920s Roy Chapman Andrews's expeditions found the first recognised dinosaur eggs here. <d> Mongolia <r>
-(Mount) Fuji <w> highest mountain of Japan <t> A near-perfectly symmetrical volcano of 3,776 m that last erupted in 1707; Hokusai made a famous series of 36 views of it. <d> Japan <r>
-Shinano <w> longest river of Japan <t> Flows about 367 km from the Japanese Alps to the Sea of Japan at Niigata, through one of the country's main rice-growing regions. <d> Japan <r>
-Hallasan <w> highest mountain of South Korea <t> A dormant volcano at the centre of a southern island famous for its women free-divers. <d> South Korea <r>
-(Mount) Paektu <w> highest mountain of the Korean Peninsula <t> A volcano with a crater lake on the Chinese border; official lore claims Kim Jong-il was born on its slopes. <d> North Korea <r>
-Ha Long (Bay) <w> bay of limestone islands in northern Vietnam <t> About 1,600 limestone islands and islets; legend says a family of dragons spat out jewels that became the islands. <d> Vietnam <r>
-Son Doong <w> largest cave on Earth <t> Found by a local man in 1990 and explored in 2009; it has its own jungle and clouds, and a jumbo jet could fly through parts of it. <d> Vietnam <r>
-Mekong <w> longest river of Southeast Asia <t> Rises on the Tibetan Plateau and flows through six countries; its delta is the rice bowl of the country where it reaches the sea. <d> Vietnam <r>
-Angkor Wat <w> largest religious monument on Earth <t> Built in the early 12th century for Vishnu and later used by Buddhists; it appears on the national flag. <d> Cambodia <r>
-Tonle Sap <w> largest lake of Southeast Asia <t> In the rainy season the river draining it reverses its flow, swelling the lake to several times its dry-season size. <d> Cambodia <r>
-Plain of Jars <w> megalithic site of stone vessels in Laos <t> Thousands of huge stone containers up to 3 m tall lie scattered across a plateau, among unexploded bombs from the Vietnam War era. <d> Laos <r>
-Bagan <w> temple-filled plain on the Irrawaddy <t> More than 2,000 Buddhist temples and pagodas survive from a kingdom that built over 10,000 between the 11th and 13th centuries. <d> Myanmar <r>
-Irrawaddy <w> river flowing through Mandalay <t> Its rare river dolphins help fishermen by herding fish into their nets; it flows the length of the country into the Andaman Sea. <d> Myanmar <r>
-Chao Phraya <w> river flowing through Bangkok <t> Called the 'River of Kings', it has carried royal barge processions for centuries. <d> Thailand <r>
-(Mount) Kinabalu <w> highest mountain of Borneo <t> At 4,095 m in Sabah; climbers set off before dawn to reach its granite summit plateau for sunrise. <d> Malaysia <r>
+Forbidden City <w> imperial palace complex in Beijing <t> Home of 24 emperors of the Ming and Qing dynasties until 1912, it is said to have 9,999 rooms. <d> China <r>
+Potala Palace <w> former winter palace of the Dalai Lama in Lhasa <t> Rising thirteen storeys up a hill at about 3,700 m, it was the seat of Tibetan government until 1959. <d> China <r>
+Leshan (Giant Buddha) <w> 71 m stone Buddha carved into a cliff in Sichuan <t> Carved in 713–803 where three rivers meet, to calm the waters for boatmen; the largest stone Buddha on Earth. <d> China <r>
+Mogao (Caves) <w> Buddhist cave temples near Dunhuang <t> In 1900 a monk found a sealed library cave here holding the Diamond Sutra of 868, the oldest dated printed book. <d> China <r>
+Grand Canal <w> longest canal on Earth, from Beijing to Hangzhou <t> Begun in the 5th century BC and extended under the Sui dynasty, it runs about 1,800 km. <d> China <r>
+(Mount) Sinai <w> mountain where Moses received the Ten Commandments <t> Pilgrims climb its 3,750 'Steps of Penitence' at night to watch the sunrise; St Catherine's Monastery lies at its foot. <d> Egypt <r>
+Great Pyramid (of Giza) <w> largest of the three royal tombs on the Giza plateau <t> Built for the pharaoh Khufu around 2560 BC, it was the tallest man-made structure on Earth for about 3,800 years. <d> Egypt <r>
+(Great) Sphinx <w> lion-bodied statue with a human head at Giza <t> Carved from the bedrock around 2500 BC; its missing nose is often blamed on Napoleon's soldiers, but drawings show it was gone before they came. <d> Egypt <r>
+Karnak <w> largest temple complex of ancient Egypt, at Luxor <t> Its Great Hypostyle Hall has 134 giant columns, and it was dedicated mainly to the god Amun. <d> Egypt <r>
+Taj Mahal <w> white marble mausoleum in Agra <t> Built by Emperor Shah Jahan for his favourite wife, who died in childbirth in 1631. <d> India <r>
+Golden Temple <w> holiest gurdwara of Sikhism, in Amritsar <t> Its community kitchen serves free meals to up to 100,000 people a day. <d> India <r>
+Red Fort <w> Mughal sandstone citadel in Old Delhi <t> Built by Shah Jahan in the 1640s; every Independence Day the prime minister raises the flag and speaks from its ramparts. <d> India <r>
+Qutub Minar <w> 73 m fluted brick tower of the Delhi Sultanate <t> The tallest brick tower of its kind in the world, begun around 1199; an iron pillar beside it has barely rusted in 1,600 years. <d> India <r>
+Ajanta (Caves) <w> Buddhist rock-cut caves in Maharashtra famous for ancient murals <t> Abandoned and overgrown for centuries, they were rediscovered in 1819 by a British officer hunting a tiger. <d> India <r>
+Hampi <w> ruined capital of the Vijayanagara Empire in Karnataka <t> Its temples and boulder-strewn landscape were abandoned after the city was sacked in 1565. <d> India <r>
+Khajuraho <w> temple group in Madhya Pradesh famous for erotic sculpture <t> Built by the Chandela dynasty around 950–1050; about 25 of an original 85 temples survive. <d> India <r>
+Hawa Mahal <w> 'Palace of Winds' in Jaipur <t> Its pink sandstone facade has 953 small windows, built so that royal women could watch street life unseen. <d> India <r>
+Bodh Gaya <w> place where the Buddha attained enlightenment <t> The Mahabodhi Temple stands beside a descendant of the fig tree under which he meditated. <d> India <r>
 Borobudur <w> largest Buddhist temple on Earth <t> Built in the 9th century on Java, it lay hidden under volcanic ash and jungle for centuries and was restored with UNESCO's help in 1975–82. <d> Indonesia <r>
 Krakatoa <w> volcano in the Sunda Strait between Java and Sumatra <t> Its 1883 explosion was the loudest sound in recorded history; a new 'child' volcano rose from the sea in its place in 1927. <d> Indonesia <r>
 Komodo <w> Indonesian island famous for its 'dragons' <t> Home of the largest lizard on Earth, which grows to 3 m, hunts deer and buffalo, and has venom in its bite. <d> Indonesia <r>
 (Lake) Toba <w> largest volcanic lake on Earth <t> Fills the caldera of a supereruption about 74,000 years ago; Samosir, the island in its middle, is almost as large as Singapore. <d> Indonesia <r>
 Bali <w> Hindu island of Indonesia <t> On Nyepi, its day of silence, even the airport closes and people stay indoors with the lights off. <d> Indonesia <r>
+Prambanan <w> largest Hindu temple compound in Indonesia <t> Built in the 9th century near Yogyakarta, its tall spires honour Brahma, Vishnu and Shiva, and the Ramayana ballet is staged beside it. <d> Indonesia <r>
+(Mount) Damavand <w> highest mountain of Iran <t> A dormant volcano of about 5,600 m near the capital; in Persian legend the dragon king Zahhak is chained inside it. <d> Iran <r>
+Persepolis <w> ceremonial capital of the Achaemenid Empire <t> Founded by Darius I around 518 BC and burned by Alexander the Great in 330 BC. <d> Iran <r>
+Isfahan <w> Iranian city of the Naqsh-e Jahan Square <t> A Persian saying called it 'half the world'; Shah Abbas I made it his capital in 1598. <d> Iran <r>
+Babylon <w> Hammurabi's capital, south of Baghdad <t> Its blue-tiled Ishtar Gate now stands in a Berlin museum, and its Hanging Gardens were one of the Seven Wonders. <d> Iraq <r>
+Ur <w> Sumerian city of the Great Ziggurat near Nasiriyah <t> The Bible names it as Abraham's birthplace, and Leonard Woolley found its royal tombs full of gold in the 1920s. <d> Iraq <r>
+(Sea of) Galilee <w> lowest freshwater lake on Earth <t> About 210 m below sea level; the Gospels say Jesus walked on its water and calmed a storm on it. <d> Israel <r>
+Masada <w> clifftop fortress in the Judaean Desert <t> Built by King Herod; Jewish rebels held out here against the Roman legions until AD 73 or 74. <d> Israel <r>
+(Mount) Fuji <w> highest mountain of Japan <t> A near-perfectly symmetrical volcano of 3,776 m that last erupted in 1707; Hokusai made a famous series of 36 views of it. <d> Japan <r>
+Shinano <w> longest river of Japan <t> Flows about 367 km from the Japanese Alps to the Sea of Japan at Niigata, through one of the country's main rice-growing regions. <d> Japan <r>
+Himeji (Castle) <w> 'White Heron Castle' in Hyogo <t> The largest original castle in Japan, it survived both Second World War bombing and the 1995 Kobe earthquake. <d> Japan <r>
+Itsukushima (Shrine) <w> Shinto shrine with a 'floating' torii gate on Miyajima <t> At high tide its great red gate seems to float on the sea; traditionally no births or deaths were allowed on the island. <d> Japan <r>
+Atomic Bomb Dome <w> ruined exhibition hall kept as Hiroshima's peace memorial <t> One of the few structures left standing near the hypocentre of the attack of 6 August 1945; UNESCO-listed in 1996. <d> Japan <r>
+Fushimi Inari <w> head shrine of the rice deity, in Kyoto <t> Thousands of vermilion gates donated by businesses form tunnels up a forested mountain, watched over by stone foxes. <d> Japan <r>
+Kinkaku-ji <w> Golden Pavilion temple in Kyoto <t> Covered in gold leaf, it was burned down by a young monk in 1950 and rebuilt in 1955; Yukio Mishima wrote a novel about the arson. <d> Japan <r>
+Petra <w> rock-cut Nabataean city in southern Jordan <t> Its Treasury, carved into rose-red sandstone, appeared in 'Indiana Jones and the Last Crusade'. <d> Jordan <r>
+Wadi Rum <w> red-sand desert valley in southern Jordan <t> T. E. Lawrence passed through it during the Arab Revolt, and films such as 'The Martian' used it to portray Mars. <d> Jordan <r>
+Jerash <w> well-preserved Roman city north of Amman <t> Known in antiquity as Gerasa, one of the Decapolis cities, it has an oval forum and long colonnaded streets. <d> Jordan <r>
+Baikonur <w> first and largest spaceport, in the Kazakh steppe <t> Yuri Gagarin was launched from here in 1961; Russia leases the site and the town around it. <d> Kazakhstan <r>
+(Lake) Issyk-Kul <w> largest lake of Kyrgyzstan <t> Lying at about 1,600 m among snowy mountains, it never freezes because its water is slightly salty. <d> Kyrgyzstan <r>
+Plain of Jars <w> megalithic site of stone vessels in Laos <t> Thousands of huge stone containers up to 3 m tall lie scattered across a plateau, among unexploded bombs from the Vietnam War era. <d> Laos <r>
+Luang Prabang <w> former royal capital of Laos <t> Every dawn hundreds of saffron-robed monks walk its streets collecting alms of sticky rice. <d> Laos <r>
+Baalbek <w> Roman temple complex in Lebanon's Beqaa Valley <t> Its foundations include stone blocks of about 800 tonnes, among the largest ever moved by humans. <d> Lebanon <r>
+(Mount) Kinabalu <w> highest mountain of Borneo <t> At 4,095 m in Sabah; climbers set off before dawn to reach its granite summit plateau for sunrise. <d> Malaysia <r>
+Batu Caves <w> Hindu cave temples north of Kuala Lumpur <t> A 42.7 m golden statue of Lord Murugan stands before 272 rainbow-painted steps. <d> Malaysia <r>
+Karakorum <w> Mongol imperial capital in the Orkhon Valley <t> Made the capital by Genghis Khan's son Ögedei; a silver tree fountain at its palace poured out drinks such as fermented mare's milk. <d> Mongolia <r>
+Bagan <w> temple-filled plain in central Myanmar <t> More than 2,000 Buddhist temples and pagodas survive from a kingdom that built over 10,000 between the 11th and 13th centuries. <d> Myanmar <r>
+Irrawaddy <w> river flowing through Mandalay <t> Its rare river dolphins help fishermen by herding fish into their nets; it flows the length of the country into the Andaman Sea. <d> Myanmar <r>
+Shwedagon (Pagoda) <w> gilded stupa in Yangon <t> Covered in gold plates and topped with thousands of diamonds, it is said to enshrine eight hairs of the Buddha. <d> Myanmar <r>
+Annapurna <w> first 8,000 m peak ever climbed <t> A French expedition reached its summit in 1950; it has long had one of the highest death rates of the world's tallest peaks. <d> Nepal <r>
+Lumbini <w> birthplace of the Buddha <t> Emperor Ashoka put up a stone pillar here in 249 BC to mark the spot of a famous birth. <d> Nepal <r>
+Mohenjo-daro <w> Bronze Age city in Sindh, Pakistan <t> Built around 2500 BC with a grid of streets, drains and a Great Bath; its name is often translated as 'mound of the dead'. <d> Pakistan <r>
 Mayon <w> near-perfect cone volcano in Albay <t> Famous for its symmetrical cone; its 1814 eruption buried the town of Cagsawa, leaving only the church belfry standing. <d> Philippines <r>
 Chocolate Hills <w> grassy mounds of Bohol <t> More than 1,200 round hills turn brown in the dry season; a legend says they are the dried tears of a heartbroken giant. <d> Philippines <r>
 (Mount) Pinatubo <w> Luzon volcano that erupted catastrophically in 1991 <t> After about 500 years of quiet, its eruption was the second-largest of the 20th century and cooled the planet by about half a degree. <d> Philippines <r>
 Taal <w> volcano island in a lake in Batangas <t> Its eruption in January 2020 forced hundreds of thousands of people to evacuate; the lake around it fills an older, much larger caldera. <d> Philippines <r>
 Banaue (Rice Terraces) <w> mountain rice terraces of Ifugao <t> Carved into the mountainsides by hand over centuries and often called the eighth wonder of the world. <d> Philippines <r>
 (Mount) Apo <w> highest mountain of the Philippines <t> A dormant volcano of about 2,954 m on Mindanao, home of the country's national bird, the giant monkey-eating eagle. <d> Philippines <r>
+Corregidor <w> fortified island at the mouth of Manila Bay <t> US and Filipino forces held out here until May 1942; MacArthur escaped from it in March and soon vowed 'I shall return'. <d> Philippines <r>
+Magellan's Cross <w> Christian relic from 1521 kept in a kiosk in Cebu City <t> Planted by Portuguese and Spanish explorers in April 1521 at the first Christian baptisms in the islands; the original is said to lie inside a newer one of tindalo wood. <d> Philippines <r>
+Rub' al Khali <w> largest sand desert of the Arabian Peninsula <t> The largest continuous sand desert on Earth; the explorer Wilfred Thesiger crossed it twice in the 1940s. <d> Saudi Arabia <r>
+Hegra <w> Nabataean tomb city near AlUla <t> The first UNESCO World Heritage Site of its country, with over 100 monumental tombs carved into sandstone outcrops. <d> Saudi Arabia <r>
+Hallasan <w> highest mountain of South Korea <t> A dormant volcano at the centre of a southern island famous for its women free-divers. <d> South Korea <r>
+Sigiriya <w> rock fortress in central Sri Lanka <t> A 5th-century king built a palace on top of a 180 m rock, entered between the paws of a giant stone lion. <d> Sri Lanka <r>
+Temple of the Tooth <w> Buddhist temple in Kandy that holds a relic of the Buddha <t> It guards the country's most sacred relic, carried through the city on an elephant every year in the Esala Perahera festival. <d> Sri Lanka <r>
+Adam's Peak <w> sacred mountain of Sri Lanka with a 'footprint' on its summit <t> A rock hollow at the top is revered as the footprint of the Buddha, of Shiva or of the first man, depending on the pilgrim's faith. <d> Sri Lanka <r>
+Palmyra <w> ancient caravan city in the Syrian desert <t> Queen Zenobia ruled an empire from it in the 3rd century; ISIS blew up several of its temples in 2015. <d> Syria <r>
+Krak des Chevaliers <w> Crusader castle in western Syria <t> Held by the Knights Hospitaller from 1142 to 1271; T. E. Lawrence admired it as perhaps the finest castle in the world. <d> Syria <r>
+Chao Phraya <w> river flowing through Bangkok <t> Called the 'River of Kings', it has carried royal barge processions for centuries. <d> Thailand <r>
+Ayutthaya <w> former Siamese capital north of Bangkok <t> Sacked by the Burmese in 1767; a Buddha head entwined in the roots of a fig tree is its most famous sight. <d> Thailand <r>
+Kwai (Bridge) <w> Second World War railway bridge at Kanchanaburi <t> Prisoners of war built it for the Burma 'Death Railway'; a 1957 film about it won seven Oscars. <d> Thailand <r>
+Darvaza <w> burning gas crater in the Karakum Desert <t> Nicknamed the 'Door to Hell', it is said to have been set alight by Soviet geologists in 1971 and has burned ever since. <d> Turkmenistan <r>
+(Mount) Ararat <w> highest mountain of Türkiye <t> A snow-capped dormant volcano of 5,137 m; tradition says Noah's Ark came to rest on it, and it is the national symbol of a neighbouring country. <d> Türkiye <r>
+Bosphorus <w> strait dividing Istanbul between Europe and Asia <t> About 30 km long and under 1 km wide at its narrowest, it links the Black Sea to the Sea of Marmara. <d> Türkiye <r>
+Cappadocia <w> region of fairy chimneys and hot-air balloons in central Anatolia <t> Early Christians carved churches and underground cities up to eight levels deep into its soft volcanic rock. <d> Türkiye <r>
+Pamukkale <w> white travertine terraces in western Türkiye <t> Its name means 'cotton castle'; above the terraces, visitors swim among sunken Roman columns in the ruins of Hierapolis. <d> Türkiye <r>
+Göbekli Tepe <w> oldest known monumental temple site <t> Built around 9500 BC by hunter-gatherers, some 6,000 years before Stonehenge and before farming began. <d> Türkiye <r>
+Burj Khalifa <w> tallest building on Earth, in Dubai <t> At 828 m it has held the record since 2010; Tom Cruise climbed its outside in a 'Mission: Impossible' film. <d> United Arab Emirates <r>
+Samarkand <w> Silk Road city of Uzbekistan that was Timur's capital <t> Its Registan square is framed by three tile-covered madrasas, and Ulugh Beg built a great observatory here in the 1420s. <d> Uzbekistan <r>
+Khiva <w> walled oasis city of Itchan Kala in Uzbekistan <t> Once the centre of a khanate and its slave market; its unfinished turquoise-tiled Kalta Minor was meant to be the tallest minaret in the Muslim world. <d> Uzbekistan <r>
+Ha Long (Bay) <w> bay of limestone islands in northern Vietnam <t> About 1,600 limestone islands and islets; legend says a family of dragons spat out jewels that became the islands. <d> Vietnam <r>
+Son Doong <w> largest cave on Earth <t> Found by a local man in 1990 and explored in 2009; it has its own jungle and clouds, and a jumbo jet could fly through parts of it. <d> Vietnam <r>
+Cu Chi (Tunnels) <w> Viet Cong tunnel network near Ho Chi Minh City <t> Over 120 km of narrow tunnels with kitchens, hospitals and booby traps; tourists can now crawl through widened sections. <d> Vietnam <r>
+Hoi An <w> lantern-lit old trading port in central Vietnam <t> Its Japanese Covered Bridge dates from the 1590s, and silk lanterns light its streets during full-moon festivals. <d> Vietnam <r>
+Hue <w> former imperial capital of the Nguyen dynasty <t> Its walled citadel on the Perfume River was heavily damaged during the 1968 Tet Offensive. <d> Vietnam <r>
+Socotra <w> Yemeni island famous for its unique plants <t> About a third of its plants grow nowhere else, including umbrella-shaped trees that bleed red resin. <d> Yemen <r>
+Shibam <w> walled town of mud-brick high-rises in Hadhramaut <t> Called the 'Manhattan of the desert', its tower houses of five to eleven storeys date mostly from the 16th century. <d> Yemen <r>
+# --- Asia: shared between countries ---
+Euphrates <w> longest river of Western Asia <t> With its twin river it framed ancient Mesopotamia; Babylon stood on its banks. <d>
+Tigris <w> river flowing through Baghdad and Mosul <t> The eastern of Mesopotamia's two great rivers; the Assyrian capital Nineveh stood on its banks. <d>
+Dead Sea <w> lowest point on land on Earth <t> Its shore lies more than 430 m below sea level, and its water is so salty that swimmers float without effort. <d>
+Jordan <w> river where Jesus is said to have been baptised <t> Fed by springs below Mount Hermon, it flows through the Sea of Galilee and ends in a salt lake with no outlet. <d>
+Caspian (Sea) <w> largest lake on Earth <t> Called a sea, it is the largest enclosed body of water on Earth and the main home of the beluga sturgeon and its caviar. <d>
+Aral (Sea) <w> shrunken lake on the Kazakhstan–Uzbekistan border <t> Once the fourth-largest lake on Earth, it shrank to about a tenth of its size after Soviet irrigation diverted its rivers, leaving ships stranded in the desert. <d>
+(Mount) Everest <w> highest mountain on Earth <t> First climbed in 1953 by Edmund Hillary and Tenzing Norgay; its height was officially set at 8,848.86 m in 2020. <d>
+K2 <w> second-highest mountain on Earth <t> Called the 'Savage Mountain'; first climbed by Italians in 1954, but not in winter until 2021, by a Nepali team. <d>
+Indus <w> longest river of Pakistan <t> It gave its name to a whole subcontinent, and the Harappan civilisation flourished in its valley. <d>
+Ganges <w> holy river flowing past Varanasi <t> Hindus believe bathing in it washes away sins; with the Brahmaputra it forms the largest delta on Earth. <d>
+Kangchenjunga <w> third-highest mountain on Earth <t> Climbers traditionally stop just short of its summit out of respect for the local belief that gods live there. <d>
+Sundarbans <w> largest mangrove forest on Earth <t> Spread across the Ganges delta, it is home to Bengal tigers that swim between its islands. <d>
+Gobi <w> desert of southern Mongolia and northern China <t> In the 1920s Roy Chapman Andrews's expeditions found the first recognised dinosaur eggs here. <d>
+(Mount) Paektu <w> highest mountain of the Korean Peninsula <t> A volcano with a crater lake on the Chinese border; official lore claims Kim Jong-il was born on its slopes. <d>
+Mekong <w> longest river of Southeast Asia <t> Rises on the Tibetan Plateau and flows through six countries; its delta is the rice bowl of the country where it reaches the sea. <d>
+Khyber Pass <w> mountain route through the Spin Ghar range between Pakistan and Afghanistan <t> Mughal and British armies marched through it, and a railway built in the 1920s crosses it through 34 tunnels. <d>
+Panmunjom <w> truce village in the Korean Demilitarized Zone <t> The 1953 armistice was signed here, and in 2018 the leaders of the two Koreas stepped across the border line together. <d>
 
 # ===== Places: Africa =====
-Nile <w> longest river of Africa <t> Its two main branches meet at Khartoum; whether it or the Amazon is the longest river on Earth is still disputed. <d> Egypt <r>
+Okavango (Delta) <w> inland delta of Botswana <t> A river that never reaches the sea, spreading out into the Kalahari and evaporating, creating a wildlife paradise. <d> Botswana <r>
+Kalahari <w> semi-desert covering most of Botswana <t> The San people have lived in it for tens of thousands of years; its lions are known for their black manes. <d> Botswana <r>
 Abu Simbel <w> temples of Ramesses II in Nubia <t> In the 1960s both temples were cut into blocks and moved 65 m higher to escape the rising waters of Lake Nasser. <d> Egypt <r>
 Valley of the Kings <w> royal burial ground near Luxor <t> Howard Carter found Tutankhamun's almost intact tomb here in 1922. <d> Egypt <r>
 Suez (Canal) <w> canal linking the Mediterranean and the Red Sea <t> Opened in 1869; in March 2021 the container ship Ever Given blocked it for six days. <d> Egypt <r>
-Sahara <w> largest hot desert on Earth <t> Covers about 9 million sq km; some 6,000 years ago it was green, with lakes, hippos and crocodiles. <d> Algeria <r>
-Toubkal <w> highest mountain of North Africa <t> At 4,167 m in the High Atlas; most climbers start from the village of Imlil. <d> Morocco <r>
-Chefchaouen <w> blue-painted town in the Rif mountains <t> Founded in 1471 as a small fortress; the walls and alleys of its medina are painted in shades of blue. <d> Morocco <r>
-Timbuktu <w> desert city of manuscripts in Mali <t> A medieval centre of Islamic learning whose name became a byword for the end of the world; its mud mosques are UNESCO-listed. <d> Mali <r>
-Niger <w> river flowing through Bamako and Niamey <t> Flows in a great boomerang arc, first away from the sea towards the Sahara near Timbuktu, then south to a vast delta. <d> Mali <r>
-(Lake) Chad <w> shrinking Sahel lake bordered by four countries <t> Once one of the largest lakes in Africa, it has shrunk by about 90% since the 1960s. <d> Chad <r>
-(Lake) Retba <w> pink lake near Dakar <t> Salt-loving algae turn it pink; workers who harvest salt from it rub shea butter on their skin for protection. <d> Senegal <r>
-(Lake) Volta <w> largest artificial lake on Earth by area <t> Created in 1965 by the Akosombo Dam, it covers about 3.6% of the country, and drowned forests still stand beneath it. <d> Ghana <r>
 Lalibela <w> rock-hewn churches of Ethiopia <t> Eleven medieval churches carved downwards out of solid rock, meant by a 12th–13th century king as a 'New Jerusalem'. <d> Ethiopia <r>
 Ras Dashen <w> highest mountain of Ethiopia <t> At about 4,550 m in the Simien Mountains, home of gelada monkeys and the rare Walia ibex. <d> Ethiopia <r>
 Danakil (Depression) <w> salt-flat depression in Ethiopia's Afar region <t> One of the hottest places on Earth, over 100 m below sea level, with acid springs coloured yellow and green; camel caravans still carry salt slabs from it. <d> Ethiopia <r>
+Aksum <w> ancient Ethiopian capital of giant stelae <t> One of its granite obelisks was taken to Rome in 1937 and returned in 2005; tradition says the Ark of the Covenant is kept here. <d> Ethiopia <r>
+(Lake) Volta <w> largest artificial lake on Earth by area <t> Created in 1965 by the Akosombo Dam, it covers about 3.6% of the country, and drowned forests still stand beneath it. <d> Ghana <r>
+Cape Coast Castle <w> former slave-trade fort on Ghana's Atlantic shore <t> Enslaved Africans were held in its dungeons before shipment across the Atlantic; Barack Obama visited it in 2009. <d> Ghana <r>
 (Mount) Kenya <w> second-highest mountain of Africa <t> At 5,199 m, just south of the Equator; the country was named after it. <d> Kenya <r>
-(Lake) Turkana <w> largest desert lake on Earth <t> Called the 'Jade Sea' for its colour; the 1.5-million-year-old skeleton of a boy was found near its shore. <d> Kenya <r>
+Leptis Magna <w> Roman city in Libya, birthplace of Septimius Severus <t> Its four-way arch, grand forum and seaside theatre were preserved under sand for centuries. <d> Libya <r>
+Avenue of the Baobabs <w> dirt road lined with giant trees near Morondava <t> About two dozen trees up to 800 years old line a dirt road; their species grows only on this island. <d> Madagascar <r>
+Timbuktu <w> desert city of manuscripts in Mali <t> A medieval centre of Islamic learning whose name became a byword for the end of the world; its mud mosques are UNESCO-listed. <d> Mali <r>
+Djenne <w> Malian town with the largest mud-brick building on Earth <t> The walls of its Great Mosque must be replastered with mud every year in a festival in which the whole town takes part. <d> Mali <r>
+Toubkal <w> highest mountain of North Africa <t> At 4,167 m in the High Atlas; most climbers start from the village of Imlil. <d> Morocco <r>
+Chefchaouen <w> blue-painted town in the Rif mountains <t> Founded in 1471 as a small fortress; the walls and alleys of its medina are painted in shades of blue. <d> Morocco <r>
+Ait Benhaddou <w> fortified clay village on the old caravan route to Marrakesh <t> Its mud-brick kasbahs have starred in films such as 'Gladiator' and 'Game of Thrones'. <d> Morocco <r>
+Kolmanskop <w> diamond-mining ghost town near Lüderitz <t> Abandoned in the 1950s, its once-luxurious houses are now filled with desert sand. <d> Namibia <r>
+(Lake) Retba <w> pink lake near Dakar <t> Salt-loving algae turn it pink; workers who harvest salt from it rub shea butter on their skin for protection. <d> Senegal <r>
+Goree <w> island off Dakar with the House of Slaves <t> Its 'Door of No Return' symbolises the Atlantic slave trade; Pope John Paul II asked forgiveness here in 1992. <d> Senegal <r>
+Table Mountain <w> flat-topped mountain above Cape Town <t> Often draped in a white cloud spilling over its edge; it is the only land feature that has given its name to a constellation, Mensa. <d> South Africa <r>
+Cape of Good Hope <w> rocky headland on the peninsula south of Cape Town <t> Bartolomeu Dias rounded it in 1488 and first named it after storms; contrary to popular belief, it is not the southernmost point of Africa. <d> South Africa <r>
+Robben Island <w> former prison island in Table Bay <t> Nelson Mandela spent 18 of his 27 prison years here; earlier it served as a leper colony. <d> South Africa <r>
+Sterkfontein (Caves) <w> cave where 'Mrs Ples' was found, near Johannesburg <t> The almost complete 'Little Foot' skeleton, over 3 million years old, was excavated here over two decades. <d> South Africa <r>
+Meroe <w> largest pyramid field of ancient Kush, in Sudan <t> Nearly 200 steep-sided pyramids; an Italian treasure hunter blew the tops off several of them in the 1830s looking for gold. <d> Sudan <r>
 Serengeti <w> Tanzanian plains of the great migration <t> Each year about 1.5 million wildebeest circle through it and the Maasai Mara in search of grass. <d> Tanzania <r>
 Ngorongoro <w> volcanic crater in northern Tanzania <t> A collapsed volcano whose crater floor, about 20 km across, teems with lions, rhinos and elephants. <d> Tanzania <r>
 (Mount) Kilimanjaro <w> highest mountain of Africa <t> A free-standing volcano of 5,895 m near the Equator, whose summit glaciers are vanishing; Hemingway wrote a story about its snows. <d> Tanzania <r>
-(Lake) Tanganyika <w> longest freshwater lake on Earth <t> About 670 km long and the second-deepest lake on Earth; Stanley found Livingstone on its shore at Ujiji in 1871. <d> Tanzania <r>
 Zanzibar <w> spice-island archipelago off Tanzania <t> Freddie Mercury was born here; in 1896 it fought the shortest war in history, against Britain, lasting under 40 minutes. <d> Tanzania <r>
-Lake Victoria <w> largest lake of Africa <t> Explorer John Speke identified it in 1858 as the source of the Nile; it is shared by three countries. <d> Uganda <r>
+Olduvai (Gorge) <w> fossil-rich ravine in northern Tanzania <t> Mary and Louis Leakey found early human fossils and stone tools here, and the oldest stone-tool industry is named after it. <d> Tanzania <r>
+El Djem <w> Roman amphitheatre in eastern Tunisia <t> Built in the 3rd century for about 35,000 spectators, it was later used by locals as a fortress and a quarry. <d> Tunisia <r>
 Bwindi <w> 'Impenetrable' forest of south-western Uganda <t> Home to about half of all the mountain gorillas left on Earth. <d> Uganda <r>
-(Lake) Malawi <w> third-largest lake of Africa <t> Home to more fish species than any other lake, mostly colourful cichlids; Livingstone called it the 'lake of stars'. <d> Malawi <r>
-Congo <w> deepest river on Earth <t> Over 220 m deep in places, it crosses the Equator twice; Joseph Conrad set 'Heart of Darkness' on it. <d> Democratic Republic of the Congo <r>
-Zambezi <w> longest east-flowing river of Africa <t> Its Kariba and Cahora Bassa dams created two of the largest artificial lakes in Africa. <d> Zambia <r>
-Victoria Falls <w> waterfall on the Zambezi between Zambia and Zimbabwe <t> Its local name means 'the smoke that thunders'; David Livingstone was the first European to see it, in 1855. <d> Zimbabwe <r>
-Okavango (Delta) <w> inland delta of Botswana <t> A river that never reaches the sea, spreading out into the Kalahari and evaporating, creating a wildlife paradise. <d> Botswana <r>
-Kalahari <w> semi-desert covering most of Botswana <t> The San people have lived in it for tens of thousands of years; its lions are known for their black manes. <d> Botswana <r>
-Namib <w> oldest desert on Earth <t> Its red dunes at Sossusvlei are among the tallest on Earth, and fog from the cold Atlantic keeps its wildlife alive. <d> Namibia <r>
-Table Mountain <w> flat-topped mountain above Cape Town <t> Often draped in a white cloud spilling over its edge; it is the only land feature that has given its name to a constellation, Mensa. <d> South Africa <r>
-Cape of Good Hope <w> rocky headland on the peninsula south of Cape Town <t> Bartolomeu Dias rounded it in 1488 and first named it after storms; contrary to popular belief, it is not the southernmost point of Africa. <d> South Africa <r>
-Avenue of the Baobabs <w> dirt road lined with giant trees near Morondava <t> About two dozen trees up to 800 years old line a dirt road; their species grows only on this island. <d> Madagascar <r>
+Great Zimbabwe <w> medieval stone city near Masvingo <t> Its dry-stone walls, up to 11 m high, were built without mortar between the 11th and 15th centuries; a soapstone bird found here is a national emblem. <d> Zimbabwe <r>
+# --- Africa: shared between countries ---
+Nile <w> longest river of Africa <t> Its two main branches meet at Khartoum; whether it or the Amazon is the longest river on Earth is still disputed. <d>
+Sahara <w> largest hot desert on Earth <t> Covers about 9 million sq km; some 6,000 years ago it was green, with lakes, hippos and crocodiles. <d>
+Niger <w> river flowing through Bamako and Niamey <t> Flows in a great boomerang arc, first away from the sea towards the Sahara near Timbuktu, then south to a vast delta. <d>
+(Lake) Chad <w> shrinking Sahel lake bordered by four countries <t> Once one of the largest lakes in Africa, it has shrunk by about 90% since the 1960s. <d>
+(Lake) Turkana <w> largest desert lake on Earth <t> Called the 'Jade Sea' for its colour; the 1.5-million-year-old skeleton of a boy was found near its shore. <d>
+(Lake) Tanganyika <w> longest freshwater lake on Earth <t> About 670 km long and the second-deepest lake on Earth; Stanley found Livingstone on its shore at Ujiji in 1871. <d>
+Lake Victoria <w> largest lake of Africa <t> Explorer John Speke identified it in 1858 as the source of the Nile; it is shared by three countries. <d>
+(Lake) Malawi <w> third-largest lake of Africa <t> Home to more fish species than any other lake, mostly colourful cichlids; Livingstone called it the 'lake of stars'. <d>
+Congo <w> deepest river on Earth <t> Over 220 m deep in places, it crosses the Equator twice; Joseph Conrad set 'Heart of Darkness' on it. <d>
+Zambezi <w> longest east-flowing river of Africa <t> Its Kariba and Cahora Bassa dams created two of the largest artificial lakes in Africa. <d>
+Victoria Falls <w> great waterfall on the border of Zambia and Zimbabwe <t> Its local name means 'the smoke that thunders'; David Livingstone was the first European to see it, in 1855. <d>
+Namib <w> oldest desert on Earth <t> Its red dunes at Sossusvlei are among the tallest on Earth, and fog from the cold Atlantic keeps its wildlife alive. <d>
 
 # ===== Places: North and Central America, Caribbean =====
+Great Blue Hole <w> giant marine sinkhole off Belize <t> A circular sinkhole over 300 m across and about 125 m deep, made famous by Jacques Cousteau in 1971. <d> Belize <r>
+Mackenzie <w> longest river of Canada <t> Flows north from Great Slave Lake to the Beaufort Sea in the Arctic Ocean; in winter, ice roads run on its frozen surface. <d> Canada <r>
+(Mount) Logan <w> highest mountain of Canada <t> At 5,959 m in the Yukon, it is thought to have the largest base circumference of any non-volcanic mountain on Earth. <d> Canada <r>
+(Bay of) Fundy <w> bay with the highest tides on Earth <t> Twice a day its tides rise by up to about 16 m as some 100 billion tonnes of seawater flow in and out. <d> Canada <r>
+L'Anse aux Meadows <w> Viking settlement site in Newfoundland <t> The only confirmed Norse site in North America, built about 1,000 years ago, some five centuries before Columbus. <d> Canada <r>
+CN Tower <w> 553 m communications tower in Toronto <t> The tallest free-standing structure in the world from 1975 to 2007; visitors can walk on a ledge around its outside, tied on with a harness. <d> Canada <r>
+Bay of Pigs <w> bay of the failed 1961 invasion of Cuba <t> About 1,400 CIA-trained exiles landed here in April 1961 and were defeated within three days. <d> Cuba <r>
+Pico Duarte <w> highest mountain of the Caribbean <t> At about 3,100 m in the Cordillera Central, it is named after a founding father of the country. <d> Dominican Republic <r>
+Tikal <w> Maya city in the jungle of Guatemala <t> Its temples rising above the rainforest appeared as a rebel base in the first 'Star Wars' film. <d> Guatemala <r>
+Citadelle Laferrière <w> largest fortress in the Americas, in northern Haiti <t> King Henri Christophe had it built after independence, with some 365 cannons, to repel a French return. <d> Haiti <r>
+Copan <w> Maya city in western Honduras <t> Famous for its finely carved stelae and the Hieroglyphic Stairway, the longest known Maya inscription. <d> Honduras <r>
+(Pico de) Orizaba <w> highest mountain of Mexico <t> A dormant volcano of 5,636 m, the third-highest peak in North America; its Aztec name means 'star mountain'. <d> Mexico <r>
+Chichen Itza <w> Maya city in Yucatán <t> At the equinoxes, shadows on the steps of its pyramid form a serpent that seems to slither down. <d> Mexico <r>
+Teotihuacan <w> ancient city of the Pyramids of the Sun and Moon <t> Around AD 500 it was one of the largest cities on Earth; the Aztecs, finding its ruins, believed the gods had been created there. <d> Mexico <r>
+Palenque <w> Maya city in Chiapas <t> In 1952 archaeologists found the tomb of King Pakal under its Temple of the Inscriptions, with a jade death mask. <d> Mexico <r>
+(Lake) Nicaragua <w> largest lake of Central America <t> Bull sharks swim up into it from the Caribbean, and its island Ometepe is formed by two volcanoes. <d> Nicaragua <r>
+Panama Canal <w> canal linking the Atlantic and Pacific oceans <t> Opened in 1914; locks lift ships 26 m to Gatun Lake, and the US handed it over in 1999. <d> Panama <r>
+Pitons <w> twin volcanic spires of Saint Lucia <t> Two volcanic plugs rising over 700 m straight from the sea; they are pictured on the national flag. <d> Saint Lucia <r>
 Denali <w> highest mountain of North America <t> At 6,190 m in Alaska, it has the largest base-to-peak rise of any mountain entirely on land; in 2025 its official US name was switched to a president's name. <d> United States <r>
 Grand Canyon <w> gorge carved by the Colorado River in Arizona <t> Up to 1.8 km deep, exposing nearly 2 billion years of rock; John Wesley Powell led the first known boat expedition through it in 1869. <d> United States <r>
 Mississippi <w> river flowing through New Orleans <t> With its main tributary it forms the fourth-longest river system on Earth; Mark Twain worked as a steamboat pilot on it. <d> United States <r>
 Missouri <w> longest river of the United States <t> Lewis and Clark followed it upstream in 1804–05; it joins its more famous partner just north of St. Louis. <d> United States <r>
-(Lake) Superior <w> largest freshwater lake on Earth by area <t> The largest of the Great Lakes; the freighter Edmund Fitzgerald sank in a storm on it in 1975. <d> United States <r>
 Yellowstone <w> first national park in the world <t> Founded in 1872 on top of a supervolcano; its geyser Old Faithful erupts roughly every 90 minutes. <d> United States <r>
 Death Valley <w> hottest place on Earth <t> Holds the highest reliably recorded air temperature, 56.7 C at Furnace Creek in 1913, and the lowest point in North America. <d> United States <r>
 (Mount) Rushmore <w> mountain carved with four US presidents' faces <t> Carved in 1927–41 into granite in South Dakota's Black Hills, on land sacred to the Lakota. <d> United States <r>
 Statue of Liberty <w> copper statue in New York Harbor <t> A gift from France unveiled in 1886; Gustave Eiffel designed its internal iron framework. <d> United States <r>
 Golden Gate (Bridge) <w> suspension bridge at the entrance of San Francisco Bay <t> Painted 'International Orange'; when it opened in 1937 it had the longest suspension span in the world. <d> United States <r>
 Mauna Kea <w> tallest mountain on Earth measured from base to peak <t> Measured from the sea floor it is over 10,000 m tall, and its summit hosts some of the largest telescopes on Earth. <d> United States <r>
-Niagara (Falls) <w> waterfalls on the Canada–US border <t> In 1901 a 63-year-old teacher, Annie Edson Taylor, became the first person to go over them in a barrel and survive. <d> Canada <r>
-St. Lawrence <w> river linking the Great Lakes to the Atlantic <t> Jacques Cartier sailed up it in 1535; since 1959 its seaway has let ocean ships reach the heart of the continent. <d> Canada <r>
-Mackenzie <w> longest river of Canada <t> Flows north from Great Slave Lake to the Beaufort Sea in the Arctic Ocean; in winter, ice roads run on its frozen surface. <d> Canada <r>
-(Mount) Logan <w> highest mountain of Canada <t> At 5,959 m in the Yukon, it is thought to have the largest base circumference of any non-volcanic mountain on Earth. <d> Canada <r>
-(Bay of) Fundy <w> bay with the highest tides on Earth <t> Twice a day its tides rise by up to about 16 m as some 100 billion tonnes of seawater flow in and out. <d> Canada <r>
-(Pico de) Orizaba <w> highest mountain of Mexico <t> A dormant volcano of 5,636 m, the third-highest peak in North America; its Aztec name means 'star mountain'. <d> Mexico <r>
-Chichen Itza <w> Maya city in Yucatán <t> At the equinoxes, shadows on the steps of its pyramid form a serpent that seems to slither down. <d> Mexico <r>
-Teotihuacan <w> ancient city of the Pyramids of the Sun and Moon <t> Around AD 500 it was one of the largest cities on Earth; the Aztecs, finding its ruins, believed the gods had been created there. <d> Mexico <r>
-Rio Grande <w> river forming the US–Mexico border in Texas <t> Known on its southern bank as the Río Bravo, it runs along the border from El Paso to the Gulf. <d> Mexico <r>
-Tikal <w> Maya city in the jungle of Guatemala <t> Its temples rising above the rainforest appeared as a rebel base in the first 'Star Wars' film. <d> Guatemala <r>
-Great Blue Hole <w> giant marine sinkhole off Belize <t> A circular sinkhole over 300 m across and about 125 m deep, made famous by Jacques Cousteau in 1971. <d> Belize <r>
-(Lake) Nicaragua <w> largest lake of Central America <t> Bull sharks swim up into it from the Caribbean, and its island Ometepe is formed by two volcanoes. <d> Nicaragua <r>
-Panama Canal <w> canal linking the Atlantic and Pacific oceans <t> Opened in 1914; locks lift ships 26 m to Gatun Lake, and the US handed it over in 1999. <d> Panama <r>
-Pitons <w> twin volcanic spires of Saint Lucia <t> Two volcanic plugs rising over 700 m straight from the sea; they are pictured on the national flag. <d> Saint Lucia <r>
-Pico Duarte <w> highest mountain of the Caribbean <t> At about 3,100 m in the Cordillera Central, it is named after a founding father of the country. <d> Dominican Republic <r>
+Alcatraz <w> former federal prison island in San Francisco Bay <t> Al Capone was held here; three men escaped in 1962 on a raft made of raincoats and were never found. <d> United States <r>
+Independence Hall <w> Philadelphia building where the founding documents of the US were adopted <t> Both the 1776 declaration and the 1787 Constitution were debated and signed here; the cracked Liberty Bell hangs across the street. <d> United States <r>
+Hoover Dam <w> concrete dam on the Colorado River at the Nevada–Arizona border <t> Completed in 1936, it holds back Lake Mead, the largest reservoir in the US by capacity. <d> United States <r>
+Pearl Harbor <w> US naval base on Oahu <t> The surprise Japanese attack of 7 December 1941 brought the US into the Second World War; the USS Arizona still lies on its seabed. <d> United States <r>
+Gettysburg <w> Pennsylvania battlefield of July 1863 <t> The bloodiest battle of the American Civil War; months later Lincoln gave a famous two-minute address here. <d> United States <r>
+Empire State Building <w> Art Deco skyscraper on Fifth Avenue in Manhattan <t> The tallest building in the world from 1931 to 1970; King Kong climbed it in the 1933 film. <d> United States <r>
+Mesa Verde <w> Ancestral Puebloan cliff dwellings in Colorado <t> Its Cliff Palace has about 150 rooms built under an overhang around 1200; the area was abandoned by about 1300. <d> United States <r>
+Kitty Hawk <w> North Carolina site of the Wright brothers' first powered flight <t> On 17 December 1903 a powered aeroplane flew here for 12 seconds; strictly, the flights took place at nearby Kill Devil Hills. <d> United States <r>
+# --- North and Central America, Caribbean: shared between countries ---
+(Lake) Superior <w> largest freshwater lake on Earth by area <t> The largest of the Great Lakes; the freighter Edmund Fitzgerald sank in a storm on it in 1975. <d>
+Niagara (Falls) <w> waterfalls on the Canada–US border <t> In 1901 a 63-year-old teacher, Annie Edson Taylor, became the first person to go over them in a barrel and survive. <d>
+St. Lawrence <w> river linking the Great Lakes to the Atlantic <t> Jacques Cartier sailed up it in 1535; since 1959 its seaway has let ocean ships reach the heart of the continent. <d>
+Rio Grande <w> river forming the US–Mexico border in Texas <t> Known on its southern bank as the Río Bravo, it runs along the border from El Paso to the Gulf. <d>
 
 # ===== Places: South America =====
 Aconcagua <w> highest mountain of the Americas <t> At 6,961 m in the Andes, the highest peak outside Asia; its normal route needs no technical climbing. <d> Argentina <r>
-Iguazu (Falls) <w> waterfalls on the Argentina–Brazil border <t> About 275 separate drops; Eleanor Roosevelt is said to have exclaimed 'Poor Niagara!' on seeing them. <d> Argentina <r>
 Perito Moreno <w> glacier near El Calafate in Patagonia <t> One of the few glaciers that is not retreating; every few years its ice dam bursts spectacularly into Lake Argentino. <d> Argentina <r>
-Rio de la Plata <w> estuary between Buenos Aires and Montevideo <t> Formed by the Paraná and Uruguay rivers, it is up to 220 km wide, the widest estuary on Earth. <d> Argentina <r>
-Amazon <w> largest river on Earth by discharge <t> Carries about a fifth of all river water reaching the oceans, yet no bridge crosses its main course. <d> Brazil <r>
+Cueva de las Manos <w> Patagonian cave with stencilled hand prints <t> Hundreds of hand outlines, mostly of left hands, were sprayed on its walls between about 9,000 and 1,000 years ago. <d> Argentina <r>
+(Salar de) Uyuni <w> largest salt flat on Earth <t> So flat that it is used to calibrate satellites, it holds a large share of the world's lithium. <d> Bolivia <r>
+Tiwanaku <w> pre-Inca city on the Altiplano of western Bolivia <t> Its Gate of the Sun is carved from a single stone block; it was a major city around AD 500–1000. <d> Bolivia <r>
+Potosi <w> silver-mining city at the foot of the Cerro Rico in Bolivia <t> Its silver made it one of the largest cities on Earth in the 1600s, and its name became a Spanish byword for great riches. <d> Bolivia <r>
 Sugarloaf (Mountain) <w> granite peak at the mouth of Guanabara Bay <t> A cable car climbs it; in the Bond film 'Moonraker', Jaws fought 007 on top of one of its cable cars. <d> Brazil <r>
 Christ the Redeemer <w> giant statue above Rio de Janeiro <t> A 30 m Art Deco statue completed in 1931 on top of Corcovado mountain. <d> Brazil <r>
-Pantanal <w> largest tropical wetland on Earth <t> Floods every rainy season and is the best place on Earth to see wild jaguars. <d> Brazil <r>
-Angel Falls <w> highest uninterrupted waterfall on Earth <t> Drops 979 m from a tepui and is named after an American bush pilot who landed his plane on top in 1937. <d> Venezuela <r>
-Orinoco <w> longest river of Venezuela <t> A natural channel, the Casiquiare, connects it to the Amazon basin, one of the largest river bifurcations on Earth. <d> Venezuela <r>
-(Lake) Maracaibo <w> largest lake of Venezuela <t> Connected to the Caribbean by a strait; the Catatumbo lightning flashes over it on up to 260 nights a year, and huge oil fields lie beneath it. <d> Venezuela <r>
-Cano Cristales <w> 'river of five colours' in Colombia <t> In the second half of the year, plants on its riverbed turn it red, yellow, green, blue and black. <d> Colombia <r>
-Kaieteur (Falls) <w> single-drop waterfall of Guyana <t> One of the most powerful single-drop waterfalls on Earth, plunging 226 m from a sandstone plateau into a gorge. <d> Guyana <r>
-Machu Picchu <w> Inca citadel above the Urubamba valley <t> Built around 1450 for the Inca emperor Pachacuti and brought to world attention by Hiram Bingham in 1911. <d> Peru <r>
-(Lake) Titicaca <w> highest navigable lake on Earth <t> At about 3,810 m and shared by two countries; the Uros people live on floating islands made of reeds. <d> Peru <r>
-Huascaran <w> highest mountain of Peru <t> At 6,768 m, the highest mountain in the tropics; a 1970 earthquake sent an avalanche from it that buried the town of Yungay. <d> Peru <r>
-Nazca (Lines) <w> giant desert drawings of southern Peru <t> Huge figures of a hummingbird, a monkey and a spider scratched into the desert about 2,000 years ago, best seen from the air. <d> Peru <r>
-(Salar de) Uyuni <w> largest salt flat on Earth <t> So flat that it is used to calibrate satellites, it holds a large share of the world's lithium. <d> Bolivia <r>
-Chimborazo <w> highest mountain of Ecuador <t> Because Earth bulges at the Equator, its 6,263 m summit is the point on the surface farthest from the planet's centre. <d> Ecuador <r>
-Galapagos <w> volcanic Pacific archipelago of Ecuador <t> Their finches and giant tortoises helped Charles Darwin develop the theory of evolution after his visit in 1835. <d> Ecuador <r>
+Maracana <w> football stadium in Rio de Janeiro <t> In 1950 about 200,000 fans watched Uruguay beat the home team in the deciding World Cup match there, a shock still remembered as a national trauma. <d> Brazil <r>
 Atacama <w> driest non-polar desert on Earth <t> Some of its weather stations have never recorded rain, and NASA tests Mars rovers in its soil. <d> Chile <r>
 Easter Island <w> remote Chilean island of giant stone heads <t> Nearly 1,000 moai statues; Dutch explorer Jacob Roggeveen named it after the holiday on which he arrived in 1722. <d> Chile <r>
 Torres del Paine <w> national park of granite towers in Chilean Patagonia <t> Mountains, glaciers and turquoise lakes; it was voted the 'eighth wonder of the world' in a 2013 online poll. <d> Chile <r>
 (Strait of) Magellan <w> strait between the South American mainland and Tierra del Fuego <t> The first European passage through it in 1520 opened the way to the Pacific; Punta Arenas lies on its shore. <d> Chile <r>
+Cano Cristales <w> 'river of five colours' in Colombia <t> In the second half of the year, plants on its riverbed turn it red, yellow, green, blue and black. <d> Colombia <r>
+Ciudad Perdida <w> 'Lost City' of the Tayrona in the Sierra Nevada de Santa Marta <t> Reached by a hike of several days and some 1,200 stone steps, it is older than Machu Picchu. <d> Colombia <r>
+Chimborazo <w> highest mountain of Ecuador <t> Because Earth bulges at the Equator, its 6,263 m summit is the point on the surface farthest from the planet's centre. <d> Ecuador <r>
+Galapagos <w> volcanic Pacific archipelago of Ecuador <t> Their finches and giant tortoises helped Charles Darwin develop the theory of evolution after his visit in 1835. <d> Ecuador <r>
+Kaieteur (Falls) <w> single-drop waterfall of Guyana <t> One of the most powerful single-drop waterfalls on Earth, plunging 226 m from a sandstone plateau into a gorge. <d> Guyana <r>
+Machu Picchu <w> Inca citadel above the Urubamba valley <t> Built around 1450 for the Inca emperor Pachacuti and brought to world attention by Hiram Bingham in 1911. <d> Peru <r>
+Huascaran <w> highest mountain of Peru <t> At 6,768 m, the highest mountain in the tropics; a 1970 earthquake sent an avalanche from it that buried the town of Yungay. <d> Peru <r>
+Nazca (Lines) <w> giant desert drawings of southern Peru <t> Huge figures of a hummingbird, a monkey and a spider scratched into the desert about 2,000 years ago, best seen from the air. <d> Peru <r>
+Sacsayhuaman <w> Inca fortress above Cusco <t> Its zigzag walls of huge stones fit so precisely that a knife blade cannot be slipped between them. <d> Peru <r>
+Chan Chan <w> largest adobe city on Earth, near Trujillo <t> Capital of the Chimú kingdom until the Incas conquered it around 1470. <d> Peru <r>
+Angel Falls <w> highest uninterrupted waterfall on Earth <t> Drops 979 m from a tepui and is named after an American bush pilot who landed his plane on top in 1937. <d> Venezuela <r>
+Orinoco <w> longest river of Venezuela <t> A natural channel, the Casiquiare, connects it to the Amazon basin, one of the largest river bifurcations on Earth. <d> Venezuela <r>
+(Lake) Maracaibo <w> largest lake of Venezuela <t> Connected to the Caribbean by a strait; the Catatumbo lightning flashes over it on up to 260 nights a year, and huge oil fields lie beneath it. <d> Venezuela <r>
+# --- South America: shared between countries ---
+Iguazu (Falls) <w> waterfalls on the Argentina–Brazil border <t> About 275 separate drops; Eleanor Roosevelt is said to have exclaimed 'Poor Niagara!' on seeing them. <d>
+Rio de la Plata <w> estuary between Buenos Aires and Montevideo <t> Formed by the Paraná and Uruguay rivers, it is up to 220 km wide, the widest estuary on Earth. <d>
+Amazon <w> largest river on Earth by discharge <t> Carries about a fifth of all river water reaching the oceans, yet no bridge crosses its main course. <d>
+Pantanal <w> largest tropical wetland on Earth <t> Floods every rainy season and is the best place on Earth to see wild jaguars. <d>
+(Lake) Titicaca <w> highest navigable lake on Earth <t> At about 3,810 m and shared by two countries; the Uros people live on floating islands made of reeds. <d>
 
 # ===== Places: Oceania =====
 Uluru <w> sandstone monolith in central Australia <t> Sacred to the Anangu people, it glows red at sunset; climbing it was banned in 2019. <d> Australia <r>
@@ -475,7 +436,12 @@ Great Barrier Reef <w> largest coral system on Earth, off Queensland <t> Stretch
 Murray <w> longest river of Australia <t> Forms most of the border between New South Wales and Victoria; its mouth silts up and has to be dredged. <d> Australia <r>
 (Mount) Kosciuszko <w> highest mountain of mainland Australia <t> At 2,228 m; a Polish explorer named it in 1840 after a hero of the American and Polish fights for independence. <d> Australia <r>
 (Lake) Eyre <w> lowest point of Australia <t> A salt lake about 15 m below sea level that fills with water only a few times a century. <d> Australia <r>
+Sydney Opera House <w> sail-roofed performing arts centre on Bennelong Point <t> Designed by Danish architect Jørn Utzon, who resigned in 1966 and never saw it completed; it opened in 1973. <d> Australia <r>
+Twelve Apostles <w> limestone sea stacks on the Great Ocean Road <t> There were never as many as the name suggests, and erosion keeps toppling the ones that remain. <d> Australia <r>
+Nan Madol <w> ruined city of basalt islets off Pohnpei <t> Built by the Saudeleur dynasty on about 100 artificial islets linked by canals, it is called the 'Venice of the Pacific'. <d> Micronesia <r>
 (Mount) Cook <w> highest mountain of New Zealand <t> At 3,724 m; Edmund Hillary trained on its slopes before Everest, and its Maori name, Aoraki, recalls a boy turned to stone. <d> New Zealand <r>
 Milford Sound <w> fjord in New Zealand's Fiordland <t> Rudyard Kipling is said to have called it the eighth wonder of the world; despite its name, it is a fjord carved by glaciers. <d> New Zealand <r>
 Waikato <w> longest river of New Zealand <t> Flows about 425 km from the country's largest lake through a chain of hydro dams to the Tasman Sea. <d> New Zealand <r>
 (Lake) Taupo <w> largest lake of New Zealand <t> Fills the caldera of a supervolcano whose eruption around AD 232 was one of the most violent of the last 5,000 years. <d> New Zealand <r>
+Waitangi <w> Treaty Grounds in the Bay of Islands <t> In 1840 British officials and Maori chiefs signed New Zealand's founding treaty here; 6 February is a national day named after the place. <d> New Zealand <r>
+Hobbiton <w> film-set farm near Matamata <t> Built for Peter Jackson's Middle-earth films, its 44 round hobbit-hole doors now draw tourists. <d> New Zealand <r>
