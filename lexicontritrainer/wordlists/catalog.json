@@ -53,6 +53,11 @@
   {
     "file": "World_Capitals_EN.txt",
     "title": "World Capital Quiz",
-    "description": "Each capital as the word and its country as the translation. Covers 197 countries."
+    "description": "Each capital as the word, its country as the translation and quiz-style hint as the definition. Covers 197 countries."
+  },
+  {
+    "file": "World_Georaphy_EN.txt",
+    "title": "World Capital and Geography Quiz",
+    "description": "Capitals and other geographical locations as a quiz. Entries of same country grouped together."
   }
 ]
