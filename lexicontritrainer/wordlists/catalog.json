@@ -3,6 +3,11 @@
     "file": "CebuanoCoreDictionaryB2.txt",
     "title": "Cebuano Core Dictionary (B2)",
     "description": "Self-contained B2 core vocabulary for Cebuano."
+  },  
+  {
+    "file": "Cebuano_SupplementC1.txt",
+    "title": "Cebuano Supplement (C1)",
+    "description": "Advanced C1 supplement to the Cebuano core vocabulary."
   },
   {
     "file": "FinnishCoreDictionaryB2.txt",
@@ -57,7 +62,7 @@
   },
   {
     "file": "World_Geography_EN.txt",
-    "title": "World Capital and Geography Quiz",
-    "description": "Capitals and other geographical locations as a quiz. Entries of same country grouped together."
+    "title": "World Geography Quiz",
+    "description": "Geographical locations as a quiz. Entries of same country grouped together."
   }
 ]
