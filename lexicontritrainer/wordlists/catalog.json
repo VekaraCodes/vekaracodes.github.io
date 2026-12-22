@@ -5,9 +5,14 @@
     "description": "Self-contained B2 core vocabulary for Cebuano."
   },  
   {
-    "file": "Cebuano_SupplementC1.txt",
-    "title": "Cebuano Supplement (C1)",
-    "description": "Advanced C1 supplement to the Cebuano core vocabulary."
+    "file": "Cebuano_EverydayWords_C1.txt",
+    "title": "Cebuano Everyday Words Supplement (C1)",
+    "description": "Supplement to the Cebuano core vocabulary, containing everyday words up to C1 level."
+  },
+  {
+    "file": "Cebuano_AbstractConcepts_C1.txt",
+    "title": "Cebuano Abstract Concepts Supplement (C1)",
+    "description": "Abstract words supplement to the Cebuano core vocabulary."
   },
   {
     "file": "FinnishCoreDictionaryB2.txt",
