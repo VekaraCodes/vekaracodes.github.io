@@ -9,6 +9,16 @@
     "title": "Cebuano Extra Vocabulary (C1)",
     "description": "Supplement to the Cebuano core vocabulary, containing additional words up to the C1 level."
   },
+    {
+    "file": "Cebuano_AbstractConcepts_C1.txt",
+    "title": "Cebuano Abstract Concepts (C1)",
+    "description": "The abstract part of the extra vocabulary C1 supplement."
+  },
+    {
+    "file": "Cebuano_EverydayWords_C1.txt",
+    "title": "Cebuano Everyday Words (C1)",
+    "description": "The concrete everyday words of the extra vocabulary C1 supplement."
+  },
   {
     "file": "FinnishCoreDictionaryB2.txt",
     "title": "Finnish Core Dictionary (B2)",
