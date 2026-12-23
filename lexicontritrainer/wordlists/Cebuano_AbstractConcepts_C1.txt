@@ -6,7 +6,7 @@
 # <r> is omitted when the word is its own root. All files share one root space.
 #
 # ROOT GROUPS ARE COMPLETE IN THIS FILE: every core-file line whose root is also used here is
-#   copied unchanged (409 lines from 277 root groups), placed just before the first new entry
+#   copied unchanged (408 lines from 276 root groups), placed just before the first new entry
 #   of its group. A line identical to a core line is a copy; everything else is new.
 # Roots follow the core file's choices even where it roots a family on a derived word
 #   (kapintas<w>mapintas, dungog<w>dungganon, kinaandan<w>naandan, dili lamang<w>lang).
@@ -20,9 +20,11 @@
 #   and replaced by native terms where they exist (piniliay, pamatasan, nabatasan, kinaadman...).
 # Multi-word headwords only when fixed or so common that they work as one concept (last section).
 # Order: nouns, adjectives, verbs, connectors, fixed expressions; then by subject.
+# Checked against all letters of Wolff's Dictionary of Cebuano Visayan (1972); every headword was
+#   looked up there, and Tagalog forms were removed or replaced (sangkot dropped, ambag > amot).
 #
-# New entries: 484  (300 nouns + 68 adjectives + 58 verbs + 11 connectors/adverbs + 47 fixed expressions)
-# Copied core lines: 409.   Total lines with entries: 893.
+# New entries: 498  (306 nouns + 72 adjectives + 62 verbs + 11 connectors/adverbs + 47 fixed expressions)
+# Copied core lines: 408.   Total lines with entries: 906.
 
 # ============================================================================
 # NOUNS
@@ -87,6 +89,7 @@ guba<w>Paghimo nga dili na magamit o mabuak ang usa ka butang<d>to break, to des
 guba<w>Dili na molihok o magamit ang sakyanan o butang<d>broken, ruined, out of order<t>
 pagkaguba<w>guba<r>Ang kahimtang sa butang o dapit nga nadaot pag-ayo ug dili na magamit<d>destruction, ruin<t>
 katalagman<w>Dakong kakuyaw o salanta nga mahimong moabot ug makadaot sa daghan<d>danger, calamity, catastrophe<t>
+alayon<w>Ang paghiusa sa mga silingan aron sa pagbuhat sa usa ka buluhaton nga walay bayad<d>cooperative work, mutual help<t>
 
 # conflict & competition
 
@@ -164,6 +167,7 @@ budhi<w>Pagluib sa pagsalig sa usa ka tawo<d>to betray<t>
 pagbudhi<w>budhi<r>Ang paglapas sa pagsalig nga gihatag sa lain<d>betrayal, treachery<t>
 pasaylo<w>Pagwagtang sa kasuko ngadto sa nakasala kanimo<d>to forgive<t>
 pagpasaylo<w>pasaylo<r>Ang pagwagtang sa kasuko ug pagdawat pag-usab sa nakasala<d>forgiveness, pardon<t>
+bugay<w>Ang kwarta o kabtangan nga ihatag sa banay sa lalaki ngadto sa ginikanan sa babaye sa dili pa ang kasal<d>bride price, dowry<t>
 
 # mind, knowledge & reasoning
 
@@ -287,6 +291,7 @@ makatingala<w>tingala<r>Talagsaon nga makapabuka sa baba sa nakakita<d>surprisin
 katingalahan<w>tingala<r>Panghitabo nga dili masabtan sa salabotan ug gituohang gikan sa Ginoo<d>miracle, wonder<t>
 hangtod<w>Pulong nga magpaila sa utlanan sa panahon o gilay-on<d>until,up to<t>
 kahangturan<w>hangtod<r>Ang panahon nga walay kataposan<d>eternity<t>
+gaba<w>Ang silot gikan sa langit nga moabot sa tawo tungod sa dili pagtahod o pag-usik<d>divine punishment, curse (for disrespect)<t>
 
 # feelings & inner states
 
@@ -368,7 +373,7 @@ utang<w>Pagkuha ug kwarta o butang nga bayran ra unya<d>to owe, to buy on credit
 utang<w>Ang kwarta o butang nga gihulaman ug kinahanglan bayran<d>debt<t>
 pautang<w>utang<r>Ang kwarta nga gipahulam ngadto sa lain nga kinahanglan iuli uban ang tubo<d>loan (given), credit<t>
 tubo<w>tubo(profit)<r>Ang dugang nga kwarta nga makuha gikan sa patigayon o sa gipahulam<d>profit, interest (on money)<t>
-lugi<w>Ang kwarta nga nawala sa patigayon tungod kay mas dako ang gigugol kaysa sa halin<d>financial loss<t>
+lugi<w>Ang kwarta nga nawala sa patigayon tungod kay mas dako ang gigugol kay sa halin<d>financial loss<t>
 amo<w>amo(master)<r>Ang tawo nga nagsuhol ug nagsugo sa mga mamumuo<d>boss, employer<t>
 sinuholan<w>suhol<r>Tawo nga gibayran matag bulan aron mohimo ug buluhaton alang sa lain<d>employee, hired worker<t>
 magpapatigayon<w>patigayon<r>Tawo nga nagpalit ug nagbaligya aron mokita<d>businessperson, merchant, trader<t>
@@ -380,8 +385,7 @@ sulay<w>Pagtilaw sa lasa sa pagkaon o ilimnon<d>to taste, to sample<t>
 sulay<w>Pagbuhat sa usa ka butang aron tan-awon kon mahimo ba o molampos<d>to try, to attempt, to test<t>
 pagsulay<w>sulay<r>Ang lisod nga kahimtang nga moabot aron mailhan ang kalig-on sa usa ka tawo<d>trial, ordeal, test<t>
 tabang<w>Ang kusog, kwarta o butang nga ihatag sa nanginahanglan<d>help, aid, assistance<t>
-ambag<w>Paghatag ug bahin o tabang sa usa ka tinguha<d>to contribute, to chip in<t>
-ambag<w>Ang bahin nga ihatag sa matag usa alang sa usa ka tumong sa pundok<d>contribution, share<t>
+amot<w>Ang bahin nga ihatag sa matag usa alang sa usa ka tumong sa pundok<d>contribution, share<t>
 pasidungog<w>Paghatag ug pagtahod ug pagdayeg sa nakahimo ug bantogan<d>to honor, to pay tribute to<t>
 pasidungog<w>Butang o pulong nga ihatag aron ipakita ang pagtahod sa usa ka maayong nahimo<d>award, honor, tribute<t>
 
@@ -419,11 +423,13 @@ dugay<w>Paggamit ug taas nga panahon sa paghimo o pagpabilin<d>to take a long ti
 kadugayon<w>dugay<r>Ang taas nga paglungtad sa panahon; ang mahitabo sa ulahi human sa daghang adlaw<d>length of time, the long run<t>
 tuig<w>Taas nga panahon nga adunay napulog-duha ka bulan<d>year<t>
 panuigon<w>tuig<r>Ang gitas-on sa kinabuhi sukad sa pagkatawo<d>age<t>
-katuigan<w>tuig<r>Ang taas nga bahin sa kasaysayan nga milungtad sa daghang tag-ulan ug tag-init<d>years, era, period<t>
+katuigan<w>tuig<r>Ang taas nga bahin sa kasaysayan nga milungtad sa daghang ting-ulan ug ting-init<d>years, era, period<t>
 dali<w>Pagpaspas sa lihok aron dili maulahi<d>to hurry, to be quick<t>
 kadali<w>dali<r>Ang kinahanglan nga buhaton dayon nga walay langan<d>haste, urgency<t>
 hinay<w>Dugay molihok o mahuman; dili paspas<d>slow<t>
 kahinay<w>hinay<r>Ang kahimtang sa paglihok o pagbuhat nga dugay mahuman<d>slowness<t>
+hugna<w>Usa sa mga bahin sa usa ka dagan o buluhaton nga mosunodsunod<d>phase, stage<t>
+sumad<w>Ang adlaw nga mahitabo usa ka tuig human sa usa ka panghitabo<d>anniversary<t>
 
 # space, structure & extremes
 
@@ -549,6 +555,7 @@ pagtagna<w>tagna<r>Ang pagsulti daan kon unsa ang mahitabo sa umaabot<d>predicti
 manalagna<w>tagna<r>Tawo nga gituohang nakadawat sa pulong sa Ginoo bahin sa umaabot<d>prophet<t>
 magwawali<w>wali<r>Tawo nga nagtudlo sa pagtulun-an sa Ginoo atubangan sa katawhan<d>preacher<t>
 barang<w>Daotang gahom nga gamiton aron masakitan ang tawo pinaagi sa gagmayng mananap<d>sorcery, witchcraft<t>
+isigkatawo<w>Ang matag usa ka tawo nga kauban nimo dinhi sa kalibotan<d>fellow human, neighbour<t>
 
 # requests, complaints & warnings
 
@@ -772,6 +779,7 @@ makadani<w>dani<r>Makapaibog ug makabira sa tagad ug kasingkasing<d>attractive, 
 madanihon<w>dani<r>Makabira sa tagad ug pagbati sa uban<d>attractive, charming<t>
 dait<w>Nagkauyon ug malinawon ang pagpuyo uban sa uban<d>harmonious, on good terms<t>
 hamugaway<w>Walay kabalaka ug walay kalisod; sayon ug malinawon<d>comfortable, at ease<t>
+ulay<w>Wala pa makaila ug lalaki o babaye; putli<d>virgin, chaste<t>
 
 # effect on the mind
 
@@ -817,6 +825,9 @@ makagagahom<w>gahom<r>Adunay hingpit nga kusog ug katungod sa tanan<d>almighty, 
 naandan<w>Kasagaran ug subli-subli nga mahitabo o buhaton<d>usual, customary, ordinary<t>
 kinaandan<w>naandan<r>Gisunod sa kadaghanan sukad pa kaniadto; dili bag-o o lahi<d>customary, conventional<t>
 panguna<w>una<r>Labing mahinungdanon sa tanan; gihatagan ug labaw nga tagad<d>main, primary, principal<t>
+kawang<w>Walay pulos; wala makab-ot ang gitinguha bisan pa sa paningkamot<d>futile, in vain<t>
+ahat<w>Nahitabo sa wala pa ang husto nga panahon<d>premature, untimely<t>
+arang-arang<w>arang<r>Dili kaayo maayo apan igo na; tunga-tunga ang kaayo<d>passable, fairly good<t>
 
 # ============================================================================
 # VERBS
@@ -833,13 +844,13 @@ hulga<w>Pagsulti nga buhaton ang daotan sa lain aron mahadlok siya<d>to threaten
 bugalbugal<w>Pagkatawa sa lain ug pagsulti ug daotan aron siya maulawan<d>to mock, to ridicule<t>
 pasipala<w>Pagtamay o pagdaot sa butang nga balaan o halangdon<d>to desecrate, to blaspheme, to insult<t>
 hawa<w>Pagbiya sa usa ka dapit tungod kay gisugo o gipugos<d>to leave, to get out, to clear out<t>
-sangkot<w>Paglakip o pagkalambigit sa usa ka tawo sa usa ka panghitabo, kasagaran daotan<d>to involve, to implicate<t>
 pasiugda<w>Pagsugod ug pag-una sa usa ka laraw o kalihokan aron sundon sa uban<d>to initiate, to spearhead, to sponsor<t>
 tugyan<w>Paghatag sa uban sa kaakohan sa pag-atiman sa usa ka butang o tawo<d>to entrust, to hand over<t>
 salikway<w>Pagdumili sa pagdawat ug pagpalayo sa usa ka tawo o butang<d>to reject, to cast off, to repudiate<t>
 bawi<w>Pagkuha pag-usab sa butang o pulong nga gihatag na<d>to take back, to retract, to recover<t>
 hupot<w>Pagkupot o pagtipig sa usa ka butang nga dili buhian<d>to keep, to hold on to, to maintain<t>
 lukop<w>Pagsakop o pagtabon sa tibuok nga walay nahibilin<d>to cover entirely, to encompass, to pervade<t>
+dagmal<w>Pagtagad sa lain sa bangis ug mapintas nga paagi<d>to maltreat, to abuse<t>
 
 # thinking & judging
 
@@ -857,6 +868,9 @@ higawad<w>Pagbati ug kasubo tungod kay wala matuman ang gilauman<d>to be disappo
 hinam<w>Pagpaabot nga malipayon ug dili makapugong sa usa ka butang nga moabot<d>to look forward eagerly, to be excited<t>
 tagamtam<w>Pagbati ug kahimuot sa usa ka butang nga nadawat o naagian<d>to enjoy, to experience, to savor<t>
 pasalamat<w>salamat<r>Pagpakita o pagsulti nga nakaila sa maayong nadawat<d>to thank, to be grateful<t>
+hubit<w>Pagsaysay sa dagway, kinaiya o kahulogan sa usa ka butang pinaagi sa mga pulong<d>to describe, to define<t>
+tagam<w>Dili na mosubli tungod sa daotang nahitabo kaniadto<d>to learn one's lesson, to be deterred<t>
+tahap<w>Pagtuo nga basin adunay daotan o sayop bisan walay tin-aw nga pamatuod<d>to suspect, to be suspicious<t>
 
 # relations & cooperation
 
@@ -918,6 +932,7 @@ tingob<w>Pagtigom sa daghang bahin ngadto sa usa; o pagsulti sa mubo sa kinauyok
 tumbas<w>Pagtandi o paghimo nga managsama ang bili sa duha ka butang<d>to equate, to match<t>
 pahinungod<w>Paghatag sa usa ka buhat, basahon o kinabuhi alang sa usa ka tawo o tumong<d>to dedicate, to devote<t>
 banhaw<w>Pagbalik sa kinabuhi human mamatay<d>to rise from the dead, to resurrect<t>
+wili<w>Pagbati ug kasubo sa pagbiya sa usa ka dapit o tawo nga naandan na<d>to feel attached, to be reluctant to leave<t>
 
 # ============================================================================
 # CONNECTORS & ADVERBS
@@ -929,7 +944,7 @@ inay<w>Pulong nga magpaila nga ang usa ka butang gipuli sa lain<d>instead of, ra
 gilayon<w>Sa samang takna nga walay langan<d>immediately, at once<t>
 palabi<w>labi<r>Paghatag ug labaw nga bili sa usa kay sa lain<d>to prefer, to favor<t>
 labi<w>Magpaila nga labaw pa kay sa naandan<d>more, especially, even more<t>
-ilabina<w>labi<r>Pulong nga magpaila nga labaw ang gihisgotan kaysa sa uban<d>especially, particularly<t>
+ilabina<w>labi<r>Pulong nga magpaila nga labaw ang gihisgotan kay sa uban<d>especially, particularly<t>
 gawas sa<w>gawas<r>Hugpong nga magpaila sa butang nga dili apil sa gihisgotan<d>except, apart from<t>
 labot pa<w>Hugpong nga magdugang ug laing hinungdan sa nauna nang gisulti<d>moreover, besides<t>
 sa ato pa<w>Hugpong nga magpaila nga isulti pag-usab ang nauna sa laing paagi<d>in other words, that is to say<t>
