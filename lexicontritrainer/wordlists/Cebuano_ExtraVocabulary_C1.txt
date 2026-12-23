@@ -1,0 +1,1700 @@
+# CEBUANO ROOT DICTIONARY — EXTRA VOCABULARY TOWARD C1
+# Companion to CebuanoCoreDictionaryB2.txt. Replaces Cebuano_C1Supplement.txt and
+#   Cebuano_EverydaySupplement.txt, which are merged here.
+# Same format and principles as the core file:
+#   word<w>root<r>Cebuano definition<d>english, translations<t>
+#   <r> is omitted when the word is its own root. Both files share one root space.
+#   One sense per line; verbs translated with "to"; extra information in brackets.
+#   No definition contains its headword or root; every word used in a definition has an entry
+#   in the core file or in this file (ordinary verbal affixes aside).
+#
+# PART 1 — higher-level and abstract vocabulary: society, law, mind, ethics, religion,
+#   feelings, economy, language, time and change; then adjectives, verbs, connectors and
+#   fixed expressions. (498 entries)
+# PART 2 — everyday vocabulary: family, body and health, house and tools, food, land and
+#   weather, plants and animals, everyday actions, courtesy and reactions. (466 entries)
+#
+# ROOT GROUPS ARE COMPLETE IN THIS FILE: every core-file line whose root is used here is
+#   copied unchanged (499 lines from 336 root groups), placed just before the first new
+#   entry of its group. A line identical to a core line is a copy; everything else is new.
+# Roots follow the core file's choices, even where it roots a family on a derived word
+#   (kapintas<w>mapintas, dungog<w>dungganon, pahulayan<w>hulay, lasang-type words on kalasangan).
+# Tagged homonyms new to this file: tingog(vote), tubo(profit), unod(content), amo(master),
+#   sulbad(solve), baga(ember), usa(deer), habol(weave), taga(hack), taga(hook).
+#
+# PURE CEBUANO: no Spanish or English loans, no grammatical words (numerals, pronouns,
+#   markers); every headword was checked against Wolff's Dictionary of Cebuano Visayan (1972).
+#   Tagalog forms were replaced by Wolff's Cebuano word (kilikili > ilok, gilagid > lagos,
+#   palikpik > kapay, sagwan > bugsay, ambag > amot, uod > ulod, tag-ulan > ting-ulan...).
+#   Synonyms and spelling variants of existing entries are left out.
+# Multi-word headwords only when fixed or so common that they work as one concept.
+#
+# COVERAGE: all of Wolff's ~17,800 main entries were compared with the core file and this
+#   file. Of Wolff's 500 most frequent native roots (counted from his example sentences,
+#   loans and particles set aside), 98.5% are covered; of the 1,000 most frequent, about 95%.
+#
+# Entries: 964 new + 499 copied core lines = 1463 lines.
+# Roots: 819 in this file, 483 of them not in the core. Core + this file: 1849 roots.
+
+# ############################################################################
+# PART 1 — HIGHER-LEVEL & ABSTRACT VOCABULARY
+# ############################################################################
+
+# ============================================================================
+# NOUNS
+# ============================================================================
+
+# society, governance & public life
+
+pili<w>Pagkuha sa usa gikan sa daghang butang nga gitanyag<d>to choose, to select, to elect<t>
+piniliay<w>pili<r>Ang adlaw o kalihokan diin ang katawhan motudlo kon kinsa ang ilang mga pangulo<d>election<t>
+tingog<w>tingog(vote)<r>Ang gihatag sa matag lungsoranon sa adlaw sa piniliay aron ipaila kon kinsa ang iyang gidapigan<d>vote<t>
+balaod<w>Mga lagda nga gisagop sa kagamhanan nga kinahanglan sundon sa katawhan<d>law<t>
+magbabalaod<w>balaod<r>Tawo nga gipili sa katawhan aron mohimo ug mag-usab sa mga lagda sa nasod<d>legislator, lawmaker<t>
+dumala<w>Pagbantay ug pagpadagan sa usa ka pundok o buluhaton<d>to manage, to run, to govern<t>
+tigdumala<w>dumala<r>Tawo nga naghatag ug sugo ug nag-atiman sa buhat sa uban<d>manager, administrator<t>
+pagdumala<w>dumala<r>Ang paagi sa pagpadagan ug pagbantay sa usa ka pundok, buhatan o nasod<d>administration, management, governance<t>
+pangulo<w>ulo<r>Pag-una ug pagpadagan isip pinakataas sa usa ka pundok<d>to lead, to head, to preside over<t>
+ulo<w>Bahin sa lawas sa ibabaw diin naa ang utok ug nawong<d>head<t>
+pangulo<w>ulo<r>Tawo nga nangunay ug nagdumala sa usa ka pundok o nasod<d>leader,head,president<t>
+pagpangulo<w>ulo<r>Ang katakos ug buluhaton sa pag-una ug pagtultol sa usa ka pundok<d>leadership<t>
+husay<w>Pagsulbad sa away o suliran aron mabalik ang kahapsay<d>to settle, to resolve, to mediate<t>
+kahusay<w>husay<r>Ang kahimtang sa katilingban diin ang tanan nagsunod sa balaod ug walay kagubot<d>public order, peace and order<t>
+hiusa<w>usa<r>Pagtapok sa daghang bahin aron mahimong tibuok<d>to unite, to become one<t>
+usa<w>Ang sinugdanan sa pag-ihap<d>one<t>
+panaghiusa<w>usa<r>Ang kahimtang sa daghang tawo o pundok nga nagtapok ug nagkauyon isip tibuok<d>unity, solidarity<t>
+bulag<w>Dili na nagkahiusa; nahilain ang matag usa<d>separated, apart<t>
+panagbulag<w>bulag<r>Ang pagbiya sa duha ka tawo o pundok nga kaniadto nagkahiusa<d>separation, breakup, division<t>
+kapunongan<w>Pundok sa mga tawo nga nagtapok alang sa usa ka tumong ug adunay kaugalingong mga lagda<d>association, organization, society<t>
+hugpong<w>Daghang pulong nga gisumpaysumpay aron mahimong usa ka hunahuna<d>phrase, cluster of words, group<t>
+kahugpongan<w>hugpong<r>Pundok sa daghang kapunongan o nasod nga nagkauyon nga magtinabangay alang sa usa ka tumong<d>coalition, federation, union<t>
+lupyo<w>Pagpabilin isip sakop sa usa ka dapit<d>to dwell, to reside<t>
+lumulupyo<w>lupyo<r>Tawo nga nagpuyo sa usa ka dapit, lungsod o nasod<d>inhabitant, resident<t>
+duaw<w>Pag-adto sa balay o dapit sa lain aron makigkita<d>to visit<t>
+dumuduaw<w>duaw<r>Tawo nga miabot gikan sa laing dapit aron makigkita o motan-aw<d>visitor, guest<t>
+dalangpanan<w>dangop<r>Dapit diin moadto ang tawo aron maluwas gikan sa kakuyaw o kalisdanan<d>refuge, shelter, sanctuary<t>
+bilin<w>Pagbiya sa usa ka butang sa usa ka dapit nga dili dad-on<d>to leave behind, to leave (something)<t>
+pabilin<w>bilin<r>Dili pagbiya; padayon nga anaa sa usa ka dapit<d>to remain, to stay<t>
+kabilin<w>bilin<r>Ang mga batasan, kahibalo ug kabtangan nga gihatag sa katigulangan ngadto sa sunod nga kaliwatan<d>heritage, legacy<t>
+panulondon<w>Ang kabtangan nga madawat sa anak o sa banay gikan sa namatay<d>inheritance<t>
+batasan<w>Ang naandang paagi sa paglihok ug pagtagad sa usa ka tawo<d>manners,conduct,behavior<t>
+nabatasan<w>batasan<r>Ang paagi sa pagbuhat nga gisunod sa usa ka katawhan sukad pa sa katigulangan<d>custom, tradition<t>
+handumanan<w>Butang o dapit nga gitipigan aron dili makalimtan ang usa ka tawo o panghitabo<d>memorial, memento, keepsake<t>
+ginikanan<w>gikan<r>Ang amahan ug inahan nga nanganak ug nag-atiman sa bata<d>parents<t>
+gikan<w>Magpaila sa sinugdanan o sa dapit nga gibiyaan<d>from<t>
+kagikan<w>gikan<r>Ang banay, dapit ug kasaysayan diin nagsugod ang kinabuhi sa usa ka tawo<d>origin, background, ancestry<t>
+gigikanan<w>gikan<r>Ang dapit, tawo o butang diin nagsugod ang usa ka butang o kasayoran<d>source, origin<t>
+ila<w>ila(recognize)<r>Pagkahibalo kon kinsa ang usa ka tawo nga nakit-an na kaniadto<d>to recognize, to know (a person)<t>
+kaila<w>ila(recognize)<r>Tawo nga nakita na kaniadto apan dili pa suod nga higala<d>acquaintance<t>
+ilhanan<w>ila(recognize)<r>Bisan unsa nga magtudlo o magpasabot sa usa ka butang<d>sign, indicator, mark<t>
+kailhanan<w>ila(recognize)<r>Ang mga kinaiya, ngalan ug kagikan nga maghimo sa usa ka tawo nga lahi sa uban<d>identity<t>
+sakop<w>Tawo o butang nga nalakip sa usa ka pundok o luna<d>member, subject, jurisdiction<t>
+pagsakop<w>sakop<r>Ang pagkuha sa yuta ug katawhan sa laing nasod pinaagi sa gahom o gubat<d>conquest, colonization, occupation<t>
+mananakop<w>sakop<r>Tawo o nasod nga mikuha sa yuta ug gahom sa laing katawhan pinaagi sa kusog<d>conqueror, colonizer, invader<t>
+ulipon<w>Tawo nga gipanag-iya sa lain ug gipugos sa pag-alagad nga walay suhol<d>slave<t>
+kaulipon<w>ulipon<r>Ang kahimtang sa tawo nga walay kagawasan ug gipanag-iya sa lain<d>slavery, bondage<t>
+agalon<w>Tawo nga nagsugo ug gialagaran sa mga ulipon o sa mga mamumuo<d>master, lord<t>
+sugo<w>Paghatag ug pulong sa lain nga buhaton ang usa ka butang<d>to order, to command, to send (on an errand)<t>
+sugo<w>Pulong nga gihatag isip lagda nga kinahanglan tumanon<d>command, order, commandment<t>
+sulugoon<w>sugo<r>Tawo nga nag-alagad sa balay o sa kinabuhi sa lain baylo sa suhol o pagkaon<d>servant, maid<t>
+bangon<w>Pagtindog gikan sa paghigda o paglingkod<d>to get up, to rise<t>
+pagbangon<w>bangon<r>Ang pagbalik sa maayong kahimtang human sa salanta, kapildihan o kalisdanan<d>recovery, rebuilding, rising again<t>
+guba<w>Paghimo nga dili na magamit o mabuak ang usa ka butang<d>to break, to destroy<t>
+guba<w>Dili na molihok o magamit ang sakyanan o butang<d>broken, ruined, out of order<t>
+pagkaguba<w>guba<r>Ang kahimtang sa butang o dapit nga nadaot pag-ayo ug dili na magamit<d>destruction, ruin<t>
+katalagman<w>Dakong kakuyaw o salanta nga mahimong moabot ug makadaot sa daghan<d>danger, calamity, catastrophe<t>
+alayon<w>Ang paghiusa sa mga silingan aron sa pagbuhat sa usa ka buluhaton nga walay bayad<d>cooperative work, mutual help<t>
+
+# conflict & competition
+
+panagbangi<w>Ang pagsumpaki sa duha ka pundok o tawo tungod sa lahi nga tinguha o panghunahuna<d>conflict, clash, dispute<t>
+sangka<w>Pag-atubang sa kaaway sa away o gubat<d>to clash, to engage (in combat)<t>
+panagsangka<w>sangka<r>Ang pag-atubang sa duha ka kaaway gamit ang kusog o hinagiban<d>clash, battle, encounter<t>
+daog<w>Pagpildi sa kaaway sa usa ka dula, away, o lumba<d>to win, to defeat, to beat<t>
+kadaugan<w>daog<r>Ang pagpildi sa kaaway; ang maayong kataposan sa away, dula o lumba<d>victory, win<t>
+pildi<w>Pagkadaog sa kaaway sa dula, away, o lumba<d>to lose, to be defeated<t>
+kapildihan<w>pildi<r>Ang daotang kataposan sa away, dula o lumba alang sa usa ka bahin<d>defeat, loss<t>
+atbang<w>Ang pikas nga bahin nga nag-atubang sa usa ka butang<d>the opposite side, the facing side<t>
+kaatbang<w>atbang<r>Tawo o pundok nga imong gisukol sa dula, lumba o lalis<d>opponent, rival<t>
+indigay<w>Kalihokan diin ang daghang tawo maglumba aron mahibaloan kinsa ang labing hanas<d>contest, competition<t>
+lit-ag<w>Himan o lansis nga gibutang aron madakpan ang mananap o ang tawo nga walay pagbantay<d>trap, snare<t>
+
+# law, justice & wrongdoing
+
+lapas<w>Pagsupak sa balaod o paghimo sa dili angay nga buhaton<d>to violate, to transgress<t>
+kalapasan<w>lapas<r>Buhat nga supak sa balaod o sa lagda<d>violation, offense, crime<t>
+sala<w>Buhat nga supak sa balaod o sa maayong batasan<d>sin,fault,offense<t>
+kasal-anan<w>sala<r>Ang tanang daotang buhat nga nahimo sa tawo batok sa Ginoo o sa balaod<d>sins, guilt, wrongdoing<t>
+hukom<w>Pagpili kon kinsa ang sad-an o kon unsa ang husto<d>to judge, to decide<t>
+hukmanan<w>hukom<r>Dapit diin susihon ang mga pasangil ug pilion kon kinsa ang sad-an sumala sa balaod<d>court, tribunal<t>
+maghuhukom<w>hukom<r>Tawo nga gihatagan ug katungod sa pagtino kon kinsa ang sad-an sumala sa balaod<d>judge<t>
+paghukom<w>hukom<r>Ang pagtimbang ug pagpili kon unsa ang husto human sa pagsusi<d>judgment, verdict, decision<t>
+saksi<w>Pagsulti sa nakita o nadungog isip pamatuod<d>to witness, to testify<t>
+saksi<w>Tawo nga nakakita o nakadungog sa nahitabo ug mosugid niini isip pamatuod<d>witness<t>
+bilanggo<w>Pagsulod sa nakasala sa kulungan diin dili siya makagawas<d>to imprison, to jail<t>
+bilanggoan<w>bilanggo<r>Dapit diin gisulod ang mga nakasala aron silotan<d>prison, jail<t>
+binilanggo<w>bilanggo<r>Tawo nga gisulod sa bilangoan tungod sa iyang sala<d>prisoner, inmate<t>
+kawat<w>Pagkuha sa butang sa lain nga walay pananghid o katungod<d>to steal<t>
+kawatan<w>kawat<r>Tawo nga mokuha sa butang sa lain nga walay pananghid<d>thief, robber<t>
+sanghid<w>Pagpangayo ug tugot sa wala pa buhaton ang usa ka butang<d>to ask permission<t>
+pananghid<w>sanghid<r>Ang tugot nga gipangayo sa wala pa buhata ang usa ka butang<d>permission<t>
+kaakohan<w>Ang buluhaton nga gidawat sa tawo ug iyang tubagon kon dili matuman<d>responsibility, accountability<t>
+lupig<w>Paggamit sa kusog aron pildihon o daog-daogon ang mahuyang<d>to overpower, to oppress<t>
+pagpanglupig<w>lupig<r>Ang dili makiangayong paggamit sa gahom aron ipaantos ang mahuyang<d>oppression, tyranny<t>
+limbong<w>Paglingla sa lain alang sa kaugalingong abot<d>to deceive, to cheat, to defraud<t>
+limbongan<w>limbong<r>Dili kasaligan; kanunayng molingla alang sa kaugalingon<d>deceitful, fraudulent<t>
+panglimbong<w>limbong<r>Ang paglingla sa uban aron makuha ang ilang kwarta o kabtangan<d>fraud, swindle, scam<t>
+suhol<w>Kwarta nga ihatag sa naghago isip balos sa iyang paghago<d>wage, pay<t>
+suhol<w>Kwarta nga ihatag sa may gahom aron buhaton niya ang dili angay<d>bribe<t>
+pasumangil<w>Ang hinungdan nga gisulti aron malikayan ang sala o buluhaton, apan dili mao ang tinuod<d>pretext, excuse<t>
+
+# family & close relations
+
+pikas<w>Ang lain nga bahin o tunga sa duha ka kilid<d>other side, the half<t>
+kapikas<w>pikas<r>Ang bana o asawa; ang kauban sa tibuok kinabuhi<d>spouse, partner<t>
+higugma<w>gugma<r>Pagbaton ug lalom nga pagmahal ug pag-amping ngadto sa usa ka tawo<d>to love<t>
+mahigugmaon<w>gugma<r>Puno sa pagbati ug malumong pag-amping sa uban<d>loving, affectionate<t>
+gugma<w>Lalom nga pagbati sa pagmahal ug pag-amping sa lain<d>love, affection<t>
+hinigugma<w>gugma<r>Ang tawo nga gimahal pag-ayo<d>beloved, loved one<t>
+igsoon<w>Laing anak sa managsamang ginikanan<d>sibling,brother/sister<t>
+kaigsoonan<w>igsoon<r>Ang suod nga kalabotan sa mga tawo nga nagtinabangay sama sa usa ka banay<d>brotherhood, fellowship, kinship<t>
+kaminyoon<w>minyo<r>Ang kahimtang sa bana ug asawa nga nagkahiusa pinaagi sa kasal<d>marriage, matrimony<t>
+batan-on<w>Diyutay pa ang panuigon; bag-o pa nahamtong<d>young<t>
+kabatan-onan<w>batan-on<r>Ang panahon sa kinabuhi tali sa kabata ug sa kahamtong; ang mga tawo nga anaa niini<d>youth<t>
+tigulang<w>Hamtong na kaayo ang panuigon sa tawo o hayop<d>old (person/animal)<t>
+katigulangan<w>tigulang<r>Ang mga apohan ug ang mas una pa nga nanguna sa banay<d>ancestors, forefathers<t>
+katigulangon<w>tigulang<r>Ang ulahing bahin sa kinabuhi sa tawo<d>old age<t>
+suod<w>Hugot ang kalabotan ug pagsinabtanay sa duha ka tawo<d>close, intimate (relationship)<t>
+kasuod<w>suod<r>Ang kalabotan nga hugot tali sa duha ka tawo<d>closeness, intimacy<t>
+panagsuod<w>suod<r>Ang hugot nga kalabotan ug pagsalig tali sa duha o daghang tawo<d>close relationship, intimacy<t>
+sabot<w>sabot(understand)<r>Pagtukib sa kahulogan sa usa ka pulong o panghitabo<d>to understand<t>
+pasabot<w>sabot(understand)<r>Paghimo nga tin-aw ang kahulogan alang sa lain<d>to explain, to clarify<t>
+panabot<w>sabot(understand)<r>Ang katakos sa pag-amgo sa kahulogan<d>understanding, comprehension<t>
+pagsinabtanay<w>sabot(understand)<r>Ang kahimtang diin ang duha ka tawo mahibalo sa hunahuna ug pagbati sa usag usa<d>mutual understanding<t>
+tabang<w>Paghatag ug kusog o abag sa lain aron matuman niya ang iyang buluhaton<d>to help, to assist<t>
+pagtinabangay<w>tabang<r>Ang pagbuhat sa daghang tawo nga nagkahiusa aron mahuman ang usa ka buluhaton<d>cooperation, mutual help<t>
+tagbo<w>Pagkahibalag sa lain sa usa ka dapit nga gikasabotan<d>to meet, to encounter<t>
+panagtagbo<w>tagbo<r>Ang pagkita sa duha o daghang tawo sa usa ka dapit<d>meeting, encounter, rendezvous<t>
+dumot<w>Pagbaton ug lalom nga kasuko ngadto sa lain sa taas nga panahon<d>to hold a grudge, to hate<t>
+kadumot<w>dumot<r>Ang lalom ug taas nga kasuko ngadto sa lain nga nakasala kanimo<d>hatred, grudge, resentment<t>
+budhi<w>Pagluib sa pagsalig sa usa ka tawo<d>to betray<t>
+pagbudhi<w>budhi<r>Ang paglapas sa pagsalig nga gihatag sa lain<d>betrayal, treachery<t>
+pasaylo<w>Pagwagtang sa kasuko ngadto sa nakasala kanimo<d>to forgive<t>
+pagpasaylo<w>pasaylo<r>Ang pagwagtang sa kasuko ug pagdawat pag-usab sa nakasala<d>forgiveness, pardon<t>
+bugay<w>Ang kwarta o kabtangan nga ihatag sa banay sa lalaki ngadto sa ginikanan sa babaye sa dili pa ang kasal<d>bride price, dowry<t>
+
+# mind, knowledge & reasoning
+
+panimuot<w>Ang kahimtang sa hunahuna nga nahigmata ug nakabati sa palibot ug sa kaugalingon<d>consciousness, awareness<t>
+amgo<w>Pagkasayod sa usa ka butang nga wala pa hibaw-i kaniadto<d>to realize, to become aware<t>
+kaamgohan<w>amgo<r>Ang pagkasayod sa usa ka kamatuoran o kahimtang nga anaa sa palibot<d>awareness, realization<t>
+tanlag<w>Ang tingog sa sulod sa tawo nga magsulti kaniya kon husto o sayop ang iyang buhat<d>conscience<t>
+buot<w>Pagbaton ug tinguha nga matuman o mabatonan ang usa ka butang<d>to want, to wish, to intend<t>
+kabubut-on<w>buot<r>Ang katakos sa tawo sa pagpili ug paghukom sa iyang kaugalingong lihok<d>will, volition<t>
+lantaw<w>Pagtan-aw sa layo nga butang o panghitabo<d>to look at, to view<t>
+panglantaw<w>lantaw<r>Ang paagi sa pagtan-aw ug paghunahuna sa usa ka tawo mahitungod sa usa ka butang<d>outlook, viewpoint, perspective<t>
+tinamdan<w>Ang naandang pagbati ug panghunahuna nga makita sa lihok sa usa ka tawo<d>attitude, disposition<t>
+matarong<w>tarong<r>Husto ug makiangayon ang batasan; dili daotan<d>upright, righteous, just<t>
+tarong<w>Tul-id ug husto; way liko o sayop<d>proper, straight, correct<t>
+katarong<w>tarong<r>Ang husto ug makiangayong pagtagad sa tanan<d>justice,righteousness,reason<t>
+pangatarungan<w>tarong<r>Ang han-ay sa mga hinungdan nga gigamit aron ipakita nga husto ang usa ka hunahuna<d>reasoning, argument, rationale<t>
+tuki<w>Pagsusi pag-ayo sa usa ka panghitabo o suliran<d>to investigate, to examine<t>
+pagtuki<w>tuki<r>Ang pagsusi sa matag bahin sa usa ka butang aron masabtan ang tibuok<d>analysis, examination<t>
+panukiduki<w>tuki<r>Ang taas ug lawom nga pagsusi aron makaplagan ang bag-ong kahibalo<d>research, study<t>
+tandi<w>Pagtan-aw sa duha o daghang butang aron masuta ang kalainan<d>to compare<t>
+pagtandi<w>tandi<r>Ang pagtan-aw sa duha o daghang butang aron makita ang ilang kalainan ug pagkasama<d>comparison<t>
+susi<w>Pagtan-aw pag-ayo sa usa ka butang aron masuta kung husto<d>to inspect, to examine, to check<t>
+pagsusi<w>susi<r>Ang pagtan-aw pag-ayo sa usa ka butang aron mahibaloan ang tinuod nga kahimtang<d>examination, inspection, investigation<t>
+tagad<w>Pagtutok ug paghatag ug bili sa usa ka butang o tawo<d>to pay attention to, to mind, to regard<t>
+pagtagad<w>tagad<r>Ang paghatag sa hunahuna ug bili sa usa ka tawo o butang<d>attention, regard, consideration<t>
+tutok<w>Pagtan-aw nga tul-id ug dugay sa usa ka butang<d>to stare, to gaze, to focus on<t>
+pagtutok<w>tutok<r>Ang pagbutang sa tanang hunahuna sa usa lamang ka butang<d>concentration, focus<t>
+duhaduha<w>Pagbaton ug kasayoran nga dili tino kon tinuod ba o dili<d>to doubt, to hesitate<t>
+kaduhaduhaan<w>duhaduha<r>Ang kahimtang sa hunahuna nga dili tino kon tinuod ba o dili<d>doubt, uncertainty<t>
+kalagmitan<w>lagmit<r>Ang gidak-on sa kahigayonan nga mahitabo ang usa ka butang<d>likelihood, probability<t>
+sinati<w>Adunay daghang nasayran o naagian na kaniadto<d>experienced, familiar with<t>
+kasinatian<w>sinati<r>Ang kahibalo ug kahanas nga nabatonan gikan sa mga butang nga naagian na<d>experience<t>
+agi<w>Paglabay sa usa ka dapit padulong sa lain<d>to pass by, to go through<t>
+agianan<w>agi<r>Ang dalan o luna nga subayon padulong sa usa ka dapit<d>path, passage, route<t>
+kaagi<w>agi<r>Ang tanang nahitabo sa kinabuhi sa usa ka tawo o butang hangtod karon<d>past, track record, life history<t>
+hulagway<w>Sundog nga dagway sa butang o tawo nga gibutang sa panid o sa lain nga butang<d>image,picture<t>
+paghulagway<w>hulagway<r>Ang pagsaysay sa dagway ug kinaiya sa usa ka butang pinaagi sa pulong<d>description<t>
+kinauyokan<w>Ang labing mahinungdanon nga bahin o kahulogan sa usa ka butang<d>core, essence, gist<t>
+unod<w>unod(content)<r>Ang gisulti o gisulat sa sulod sa usa ka sulat, basahon o pahayag<d>content, substance<t>
+timaan<w>Bisan unsang gibutang aron mailhan ang usa ka butang<d>mark, sign, token<t>
+timailhan<w>timaan<r>Butang nga makita nga magpaila nga anaa o moabot ang usa ka kahimtang<d>sign, indication, symptom<t>
+sukod<w>Paghibalo sa gidak-on, gitas-on, o gibug-aton sa usa ka butang<d>to measure<t>
+sukod<w>Ang sumbanan sa gidak-on, gitas-on, o gibug-aton<d>measure, measurement, standard<t>
+sukdanan<w>sukod<r>Ang lagda o sumbanan nga gamiton aron hukman ang bili o kahustohan sa usa ka butang<d>standard, criterion, benchmark<t>
+dangat<w>Pag-abot sa katuyoan o sa kahimtang nga gipangandoy<d>to reach, to arrive at (a goal/state)<t>
+dangatan<w>dangat<r>Ang kahimtang nga maabtan sa kataposan human sa usa ka lakang o panghitabo<d>outcome, fate, end result<t>
+lakang<w>Usa ka lihok sa tiil sa paglakaw<d>step, pace<t>
+lakang<w>Ang usa sa mga buhat nga himoon aron matuman ang usa ka laraw<d>step, measure (action taken)<t>
+ang-ang<w>Usa sa mga lakang sa hagdanan diin tindogan sa tiil<d>step, stair, rung<t>
+ang-ang<w>Ang gidak-on o gitas-on sa kahimtang, katakos o katungdanan sa usa ka butang sa usa ka han-ay<d>level, degree, rank<t>
+han-ay<w>Pagpahimutang sa mga butang sa maayong sunodsunod<d>to arrange, to organize<t>
+han-ay<w>Ang pagsunodsunod sa mga butang sumala sa usa ka lagda<d>order, sequence, arrangement<t>
+timbang<w>Paghibalo sa gibug-aton sa usa ka butang gamit ang himan<d>to weigh<t>
+panimbang<w>timbang<r>Ang kahimtang diin ang duha ka bahin managsama ang kusog o gidaghanon<d>balance, equilibrium<t>
+katimbang<w>timbang<r>Ang butang nga managsama ang bili o gibug-aton sa lain<d>equivalent, counterpart<t>
+kaamgid<w>amgid<r>Ang pagkasama sa duha ka butang sa dagway o kinaiya<d>resemblance, similarity<t>
+sukwahi<w>Atbang ug sumpaki sa lain; dili magkauyon<d>opposite, contrary, contradictory<t>
+sukwahi sa<w>sukwahi<r>Hugpong nga magpaila nga atbang o lahi kaayo sa lain<d>contrary to,unlike<t>
+kasukwahi<w>sukwahi<r>Ang butang o hunahuna nga atbang sa lain<d>the opposite, the contrary<t>
+
+# ethics, virtue & vice
+
+pamatasan<w>batasan<r>Ang mga lagda sa katilingban kon unsa ang maayo ug daotan nga buhat<d>morals, ethics<t>
+buotan<w>Maayo ug masinugtanon ang batasan<d>well-behaved, good-natured<t>
+kabuotan<w>buotan<r>Ang maayong kinaiya sa tawo nga mabination ug masinugtanon<d>goodness, kindness, virtue<t>
+daotan<w>daot<r>Adunay tinguha nga makasamad sa uban; dili maayo ang batasan<d>bad, evil<t>
+daot<w>Nawad-an sa maayong kahimtang; luya o samdan ang panlawas<d>damaged, spoiled, sickly<t>
+kadaot<w>daot<r>Ang dili maayong sangpotanan o samad nga mahimo sa usa ka butang<d>harm, damage<t>
+kadautan<w>daot<r>Ang kinaiya o buhat nga adunay tinguha sa pagpaantos o pagsamad sa uban<d>evil, wickedness<t>
+matinud-anon<w>Dili mamakak; kanunayng nagsulti ug tinuod<d>honest, truthful<t>
+pagkamatinud-anon<w>matinud-anon<r>Ang kinaiya sa tawo nga dili mamakak ug kanunayng nagsulti sa tinuod<d>honesty, sincerity<t>
+maunongon<w>Dili mobiya o moluib; padayong nagpabilin nga tinud-anay<d>loyal, faithful<t>
+pagkamaunongon<w>maunongon<r>Ang kinaiya sa dili pagbiya o pagluib sa gisaligan<d>loyalty, faithfulness<t>
+mahinatagon<w>Malipayong mohatag ug mopaambit sa uban<d>generous, giving<t>
+pagkamahinatagon<w>mahinatagon<r>Ang kinaiya sa malipayong pag-ambit sa kaugalingong kabtangan<d>generosity<t>
+maabiabihon<w>Mainit modawat ug mag-amuma sa moduaw<d>hospitable, welcoming<t>
+pagkamaabiabihon<w>maabiabihon<r>Ang kinaiya sa mainit nga pagdawat sa mga dumuduaw<d>hospitality<t>
+pasagad<w>Walay pag-amping ug walay pagtagad sa buluhaton<d>careless, negligent<t>
+pagkapasagad<w>pasagad<r>Ang kawalay pag-amping ug pagtagad sa kaugalingong buluhaton<d>negligence, carelessness<t>
+hakog<w>Buot makapanag-iya sa tanan ug dili mohatag sa uban<d>greedy, selfish<t>
+kahakog<w>hakog<r>Ang dili maayong tinguha nga maangkon ang tanan alang sa kaugalingon<d>greed, selfishness<t>
+hambog<w>Buot magpasigarbo sa kaugalingong kabantog<d>boastful, bragging<t>
+kahambog<w>hambog<r>Ang kanunayng pagpasigarbo sa kaugalingong nahimo atubangan sa uban<d>boastfulness, arrogance<t>
+mapintas<w>Walay kaluoy ug malipay sa pagpaantos sa uban<d>cruel, brutal, vicious<t>
+kapintas<w>mapintas<r>Ang kinaiya nga walay kaluoy ug malipay sa pagpaantos sa uban<d>cruelty, brutality<t>
+bangis<w>Mapintas ug daotan ang lihok; walay kaluoy<d>fierce, cruel<t>
+kabangis<w>bangis<r>Ang kinaiya nga daling mosulong ug moigo sa uban, walay kalumo<d>ferocity, savagery<t>
+kaaghop<w>maaghop<r>Ang kinaiya sa tawo nga hinay, malinawon ug dili daling masuko<d>gentleness, meekness<t>
+tapulan<w>Dili buot mobuhat o molihok; palahuway<d>lazy<t>
+katapulan<w>tapulan<r>Ang dili pagbuot nga mobuhat o mohago<d>laziness<t>
+buang<w>Nawad-an sa maayong panghunahuna; dili na husto ang lihok<d>crazy, insane<t>
+kabuang<w>buang<r>Ang kawalay maayong panghunahuna; ang mga lihok nga walay salabotan<d>madness, folly<t>
+binuang<w>buang<r>Pulong o buhat nga walay pulos o katuyoan, kasagaran aron makakatawa<d>nonsense, foolishness, joke<t>
+bakak<w>Sukwahi sa kamatuoran; tinumotumo lang<d>false, a lie<t>
+kabakakan<w>bakak<r>Ang tanang dili tinuod nga gisulti aron malingla ang uban<d>falsehood, lies<t>
+dungganon<w>Angay pasidunggan tungod sa maayong binuhatan<d>honorable, distinguished<t>
+madungganon<w>dungganon<r>Adunay maayong ngalan ug takos pasidunggan<d>honorable, reputable<t>
+dungog<w>dungganon<r>Ang maayong ngalan ug pagtahod nga gihatag sa katilingban sa usa ka tawo<d>honor, dignity, good name<t>
+ulaw<w>Pagbati ug kakulang sa nawong tungod sa sayop o pagdayeg<d>to be ashamed, to be shy, to be embarrassed<t>
+maulawon<w>ulaw<r>Dili andam makig-uban; daling makulbaan atubangan sa uban<d>shy, timid<t>
+kaulawan<w>ulaw<r>Ang pagkawala sa maayong ngalan tungod sa daotang buhat<d>disgrace, dishonor<t>
+bantogan<w>bantog<r>Nailhan ug ginahisgotan sa kadaghanan tungod sa nahimo<d>famous, renowned<t>
+bantog<w>Inila kaayo sa daghang tawo tungod sa kahanas o nahimo<d>famous, renowned, well-known<t>
+kabantog<w>bantog<r>Ang pagkailhan sa daghang tawo tungod sa nahimo<d>fame, renown<t>
+
+# religion & the spirit
+
+kalag<w>Ang dili makita nga bahin sa tawo nga magpabilin human sa kamatayon<d>soul, spirit<t>
+diwata<w>Dili makita nga binuhat nga nagpuyo sa kinaiyahan ug adunay gahom<d>spirit, fairy, nature deity<t>
+yawa<w>Ang daotang binuhat nga kaaway sa Ginoo ug modani sa tawo sa sala<d>devil, demon<t>
+balaan<w>Putli ug gigahin alang sa Ginoo; angay tahuron pag-ayo<d>holy, sacred<t>
+kabalaan<w>balaan<r>Ang kahimtang sa pagkaputli ug pagkasakop sa Ginoo<d>holiness, sanctity<t>
+himaya<w>Ang dakong dungog, kahayag ug pagdayeg nga iya sa Ginoo o sa bantogan<d>glory, splendor<t>
+luwas<w>Pagkuha sa usa ka tawo gikan sa kakuyaw o kuyaw<d>to save, to rescue<t>
+luwas<w>Layo sa kakuyaw; walay kahadlok nga madaot<d>safe, secure, out of danger<t>
+kaluwasan<w>luwas<r>Ang kahimtang sa pagkagawas gikan sa kakuyaw, sa sala o sa kamatayon<d>salvation, safety<t>
+paghinulsol<w>hinulsol<r>Ang lalom nga kasubo sa kaugalingong sala uban ang tinguha nga dili na kini balikon<d>repentance, remorse<t>
+pangadye<w>Mga pulong nga isulti ngadto sa Ginoo, kasagaran gisaulo ug gisubli<d>prayer (recited)<t>
+tingala<w>Pagbati nga wala damha tungod sa talagsaon nga butang<d>to be surprised, to wonder<t>
+makatingala<w>tingala<r>Talagsaon nga makapabuka sa baba sa nakakita<d>surprising, amazing<t>
+katingalahan<w>tingala<r>Panghitabo nga dili masabtan sa salabotan ug gituohang gikan sa Ginoo<d>miracle, wonder<t>
+hangtod<w>Pulong nga magpaila sa utlanan sa panahon o gilay-on<d>until,up to<t>
+kahangturan<w>hangtod<r>Ang panahon nga walay kataposan<d>eternity<t>
+gaba<w>Ang silot gikan sa langit nga moabot sa tawo tungod sa dili pagtahod o pag-usik<d>divine punishment, curse (for disrespect)<t>
+
+# feelings & inner states
+
+suko<w>Pagbati ug kainit sa dughan tungod sa usa ka sayop o sala sa lain<d>to be angry<t>
+kasuko<w>suko<r>Ang kusog nga pagbati sa kainit sa dughan tungod sa sayop o sala sa lain<d>anger<t>
+makapungot<w>Makapasuko pag-ayo ug makapainit sa ulo<d>infuriating, maddening<t>
+kapungot<w>makapungot<r>Ang hilabihan nga kasuko nga lisod pugngan<d>fury, rage<t>
+lagot<w>Pagbati ug gamayng kasuko o kasamok sa buot<d>to be irritated, to be annoyed<t>
+kalagot<w>lagot<r>Ang gamay apan padayon nga kasuko tungod sa makasamok nga butang<d>annoyance, irritation<t>
+guol<w>Pagbati ug kasakit sa kasingkasing tungod sa kalisdanan<d>to be troubled, to grieve<t>
+kaguol<w>guol<r>Ang bug-at nga pagbati sa kasingkasing tungod sa kalisdanan o pagkawala<d>grief, sorrow<t>
+kagul-anan<w>guol<r>Ang mga kalisdanan ug kasakit nga gisugakod sa usa ka tawo<d>afflictions, troubles, tribulations<t>
+sakit<w>Pagbati ug pait sa lawas o pagkaluya tungod sa balatian<d>to be sick, to hurt, to ache<t>
+masakiton<w>sakit<r>Kanunay daling takboyan ug balatian; luya ang lawas<d>sickly<t>
+sakit<w>Ang dili maayong pagbati sa lawas tungod sa balatian o samad<d>illness,pain,sickness<t>
+kasakit<w>sakit<r>Ang lalom nga pag-antos sa kasingkasing o sa lawas<d>suffering, anguish<t>
+antos<w>Pagsugakod sa kasakit o kalisod nga walay mulo<d>to endure, to bear, to suffer<t>
+pag-antos<w>antos<r>Ang pagsugakod sa kasakit o kalisod sulod sa taas nga panahon<d>suffering, endurance<t>
+bangot<w>Pagbati ug lalom nga kasubo tungod sa namatay nga gimahal<d>to mourn, to grieve<t>
+pagbangotan<w>bangot<r>Ang panahon sa kasubo human mamatay ang usa ka hinigugma<d>mourning<t>
+mingaw<w>Pagbati ug kahaw-ang tungod sa pagkawala sa gimahal<d>to be lonely, to miss (someone)<t>
+kamingaw<w>mingaw<r>Ang pagbati sa kahaw-ang tungod sa pagkawala sa kauban<d>loneliness<t>
+hidlaw<w>Pagbati ug kahingawa sa usa ka tawo o butang nga dugay nang wala<d>to miss, to long for<t>
+kahidlaw<w>hidlaw<r>Ang tinguha nga makita pag-usab ang tawo o dapit nga dugay nang wala<d>longing, nostalgia<t>
+laay<w>Pagbati ug kapuol tungod sa kakulang sa kalingawan<d>to be bored<t>
+makalaay<w>laay<r>Walay kalingawan; makapungaw ug makapuol<d>boring, tedious<t>
+kalaay<w>laay<r>Ang pagbati sa kapuol tungod sa kawalay kalingawan<d>boredom<t>
+makaikag<w>ikag<r>Makapadani sa hunahuna; buot susihon pa<d>interesting<t>
+ikag<w>Naa sa kahimtang nga nagtinguha o nagdani ang hunahuna<d>interested, eager<t>
+kaikag<w>ikag<r>Ang kusog nga tinguha nga mahibalo o mobuhat sa usa ka butang<d>interest, eagerness<t>
+balaka<w>Pagbati ug kabug-at sa hunahuna tungod sa mahimong daotan<d>to worry, to be anxious<t>
+kabalaka<w>balaka<r>Ang kabug-at sa hunahuna tungod sa daotan nga mahimong mahitabo<d>worry, concern, anxiety<t>
+kulba<w>Pagbati ug kabalaka sa dughan atubangan sa hagit o kuyaw<d>to be nervous, to be anxious<t>
+makakulba<w>kulba<r>Makapakusog sa lihok sa kasingkasing tungod sa kahadlok<d>nerve-wracking, thrilling<t>
+kakulba<w>kulba<r>Ang paspas nga lihok sa kasingkasing tungod sa kahadlok o paghulat<d>nervousness, anxiety<t>
+kahinam<w>hinam<r>Ang malipayong paghulat sa usa ka butang nga moabot<d>excitement, eager anticipation<t>
+kahigawad<w>higawad<r>Ang kasubo tungod kay wala matuman ang gilauman<d>disappointment<t>
+tagbaw<w>Igo na ang nadawat ug wala nay gipangandoy nga lain<d>satisfied, content, fulfilled<t>
+katagbawan<w>tagbaw<r>Ang kahimtang nga igo na ang nadawat ug wala nay laing gitinguha<d>satisfaction, contentment<t>
+himuot<w>Pagbati ug kalipay tungod sa usa ka butang<d>to be pleased, to be delighted<t>
+kahimuot<w>himuot<r>Ang malumong kalipay nga mabati sa nakadawat ug maayong butang<d>pleasure, delight<t>
+masadya<w>sadya<r>Puno sa kasaulogan ug kalingawan<d>festive, merry<t>
+sadya<w>Puno sa kalipay ug kalingawan<d>joyful, festive, merry<t>
+kasadya<w>sadya<r>Ang kalipay ug kalingawan sa panagtigom sa daghang tawo<d>merriment, joy, festivity<t>
+hupay<w>Pagkunhod sa kasubo o sa kasakit sa lain<d>to relieve, to comfort, to ease<t>
+kahupayan<w>hupay<r>Ang pagkunhod sa kasakit o kabalaka<d>relief, comfort, consolation<t>
+katingala<w>tingala<r>Ang pagbati sa usa nga nakakita o nakadungog sa wala damha<d>surprise, astonishment<t>
+kaulaw<w>ulaw<r>Ang pagbati sa kainit sa nawong tungod sa sayop o sa pagtan-aw sa uban<d>shame, shyness, embarrassment<t>
+mahay<w>Pagbati ug kasubo tungod sa usa ka buhat o pagpili nga sayop<d>to regret<t>
+pagmahay<w>mahay<r>Ang kasubo tungod sa sayop nga nahimo o sa kahigayonan nga nausik<d>regret<t>
+ibog<w>Pagbati ug kusog nga tinguha sa usa ka butang<d>to desire, to crave<t>
+kaibog<w>ibog<r>Ang kusog nga tinguha nga maangkon ang butang nga anaa sa lain<d>envy, covetousness, craving<t>
+abugho<w>Pagbati ug kasina kung adunay lain nga mahigugma sa imong gimahal<d>to be jealous<t>
+kaabughoan<w>abugho<r>Ang kahadlok ug kasuko nga mawala ang gimahal tungod sa lain<d>jealousy<t>
+silag<w>Pagbati ug lalom nga pagdumili ug kalagot sa usa ka butang o tawo<d>to loathe, to detest<t>
+kasilag<w>silag<r>Ang lalom nga pagdumili ug pagsalikway sa usa ka tawo o butang<d>loathing, aversion<t>
+makaluod<w>Makapasuka; dili makapahimuot tan-awon<d>disgusting, nauseating<t>
+kaluod<w>makaluod<r>Ang pagbati sa usa nga buot mosuka tungod sa nakita o nasimhotan<d>disgust<t>
+
+# economy, work & wealth
+
+kinahanglan<w>Pagkadinalian nga buhaton ang usa ka butang kay kung dili dili matuman ang tumong<d>to need, to have to, must<t>
+panginahanglan<w>kinahanglan<r>Ang butang nga dili mahimong wala aron mabuhi o molampos<d>need, requirement<t>
+kinahanglanon<w>kinahanglan<r>Ang mga butang nga gamiton matag adlaw aron mabuhi, sama sa pagkaon ug sinina<d>necessities, essentials<t>
+kuha<w>Pagkupot o pagdala sa usa ka butang gikan sa usa ka dapit<d>to get, to take<t>
+kapanguhaan<w>kuha<r>Ang tanang bahandi, yuta, tubig ug kusog nga mahimong gamiton sa usa ka katawhan<d>resources<t>
+patigayon<w>Pagpalit ug pagbaligya aron mokita ug abot<d>to do business, to trade<t>
+katigayonan<w>patigayon<r>Ang kahimtang sa pagkadato ug pagbaton ug igo nga kabtangan<d>prosperity, wealth<t>
+uswag<w>Pagsulong ngadto sa mas maayong kahimtang gikan sa una<d>to progress, to advance, to improve<t>
+kauswagan<w>uswag<r>Ang pag-abot sa usa ka katilingban o tawo sa mas maayong kahimtang<d>progress, prosperity, advancement<t>
+kabos<w>Kulang sa kwarta ug kabtangan<d>poor<t>
+kakabos<w>kabos<r>Ang kahimtang sa kakulang sa kwarta, pagkaon ug kabtangan<d>poverty<t>
+sa wala pa<w>wala<r>Hugpong nga magpaila nga nahitabo kini sa atubangan sa lain<d>before,prior to<t>
+wala<w>Pulong nga magpaila nga dili nahitabo o dili makaplagan<d>none,nothing,there isn't<t>
+kawad-on<w>wala<r>Ang hilabihan nga kakulang sa tanang kinahanglanon<d>destitution, want, deprivation<t>
+tigom<w>tigom(save)<r>Pagdaginot ug kwarta alang sa umaabot<d>to save (money)<t>
+tinigom<w>tigom(save)<r>Ang kwarta nga gidaginot ug gitipigan alang sa umaabot<d>savings<t>
+utang<w>Pagkuha ug kwarta o butang nga bayran ra unya<d>to owe, to buy on credit<t>
+utang<w>Ang kwarta o butang nga gihulaman ug kinahanglan bayran<d>debt<t>
+pautang<w>utang<r>Ang kwarta nga gipahulam ngadto sa lain nga kinahanglan iuli uban ang tubo<d>loan (given), credit<t>
+tubo<w>tubo(profit)<r>Ang dugang nga kwarta nga makuha gikan sa patigayon o sa gipahulam<d>profit, interest (on money)<t>
+lugi<w>Ang kwarta nga nawala sa patigayon tungod kay mas dako ang gigugol kay sa halin<d>financial loss<t>
+amo<w>amo(master)<r>Ang tawo nga nagsuhol ug nagsugo sa mga mamumuo<d>boss, employer<t>
+sinuholan<w>suhol<r>Tawo nga gibayran matag bulan aron mohimo ug buluhaton alang sa lain<d>employee, hired worker<t>
+magpapatigayon<w>patigayon<r>Tawo nga nagpalit ug nagbaligya aron mokita<d>businessperson, merchant, trader<t>
+hago<w>Pagbuhat sa bug-at nga lihok sa lawas aron mokita o makahuman<d>to toil, to labor<t>
+kahago<w>hago<r>Ang paggamit sa kusog sa lawas ug hunahuna sa buluhaton sulod sa taas nga panahon<d>toil, hard work, labor<t>
+bansay<w>Pagsubli-subli sa usa ka lihok aron mahanas niini<d>to practice, to train, to drill<t>
+pagbansay<w>bansay<r>Ang pagsubli sa usa ka buluhaton aron mahanas<d>training, practice<t>
+sulay<w>Pagtilaw sa lasa sa pagkaon o ilimnon<d>to taste, to sample<t>
+sulay<w>Pagbuhat sa usa ka butang aron tan-awon kon mahimo ba o molampos<d>to try, to attempt, to test<t>
+pagsulay<w>sulay<r>Ang lisod nga kahimtang nga moabot aron mailhan ang kalig-on sa usa ka tawo<d>trial, ordeal, test<t>
+tabang<w>Ang kusog, kwarta o butang nga ihatag sa nanginahanglan<d>help, aid, assistance<t>
+amot<w>Ang bahin nga ihatag sa matag usa alang sa usa ka tumong sa pundok<d>contribution, share<t>
+pasidungog<w>Paghatag ug pagtahod ug pagdayeg sa nakahimo ug bantogan<d>to honor, to pay tribute to<t>
+pasidungog<w>Butang o pulong nga ihatag aron ipakita ang pagtahod sa usa ka maayong nahimo<d>award, honor, tribute<t>
+
+# communication & language
+
+hisgot<w>Paghatag ug pulong mahitungod sa usa ka butang<d>to mention, to discuss<t>
+hilisgotan<w>hisgot<r>Ang butang nga gihatagan ug tagad sa panagsulti<d>topic, subject<t>
+panaghisgot<w>hisgot<r>Ang pagbayloay ug hunahuna sa daghang tawo mahitungod sa usa ka butang<d>discussion<t>
+lantugi<w>Pagbinaisay sa duha ka bahin nga managkalahi ug hunahuna<d>to debate, to argue<t>
+panaglantugi<w>lantugi<r>Ang panagsulti diin ang duha ka bahin naningkamot sa pagpakita nga husto ang ilang hunahuna<d>debate<t>
+lalis<w>Pagbatok pinaagi sa pulong tungod sa dili pag-uyon<d>to argue, to dispute, to contradict<t>
+panaglalis<w>lalis<r>Ang pagsumpaki pinaagi sa pulong tungod sa lahi nga panghunahuna<d>argument, quarrel<t>
+uyon<w>Pagdawat nga husto o maayo ang usa ka tanyag o panghunahuna<d>to agree, to consent<t>
+panag-uyon<w>uyon<r>Ang kahimtang diin ang tanan managsama ang hunahuna ug walay supak<d>agreement, consensus, harmony<t>
+pulong<w>Usa o pundok sa mga timaan nga adunay kahulogan<d>word<t>
+pamulong<w>pulong<r>Ang taas nga pagsulti atubangan sa daghang tawo<d>speech, address, oration<t>
+pahibalo<w>Paghatag ug kasayoran ngadto sa lain mahitungod sa usa ka butang<d>to inform, to notify<t>
+pahibalo<w>Sinulat o gisulti nga kasayoran nga ihatag sa kadaghanan<d>announcement, notice<t>
+hungihong<w>Balita nga gisugid sa usag usa apan wala masayri kon tinuod ba<d>rumor, hearsay<t>
+tabi<w>Ang pagsugilon mahitungod sa kinabuhi sa uban samtang wala sila<d>gossip<t>
+saad<w>Paghatag ug pulong nga buhaton gayod ang usa ka butang sa umaabot<d>to promise<t>
+panaad<w>saad<r>Ang lig-on nga pulong nga buhaton gayod ang usa ka butang<d>vow, pledge<t>
+dayeg<w>Paghatag ug maayong pulong sa nakahimo ug maayo<d>to praise, to compliment<t>
+pagdayeg<w>dayeg<r>Ang maayong pulong nga ihatag sa nakahimo ug maayo<d>praise, compliment<t>
+balita<w>Pagsugid sa bag-ong nahitabo ngadto sa lain<d>to report (news), to tell<t>
+balita<w>Bag-ong kasayoran mahitungod sa nahitabo<d>news<t>
+tigbalita<w>balita<r>Tawo nga nangita ug nagsulat sa mga bag-ong nahitabo alang sa mantalaan<d>reporter, journalist<t>
+balak<w>Sinulat nga adunay han-ay nga mga pulong ug kasingkasing<d>poem<t>
+magbabalak<w>balak<r>Tawo nga nagsulat ug mga sinulat nga adunay han-ay ug honi sa mga pulong<d>poet<t>
+
+# time & change
+
+nangagi<w>agi<r>Ang tanang panahon ug panghitabo sa wala pa ang karon<d>the past<t>
+dugay<w>Paggamit ug taas nga panahon sa paghimo o pagpabilin<d>to take a long time, to linger<t>
+kadugayon<w>dugay<r>Ang taas nga paglungtad sa panahon; ang mahitabo sa ulahi human sa daghang adlaw<d>length of time, the long run<t>
+tuig<w>Taas nga panahon nga adunay napulog-duha ka bulan<d>year<t>
+panuigon<w>tuig<r>Ang gitas-on sa kinabuhi sukad sa pagkatawo<d>age<t>
+katuigan<w>tuig<r>Ang taas nga bahin sa kasaysayan nga milungtad sa daghang ting-ulan ug ting-init<d>years, era, period<t>
+dali<w>Pagpaspas sa lihok aron dili maulahi<d>to hurry, to be quick<t>
+kadali<w>dali<r>Ang kinahanglan nga buhaton dayon nga walay langan<d>haste, urgency<t>
+hinay<w>Dugay molihok o mahuman; dili paspas<d>slow<t>
+kahinay<w>hinay<r>Ang kahimtang sa paglihok o pagbuhat nga dugay mahuman<d>slowness<t>
+hugna<w>Usa sa mga bahin sa usa ka dagan o buluhaton nga mosunodsunod<d>phase, stage<t>
+sumad<w>Ang adlaw nga mahitabo usa ka tuig human sa usa ka panghitabo<d>anniversary<t>
+
+# space, structure & extremes
+
+libot<w>Paglakaw sa tanang kilid sa usa ka dapit o butang<d>to go around, to circle, to roam<t>
+palibot<w>libot<r>Ang tanang butang ug dapit nga anaa sa duol ug sa kilid sa usa ka tawo o butang<d>surroundings, environment<t>
+kinaiya<w>Ang lawom nga kahimtang o hilig sa usa ka tawo o butang<d>nature,character,trait<t>
+kinaiyahan<w>kinaiya<r>Ang kalibotan nga wala himoa sa tawo: ang kahoy, dagat, bukid ug mananap<d>nature, the natural world<t>
+tumoy<w>Ang kataposang dapit o talinis nga bahin sa usa ka butang<d>tip,end,point<t>
+kinatumyan<w>tumoy<r>Ang labing taas nga dapit o ang kataposang utlanan sa usa ka butang<d>summit, peak, extremity<t>
+taas<w>Dako ang gilay-on gikan sa ubos paingon sa ibabaw, o gikan sa sinugdan paingon sa tumoy<d>tall, long, high<t>
+hataas<w>taas<r>Labaw ka layo ang tumoy gikan sa yuta kaysa sa naandan<d>lofty, towering<t>
+gitas-on<w>taas<r>Ang gilay-on gikan sa ubos paingon sa tumoy<d>height<t>
+kinatas-an<w>taas<r>Ang labing ibabaw nga ang-ang o dapit<d>highest point, peak<t>
+ubos<w>Naa sa labaw ka hamubo nga dapit; dili taas<d>low<t>
+kaubsanan<w>ubos<r>Ang dili pagpataas sa kaugalingon sa atubangan sa uban<d>humility, lowliness<t>
+pagpaubos<w>ubos<r>Ang dili pagpasigarbo sa kaugalingon<d>humbling oneself, humility<t>
+kinaubsan<w>ubos<r>Ang dapit o ang-ang nga anaa sa labing ilalom<d>lowest point, bottom<t>
+lalom<w>Layo paingon sa ubos gikan sa nawong<d>deep<t>
+giladmon<w>lalom<r>Ang gilay-on gikan sa nawong paingon sa kinaubsan<d>depth<t>
+kinahiladman<w>lalom<r>Ang labing lawom nga bahin sa dagat o sa usa ka butang<d>the depths, deepest part<t>
+maayo<w>Naa sa husto nga kahimtang; makapahimuot ug makatabang<d>good<t>
+kinamaayohan<w>maayo<r>Ang labing husto o labing nindot sa tanan<d>the best, the finest<t>
+tibuok<w>Way kulang ug walay bahin nga nawala<d>whole, entire<t>
+katibuk-an<w>tibuok<r>Ang tanang bahin nga giipon isip usa<d>entirety, the whole<t>
+kinatibuk-an<w>tibuok<r>Ang tanang bahin nga gitan-aw nga dungan; ang dili piho<d>the whole, the general<t>
+
+# abstract qualities
+
+mahinungdanon<w>hinungdan<r>Dakog bili ug kinahanglan tagdon pag-ayo<d>important, significant<t>
+hinungdan<w>Ang nag-una nga nakahimo o nakapahinabo sa usa ka butang<d>reason, cause<t>
+kahinungdanon<w>hinungdan<r>Ang dakong bili sa usa ka butang nga angay tagdon pag-ayo<d>importance, significance<t>
+dagaya<w>Daghan kaayo; dili nihit, dili gamay<d>abundant, plentiful<t>
+kadagaya<w>dagaya<r>Ang kahimtang nga daghan kaayo ang anaa<d>abundance, plenty<t>
+nihit<w>Diyutay ra ug lisod makaplagan; dili dagaya<d>scarce, in short supply<t>
+kanihit<w>nihit<r>Ang kahimtang nga diyutay ra ug lisod makaplagan<d>scarcity, shortage<t>
+tukma<w>Husto gayod ug walay sayop; mohaom pag-ayo<d>exact, precise, accurate<t>
+katukma<w>tukma<r>Ang kahimtang nga husto gayod ug walay sayop<d>accuracy, precision<t>
+yano<w>Dili lisod; walay daghang bahin o dayandayan<d>simple, plain<t>
+kayano<w>yano<r>Ang kahimtang nga walay daghang bahin ug sayon sabton<d>simplicity, plainness<t>
+hapsay<w>Han-ay ug nindot tan-awon; dili magubot<d>neat, tidy, orderly<t>
+kahapsay<w>hapsay<r>Ang kahimtang sa butang nga anaa sa hustong dapit ug nindot tan-awon<d>tidiness, orderliness<t>
+lunsay<w>Walay sagol; usa ra ka matang sa butang<d>pure, unmixed, unadulterated<t>
+kalunsay<w>lunsay<r>Ang kahimtang nga walay sagol nga lain<d>purity (unmixed)<t>
+putli<w>Walay buling sa lawas o sa hunahuna; hinlo ug walay sala<d>pure, virtuous<t>
+kaputli<w>putli<r>Ang kahimtang sa lawas o hunahuna nga walay buling o sala<d>purity, chastity, innocence<t>
+mahal<w>Dako ang bili nga bayran<d>expensive, dear<t>
+kamahal<w>mahal<r>Ang taas nga bili nga kinahanglan bayran<d>high cost, expensiveness<t>
+matahom<w>tahom<r>Makapadani ug makapahingangha tan-awon<d>beautiful, gorgeous<t>
+tahom<w>Makapaibog tan-awon tungod sa nindot nga hulagway<d>beautiful, lovely<t>
+katahom<w>tahom<r>Ang kinaiya sa butang o tawo nga makapahimuot sa mata<d>beauty<t>
+ngil-ad<w>Dili makapahimuot tan-awon; walay katahom<d>ugly<t>
+kangil-ad<w>ngil-ad<r>Ang kinaiya sa butang o tawo nga dili makapahimuot tan-awon<d>ugliness<t>
+hilom<w>Pag-undang sa pagsaba; pagpabilin nga walay tingog<d>to be quiet, to be silent<t>
+hilom<w>Walay saba ni tingog; malinawon ang palibot<d>quiet, silent, still<t>
+hilomon<w>hilom<r>Diyutay ra ug sulti; dili hilig mosugilon<d>quiet, reserved (of a person)<t>
+kahilom<w>hilom<r>Ang kahimtang nga walay saba ni tingog<d>silence, stillness<t>
+saba<w>Daghan ug tingog; dili hilom<d>noisy, loud<t>
+kasaba<w>saba<r>Ang daghang tingog nga makasamok sa dunggan<d>noise, din<t>
+kaguliyang<w>Ang kasamok sa daghang tawo nga nagsinggit ug naglihok nga walay han-ay<d>commotion, uproar<t>
+gutom<w>Pagbati nga haw-ang ang tiyan ug nagkinahanglan na ug pagkaon<d>to be hungry<t>
+kagutom<w>gutom<r>Ang kakulang sa pagkaon sa usa ka tawo o katawhan<d>hunger, famine<t>
+
+# acts & attitudes (pag- nouns)
+
+pag-ila<w>ila(recognize)<r>Ang pagdawat sa kadaghanan o sa uban nga tinuod, husto o takos ang usa ka butang<d>recognition, acknowledgment<t>
+dawat<w>Pagkuha sa butang nga gihatag o gipadala sa lain<d>to receive, to accept<t>
+pagdawat<w>dawat<r>Ang pag-uyon nga kuhaon ang gihatag o ang pagpasakop sa usa ka tawo sa pundok<d>acceptance, reception<t>
+pagsalikway<w>salikway<r>Ang dili pagdawat ug pagpalayo sa usa ka tawo, hunahuna o tanyag<d>rejection<t>
+tuman<w>Pagsunod ug paghuman sa gisugo o gisaad<d>to obey, to fulfill, to carry out<t>
+pagtuman<w>tuman<r>Ang pagsunod sa lagda o pagbuhat sa gisaad hangtod mahuman<d>fulfillment, compliance<t>
+sunod<w>Pagbuhat sumala sa gisugo o sa lagda<d>to follow, to obey<t>
+pagsunod<w>sunod<r>Ang pagbuhat sumala sa gisugo sa may katungod<d>obedience, compliance<t>
+supak<w>Pagbatok o dili pag-uyon sa gisulti o gisugo<d>to oppose, to object, to disobey<t>
+masupakon<w>supak<r>Dili buot motuman; kanunayng mobatok sa sugo<d>rebellious, disobedient, defiant<t>
+pagsupak<w>supak<r>Ang dili pag-uyon ug pagbatok sa usa ka sugo o hunahuna<d>opposition, objection<t>
+amping<w>Pag-atiman pag-ayo aron dili madaot o masakitan<d>to be careful, to take care<t>
+maampingon<w>amping<r>Naghatag ug dakong pagtagad aron dili masayop o madaot<d>careful, cautious<t>
+pag-amping<w>amping<r>Ang paghatag ug pagtagad aron walay madaot o masakitan<d>care, caution<t>
+atiman<w>Paghatag ug pag-amping ug panginahanglan sa usa ka tawo o butang<d>to take care of, to tend<t>
+pag-atiman<w>atiman<r>Ang paghatag sa tanang kinahanglanon sa usa ka tawo nga dili makabuhat alang sa kaugalingon<d>care, caregiving<t>
+amuma<w>Paghatag ug pag-atiman ug gugma sa nagtubo nga bata o tanom<d>to nurture, to foster, to care for<t>
+pag-amuma<w>amuma<r>Ang pag-atiman ug pagtudlo sa bata hangtod nga mohamtong<d>nurturing, upbringing<t>
+lahutay<w>Pagpadayon nga lig-on bisan sa taas nga kalisdanan<d>to persevere, to endure, to last<t>
+paglahutay<w>lahutay<r>Ang padayon nga paningkamot bisan sa taas nga kalisdanan<d>perseverance, endurance<t>
+butyag<w>Pagpadayag sa tinago aron mahibaloan sa uban<d>to reveal, to disclose<t>
+pagbutyag<w>butyag<r>Ang pagpadayag sa tinago aron mahibaloan sa uban<d>disclosure, revelation<t>
+salamat<w>Pulong nga magpaila ug pag-ila sa nadawat nga tabang<d>thanks,thank you<t>
+pagpasalamat<w>salamat<r>Ang pagpakita nga nakaila sa maayong gihimo sa lain<d>gratitude, thanksgiving<t>
+likay<w>Paglikod o pagpalayo sa kakuyaw o sa dili maayo<d>to avoid, to evade<t>
+paglikay<w>likay<r>Ang pagpalayo sa daotan o ang pagpugong aron dili kini mahitabo<d>avoidance, prevention<t>
+
+# more qualities & states
+
+baskog<w>Kusog ug walay sakit nga lawas; puno sa kabuhi<d>strong, vigorous, healthy<t>
+kabaskog<w>baskog<r>Ang kusog ug kahimsog sa lawas<d>vigor, robustness<t>
+buhi<w>Pagtangtang sa gapos aron makagawas ang nabilanggo<d>to release, to set free, to let go<t>
+buhi<w>Nagginhawa ug naglihok pa; wala pa mamatay<d>alive, living<t>
+kabuhi<w>buhi<r>Ang kusog ug kadasig nga makita sa usa ka tawo, mananap o tanom<d>vitality, liveliness<t>
+kalamdagan<w>lamdag<r>Ang pag-abot sa tin-aw nga pagsabot human sa kalibog o kangitngit sa hunahuna<d>enlightenment, clarity<t>
+
+# more people, society & belief
+
+kinaadman<w>Ang tanang kahibalo nga natigom pinaagi sa pagtuon ug panukiduki<d>learning, knowledge, science<t>
+lungsoranon<w>Tawo nga sakop ug molupyo sa usa ka dapit nga adunay katungod<d>citizen, townsperson<t>
+pagkalungsoranon<w>lungsoranon<r>Ang kahimtang sa pagkasakop sa usa ka nasod uban ang tanang katungod ug katungdanan niini<d>citizenship<t>
+lumad<w>Tawo nga gikan gayod sa usa ka dapit sukad pa sa iyang katigulangan<d>native, indigenous person<t>
+dumuloong<w>Tawo nga miabot gikan sa laing dapit ug mipuyo sa dili iyang yuta<d>settler, immigrant, sojourner<t>
+tawo<w>Buhing binuhat nga makahunahuna ug makasulti<d>person,human<t>
+katawhan<w>tawo<r>Tibuok pundok sa mga molupyo sa usa ka dapit o nasod<d>people, populace<t>
+pagkatawo<w>tawo<r>Ang pag-abot sa kalibotan sa bag-ong buhi<d>birth, being born<t>
+natawhan<w>tawo<r>Ang dapit diin una nakita sa usa ka bata ang kalibotan<d>birthplace<t>
+kinabuhi<w>Ang kahimtang sa usa ka binuhat nga nagginhawa ug naglihok<d>life<t>
+panginabuhi<w>kinabuhi<r>Ang paagi diin ang tawo magkita aron mabuhi<d>livelihood,occupation<t>
+pagkinabuhi<w>kinabuhi<r>Ang naandang paagi sa pagpuyo sa usa ka tawo o katawhan<d>way of life, lifestyle<t>
+puyo<w>Pagpabilin ug dugay sa usa ka balay o dapit<d>to live, to reside, to stay<t>
+pagpuyo<w>puyo<r>Ang pagpabilin ug pagdugay sa usa ka dapit uban sa uban<d>living, residing, cohabitation<t>
+mamumuo<w>Tawo nga maghago sa kusog sa lawas aron mokita<d>worker, laborer<t>
+pamuo<w>mamumuo<r>Ang buluhaton nga gihimo baylo sa suhol<d>employment, work, job<t>
+bayad<w>Paghatag ug kwarta isip kapalit sa butang, alagad, o utang<d>to pay<t>
+bayranan<w>bayad<r>Ang kwarta nga kinahanglan ihatag tungod sa utang o sa nagamit<d>payable, bill, dues<t>
+tagna<w>Pagsulti nga daan kon unsa ang mahitabo sa umaabot<d>to predict, to foretell, to prophesy<t>
+pagtagna<w>tagna<r>Ang pagsulti daan kon unsa ang mahitabo sa umaabot<d>prediction, prophecy<t>
+manalagna<w>tagna<r>Tawo nga gituohang nakadawat sa pulong sa Ginoo bahin sa umaabot<d>prophet<t>
+magwawali<w>wali<r>Tawo nga nagtudlo sa pagtulun-an sa Ginoo atubangan sa katawhan<d>preacher<t>
+barang<w>Daotang gahom nga gamiton aron masakitan ang tawo pinaagi sa gagmayng mananap<d>sorcery, witchcraft<t>
+isigkatawo<w>Ang matag usa ka tawo nga kauban nimo dinhi sa kalibotan<d>fellow human, neighbour<t>
+
+# requests, complaints & warnings
+
+sumbong<w>Pagsugid sa sayop sa lain ngadto sa may katungod<d>to report, to tattle, to accuse<t>
+sumbong<w>Ang gisulti ngadto sa may katungod mahitungod sa sayop o sala sa lain<d>complaint, accusation, charge<t>
+hangyo<w>Pagpangamuyo nga matinahuron aron tagaan ug tabang<d>to request, to plead, to beg<t>
+hangyo<w>Ang matinahuron nga pagpangayo sa usa ka butang<d>request, plea<t>
+tugon<w>Paghatag ug pahimangno o sugo nga buhaton sa umaabot<d>to instruct, to enjoin, to advise<t>
+tugon<w>Ang sugo o tambag nga gibilin sa usa ka tawo aron tumanon sa umaabot<d>instruction, last wish, bequest<t>
+pahimangno<w>Paghatag ug tambag aron malikayan ang dili maayo<d>to advise, to admonish<t>
+pahimangno<w>Ang tambag nga gihatag aron malikayan ang usa ka sayop<d>admonition, reminder<t>
+pasidaan<w>Pagsulti nga daan aron makalikay sa kakuyaw o sayop<d>to warn, to caution<t>
+pasidaan<w>Ang pahibalo nga gihatag daan bahin sa umaabot nga kakuyaw<d>warning, caution<t>
+
+# change, movement & loss
+
+pagkawala<w>wala<r>Ang dili na pagkakita o pagkabaton sa usa ka butang o tawo<d>loss, disappearance<t>
+biya<w>Paggikan sa usa ka dapit o pagbilin sa usa ka tawo o butang<d>to leave, to depart, to abandon<t>
+pagbiya<w>biya<r>Ang paggikan sa usa ka dapit o ang pagbilin sa usa ka tawo<d>departure, abandonment<t>
+abot<w>Pagkab-ot sa usa ka dapit human sa panaw<d>to arrive, to reach<t>
+abot<w>Ang nakuha gikan sa uma o gikan sa hago<d>harvest, yield, income<t>
+pag-abot<w>abot<r>Ang takna nga maabtan sa naglakaw ang dapit nga iyang gipadulngan<d>arrival<t>
+balhin<w>Pagkuha sa butang gikan sa usa ka dapit ngadto sa lain<d>to move, to transfer<t>
+pagbalhin<w>balhin<r>Ang pagpuyo o pagbutang sa usa ka butang sa laing dapit<d>move, relocation, transfer<t>
+puli<w>Pagkuha sa dapit o sa katungdanan sa lain<d>to replace, to substitute<t>
+kapuli<w>puli<r>Tawo o butang nga mokuha sa dapit o buluhaton sa lain<d>replacement, substitute<t>
+bag-o<w>Karon pa lang nahimo o napalit; wala pa magamit ug dugay<d>new<t>
+kabag-ohan<w>bag-o<r>Ang mga butang o paagi nga wala pa makita kaniadto<d>novelty, innovation, new developments<t>
+bihag<w>Tawo nga nadakpan sa kaaway sa gubat ug gikuptan<d>captive, hostage, prisoner of war<t>
+pait<w>Adunay lasa nga dili makapahimuot, sama sa ampalaya<d>bitter<t>
+kapait<w>pait<r>Ang lalom nga kasakit o kalisod nga nabati sa kasingkasing<d>bitterness, hardship<t>
+kahamugaway<w>hamugaway<r>Ang kahimtang nga walay kabalaka ug walay kalisod<d>comfort, ease, leisure<t>
+kaanyag<w>maanyag<r>Ang hapsay ug malumo nga katahom sa usa ka tawo o butang<d>grace, beauty<t>
+malumo<w>Hinay ug hapsay ang paghikap; dili bangis o mapintas<d>gentle, tender, mild<t>
+kalumo<w>malumo<r>Ang kinaiya sa paghikap o pagtagad nga hinay ug mahigugmaon<d>tenderness, gentleness<t>
+
+# more discourse, texts & knowledge
+
+kapilian<w>pili<r>Ang mga butang o paagi nga mahimong kuhaon, diin usa ra ang dawaton<d>options, choices, alternatives<t>
+pagpili<w>pili<r>Ang paghukom kon unsa sa daghang butang ang kuhaon<d>choice, selection<t>
+tudlo<w>tudlo(teach)<r>Paghatag ug kahibalo o kahanas ngadto sa tinun-an<d>to teach<t>
+magtutudlo<w>tudlo(teach)<r>Tawo nga maghatag ug kahibalo ngadto sa mga tinun-an<d>teacher<t>
+panudlo<w>tudlo(teach)<r>Ang kahibalo o sugo nga gihatag aron sundon o tun-an<d>teaching, instruction, guidance<t>
+tinubdan<w>tubod<r>Ang tawo, basahon o dapit nga gikuhaan sa kasayoran<d>source (of information)<t>
+una<w>Paglihok o paglakaw sa wala pa ang uban<d>to go first, to lead, to precede<t>
+una<w>Pulong nga magpaila nga nahitabo kini sa wala pa ang lain<d>before,first<t>
+una<w>Ang anaa sa sinugdanan sa han-ay<d>first<t>
+pasiuna<w>una<r>Ang sinugdanan nga bahin sa basahon o pamulong nga mosaysay kon unsa ang mosunod<d>introduction, preface<t>
+ulohan<w>ulo<r>Ang ngalan nga gibutang sa ibabaw sa sinulat, basahon o awit<d>title, heading<t>
+katingbanan<w>tingob<r>Ang mubo nga asoy sa kinauyokan sa taas nga sinulat o pamulong<d>summary<t>
+panultihon<w>Mubo ug karaan nga pulong nga nagtudlo ug kaalam sa kinabuhi<d>proverb, saying<t>
+sambingay<w>Mubo nga sugilanon nga gigamit aron itudlo ang usa ka kamatuoran o pagtulun-an<d>parable, allegory<t>
+binalaybay<w>Sinulat nga adunay sukod ug honi sa mga pulong, kasagaran alang sa pagbati<d>poem, verse<t>
+pananglitan<w>Pulong nga magpaila nga mosunod ang usa ka hulagway sa giingon<d>for example<t>
+pananglitan<w>Usa ka butang nga gipakita aron masabtan ang usa ka lagda o hunahuna<d>example, instance<t>
+tumbas<w>Butang nga managsama ang bili, gidak-on o kahulogan sa lain<d>equivalent, counterpart<t>
+kaangtanan<w>angot<r>Ang kalabotan sa duha ka tawo, pundok o butang<d>relationship, relation, connection<t>
+dagan<w>Paspas nga paglihok sa tiil nga mas kusog pa kay sa paglakaw<d>to run<t>
+dagan<w>Ang paagi nga mopadayon ang usa ka panghitabo gikan sa sinugdanan hangtod sa kataposan<d>course, progress (of events)<t>
+panahon<w>Ang kahimtang sa langit kon init, ulan, o bugnaw<d>weather<t>
+panahon<w>Padayon nga pag-agi sa mga takna ug adlaw<d>time<t>
+kapanahonan<w>panahon<r>Usa ka taas nga bahin sa kasaysayan nga adunay kaugalingong kinaiya<d>era, epoch, age<t>
+tunga<w>Pagbahin sa usa ka butang ngadto sa duha ka managsama nga bahin<d>to halve, to split in two<t>
+tunga<w>Ang dapit nga sama ang gilay-on sa duha ka tumoy<d>middle,center,half<t>
+kinatung-an<w>tunga<r>Ang dapit nga managsama ang gilay-on gikan sa tanang kilid<d>center, midpoint<t>
+buhat<w>Paghimo o pagtuman sa usa ka lihok o lakang<d>to do, to make<t>
+binuhat<w>buhat<r>Bisan unsa nga buhi nga gimugna sa Ginoo<d>creature, created being<t>
+buhatan<w>buhat<r>Dapit diin nagpangalagad ang mga mamumuo sa usa ka tagdumala<d>office, agency<t>
+buhat<w>Lihok o butang nga nahimo sa usa ka tawo<d>deed,act,work<t>
+binuhatan<w>buhat<r>Ang tanang nahimo sa usa ka tawo sa iyang kinabuhi, maayo man o daotan<d>deeds, works, accomplishments<t>
+tinguha<w>Pagbaton ug kusog nga pangandoy sa usa ka butang<d>to desire, to aspire<t>
+tinguha<w>Ang butang nga gipangandoy ug gipaningkamotan nga maangkon<d>desire, wish, aim<t>
+damgo<w>Pagtan-aw ug mga hulagway sa hunahuna samtang nagkatulog<d>to dream<t>
+damgo<w>Ang dakong pangandoy nga gitinguha nga matuman sa kinabuhi<d>dream, ambition<t>
+kahinangop<w>hinangop<r>Ang pagbati ug pagsabot sa kahimtang sa uban<d>sympathy, empathy<t>
+
+# more society, power & law
+
+lalawigan<w>Dako nga bahin sa nasod nga adunay daghang lungsod ug dakbayan ug kaugalingong pangulo<d>province<t>
+kaulohan<w>ulo<r>Ang dakbayan diin nahimutang ang kagamhanan sa nasod o lalawigan<d>capital (city)<t>
+kasugoan<w>sugo<r>Ang mga lagda nga gihatag sa may labing taas nga gahom aron tumanon<d>commandments, decrees<t>
+matngon<w>Mabantayon ug andam kanunay; dili pasagdan<d>alert, attentive<t>
+pahamatngon<w>matngon<r>Ang tambag o pasidaan nga gihatag aron magbantay ang usa<d>admonition, warning<t>
+alagad<w>Pagtabang ug pagtuman sa mga sugo sa lain isip katungdanan<d>to serve<t>
+pangalagad<w>alagad<r>Ang buluhaton nga gihimo alang sa kaayohan sa uban o sa katilingban<d>service, ministry, public service<t>
+lambo<w>Pagtubo ug pag-uswag paingon sa labaw ka maayong kahimtang<d>to develop, to thrive, to prosper<t>
+pagpalambo<w>lambo<r>Ang paningkamot aron mouswag ang usa ka dapit, katilingban o kahanas<d>development, improvement<t>
+sulong<w>Pagpadayon paingon sa kaaway o sa atubangan<d>to advance, to charge forward<t>
+pagsulong<w>sulong<r>Ang kusog nga pag-adto sa kaaway aron sakopon o pildihon<d>attack, offensive, invasion<t>
+salipod<w>Pagtago sa luyo sa usa ka butang aron dili makita<d>to take cover, to shield oneself<t>
+panalipod<w>salipod<r>Pagbantay aron walay makadaot sa usa ka tawo o butang<d>to protect, to defend<t>
+pagpanalipod<w>salipod<r>Ang tanang lihok aron dili madaot ang usa ka nasod, tawo o butang<d>defense, protection<t>
+sukol<w>Pagbatok sa nagpaantos o naglupig gamit ang kusog<d>to resist, to fight back<t>
+pagsukol<w>sukol<r>Ang pagbatok sa nagdaog-daog o sa mananakop<d>resistance<t>
+pag-alsa<w>alsa<r>Ang pagtindog sa katawhan batok sa ilang mga pangulo aron mausab ang kahimtang<d>uprising, revolt, rebellion<t>
+pakigbisog<w>Pagpaningkamot ug pagbatok aron makab-ot ang gitinguha<d>to struggle, to strive, to contend<t>
+pakigbisog<w>Ang taas nga pagbatok ug paningkamot sa usa ka katawhan aron makab-ot ang kagawasan o katarong<d>struggle, fight (for a cause)<t>
+pangawat<w>kawat<r>Ang pagkuha sa butang sa lain nga walay katungod<d>theft, robbery<t>
+balos<w>Ang ihatag isip baylo sa nadawat nga maayo o daotan<d>return, retribution, reward<t>
+panimalos<w>balos<r>Ang pagbuhat ug daotan sa usa nga nakasala kanimo isip baylo sa iyang sala<d>revenge, vengeance<t>
+sabot<w>sabot(agree)<r>Pagkauyon sa duha ka tawo bahin sa usa ka butang<d>to agree on, to come to terms<t>
+pakigsabot<w>sabot(agree)<r>Pagbayloay ug pulong aron matagbaw ang duha ka kilid<d>to negotiate, to bargain<t>
+kasabotan<w>sabot(agree)<r>Ang gikauyonan sa duha ka bahin nga tumanon<d>agreement, treaty, contract<t>
+sabutsabot<w>sabot(agree)<r>Ang tinago nga laraw sa pipila ka tawo aron buhaton ang daotan<d>conspiracy, plot<t>
+hari<w>Lalaki nga nagdumala sa tibuok yuta ug katawhan<d>king<t>
+gingharian<w>hari<r>Ang tanang yuta ug katawhan nga gidumala sa usa ka pangulo<d>kingdom<t>
+paghari<w>hari<r>Ang panahon o paagi sa pagdumala sa usa ka pangulo nga adunay hingpit nga gahom<d>reign, rule<t>
+gubat<w>Bangis nga panagsangka tali sa duha ka nasod o pundok gamit ang hinagiban<d>war<t>
+manggugubat<w>gubat<r>Tawo nga nakig-away alang sa iyang nasod o katawhan<d>warrior, fighter<t>
+pagkatawhanon<w>tawo<r>Ang kinaiya sa pagkaluoy ug pagtahod sa uban nga angay sa matag binuhat nga makahunahuna<d>humanity, humaneness<t>
+baligya<w>Paghatag ug butang ngadto sa lain baylo sa kwarta<d>to sell<t>
+magbabaligya<w>baligya<r>Tawo nga nagtanyag ug mga butang baylo sa kwarta<d>vendor, seller<t>
+pamaligya<w>baligya<r>Ang buluhaton sa pagtanyag ug pagbaylo sa mga palaliton baylo sa kwarta<d>trade, commerce<t>
+
+# more religion & the spirit
+
+pakigsaad<w>saad<r>Ang lig-on nga kasabotan tali sa Ginoo ug sa iyang katawhan, o tali sa duha ka bahin<d>covenant, solemn pact<t>
+halad<w>Ang butang nga gihatag ngadto sa Ginoo isip pagtahod o pasalamat<d>offering, sacrifice<t>
+manluluwas<w>luwas<r>Ang nagkuha sa uban gikan sa kakuyaw, sala o kamatayon<d>savior, rescuer<t>
+magbubuhat<w>buhat<r>Ang Ginoo isip naghimo sa tanan nga anaa<d>the Creator<t>
+sulat<w>Pagbutang ug mga timaan o pulong sa panid gamit ang hait nga himan<d>to write<t>
+magsusulat<w>sulat<r>Tawo nga naghimo ug mga basahon ug sugilanon<d>writer, author<t>
+sulat<w>Mga pulong sa panid nga ipadala ngadto sa lain<d>letter<t>
+sinulat<w>sulat<r>Ang mga timaan nga gibutang sa panid aron mabasa<d>writing, written text<t>
+kasulatan<w>sulat<r>Ang balaan nga basahon nga gituohang pulong sa Ginoo<d>scripture, the Scriptures<t>
+tulumanon<w>tuman<r>Ang mga lihok ug lagda nga sundon sa pagsimba o sa kasaulogan<d>rites, ceremonies, observances<t>
+
+# ============================================================================
+# ADJECTIVES
+# ============================================================================
+
+# society & scope
+
+nasod<w>Dako nga luna nga adunay kaugalingong kagamhanan ug katawhan<d>country,nation<t>
+nasodnon<w>nasod<r>Iya o may kalabotan sa tibuok katawhan sa usa ka yuta nga adunay kaugalingong kagamhanan<d>national<t>
+katilingban<w>Tibuok pundok sa mga tawo nga nagpuyo ug nagkauban sa usa ka dapit<d>society,community<t>
+katilingbanon<w>katilingban<r>May kalabotan sa mga tawo nga nagpuyo ug nagtinabangay isip usa ka pundok<d>social, communal<t>
+kalibotan<w>Ang tibuok dapit nga gipuy-an sa tanang tawo ug binuhat<d>world<t>
+kalibotanon<w>kalibotan<r>May kalabotan sa tanang nasod; o iya sa kinabuhi dinhi sa yuta, dili sa Ginoo<d>global, worldly<t>
+tawhanon<w>tawo<r>Adunay kaluoy ug pagtahod sa uban; angay sa maayong kinaiya sa binuhat nga makahunahuna<d>humane, humanitarian<t>
+lawas<w>Ang tibuok nga bahin sa usa ka buhing binuhat, gikan sa ulo hangtod sa tiil<d>body<t>
+panglawas<w>lawas<r>Ang kahimtang sa tawo kon himsog ba o masakiton<d>health<t>
+lawasnon<w>lawas<r>May kalabotan sa unod ug bukog, dili sa hunahuna o sa kalag<d>physical, bodily<t>
+harianon<w>hari<r>Iya o angay sa labing taas nga pangulo sa nasod ug sa iyang banay nga gikan sa dugo<d>royal, regal<t>
+kinaiyanhon<w>kinaiya<r>Gikan sa mga tanom, mananap ug yuta; wala himoa o usba sa tawo<d>natural<t>
+saysay<w>Paghatag ug tibuok asoy sa usa ka panghitabo<d>to narrate, to explain, to tell (a story)<t>
+kasaysayan<w>saysay<r>Ang asoy sa mga panghitabo nga milabay<d>history<t>
+makasaysayanon<w>saysay<r>Adunay dakong bili sa asoy sa mga panghitabo nga milabay<d>historic, historical<t>
+gawas<w>Pagbiya sa sulod aron makaabot sa luna nga walay ulang<d>to go out, to exit<t>
+gawas<w>Ang dapit nga wala sa sulod sa balay o lawak<d>outside, exterior<t>
+kagawasan<w>gawas<r>Ang kahimtang sa pagkawalay gapos o pagdaog-daog<d>freedom,liberty<t>
+gawas kung<w>gawas<r>Hugpong nga magpaila ug kahimtang nga maoy bugtong puwang<d>unless,except if<t>
+gawasnon<w>gawas<r>Walay gapos; mahimong mopili ug molihok sumala sa kaugalingong buot<d>free, independent<t>
+pinasahi<w>Lahi sa kasagaran; gigahin alang sa usa ka piho nga tumong<d>special, particular<t>
+lain<w>Dili ang gihisgotan kanhi; usa pa ka butang nga lahi<d>other, another<t>
+kalainan<w>lain<r>Ang dili pagkasama sa duha o daghang butang<d>difference<t>
+lainlain<w>lain<r>Daghan ug dili managsama ang matang<d>various, diverse<t>
+sama<w>Magpaila nga walay kalainan o haom ang duha ka butang<d>like, similar to<t>
+sama sa<w>sama<r>Hugpong nga magtandi sa duha ka magkasama nga butang<d>like,similar to<t>
+susama<w>sama<r>Hapit walay kalainan sa lain<d>similar<t>
+amgid<w>Sama ang dagway o kinaiya, apan dili gayod managsama<d>alike, resembling<t>
+umaabot<w>abot<r>Wala pa mahitabo apan mahitabo sa sunod nga panahon<d>coming, upcoming, future<t>
+kasamtangan<w>samtang<r>Ang panahon nga milabay hangtod moabot ang laing hitabo<d>interim, the meantime<t>
+samtang<w>Pulong nga magpaila nga managsama ang panahon sa duha ka buhat<d>while,as<t>
+kasamtangan<w>samtang<r>Anaa karon sa katungdanan o sa kahimtang<d>current, present, incumbent<t>
+
+# law & responsibility
+
+sad-an<w>Adunay sala; napamatud-an nga mihimo sa daotang buhat<d>guilty, culpable<t>
+tubag<w>Paghatag ug pulong isip balos sa usa ka pangutana<d>to answer, to reply<t>
+tubag<w>Ang pulong nga ihatag isip balos sa pangutana<d>answer,reply<t>
+manubag<w>tubag<r>Adunay kaakohan ug angay pangutan-on kon dili matuman ang buluhaton<d>responsible, accountable, liable<t>
+malupigon<w>lupig<r>Naggamit sa gahom aron ipaantos ang mahuyang<d>oppressive, tyrannical<t>
+pihig<w>Dili patas; nagdapig sa usa ka bahin nga walay maayong hinungdan<d>biased, partial<t>
+katuyoan<w>tuyo<r>Ang gitinguha nga maabot o matuman; tumong<d>purpose,goal,intention<t>
+tuyo<w>Ang hinungdan nganong gibuhat ang usa ka butang<d>intention,purpose,reason<t>
+tinuyoan<w>tuyo<r>Gibuhat nga adunay tumong ug gihunahuna daan; dili kalit o wala damha<d>intentional, deliberate<t>
+dinalian<w>dali<r>Kinahanglan buhaton dayon; o gibuhat nga paspas nga walay igo nga paghunahuna<d>urgent, hasty<t>
+bug-at<w>Lisod isakwat ug lisod dad-on<d>heavy<t>
+kabug-at<w>bug-at<r>Ang pagbati sa kalisod nga gidala sa hunahuna<d>burden, heaviness of spirit<t>
+gibug-aton<w>bug-at<r>Ang sukod sa pagbira sa yuta sa usa ka butang<d>weight<t>
+bug-at<w>Dako ug makuyaw ang sangpotanan, sama sa sala o balatian<d>serious, grave<t>
+makadaot<w>daot<r>Makahatag ug samad, sakit o kaguba<d>harmful, damaging<t>
+
+# character & manner
+
+halangdon<w>Adunay taas nga dungog ug katungdanan; angay tahuron pag-ayo<d>noble, exalted, venerable<t>
+dalaygon<w>dayeg<r>Angay hatagan ug maayong pulong tungod sa maayong nahimo<d>praiseworthy, laudable<t>
+tamay<w>Pag-ila sa lain isip ubos nga walay bili<d>to belittle, to despise<t>
+talamayon<w>tamay<r>Angay tan-awon nga ubos ug walay bili tungod sa daotang buhat<d>despicable, contemptible<t>
+mapasalamaton<w>salamat<r>Nagpakita nga nakaila sa maayong nadawat gikan sa lain<d>grateful, thankful<t>
+tuo<w>Pagdawat nga tinuod ang usa ka butang bisan walay tin-aw nga pamatuod<d>to believe<t>
+pagtuo<w>tuo<r>Ang lalom nga pagsalig sa usa ka butang nga dili makita<d>faith,belief<t>
+matinuohon<w>tuo<r>Lig-on ang pagsalig sa Ginoo ug kanunayng nag-ampo<d>devout, faithful<t>
+bunga<w>Ang abot sa tanom nga makaon<d>fruit<t>
+bunga<w>Ang mabaton human sa usa ka buhat<d>result, outcome<t>
+mabungahon<w>bunga<r>Daghan ug maayo ang naabot o nahimo<d>fruitful, productive<t>
+lampos<w>Pagkab-ot sa tumong human sa paningkamot<d>to succeed, to accomplish<t>
+malampuson<w>lampos<r>Nakab-ot ang tumong human sa paningkamot<d>successful<t>
+mugna<w>Paghimo gikan sa wala ngadto sa adunay hulagway<d>to originate, to create<t>
+mamugnaon<w>mugna<r>Daling makahunahuna ug bag-ong butang o paagi<d>creative, inventive<t>
+matinagdanon<w>tagad<r>Kanunayng nagtutok ug nagbantay sa panginahanglan ug pagbati sa uban<d>attentive, considerate<t>
+pangga<w>Pag-amping ug pagmahal pag-ayo sa usa ka tawo o butang<d>to cherish, to dote on<t>
+pinangga<w>pangga<r>Gimahal pag-ayo ug gipalabi sa tanan<d>beloved, dear, favorite<t>
+mapinanggaon<w>pangga<r>Kanunayng nagpakita ug malumong pagmahal<d>affectionate, doting<t>
+maaghop<w>Hinay, malinawon ug dili daling masuko<d>gentle, meek, docile<t>
+init<w>Pagbutang sa butang duol sa kalayo aron mawala ang kabugnaw<d>to heat, to warm up<t>
+init<w>Sukwahi sa bugnaw; makapaalingasa ug makapasingot sa lawas<d>hot, warm<t>
+kainit<w>init<r>Ang kahimtang nga makapasingot sa lawas; sukwahi sa kabugnaw<d>heat, warmth<t>
+mainiton<w>init<r>Puno sa pagbati ug pagdawat nga makapalipay<d>warm, cordial, ardent<t>
+tinud-anay<w>matinud-anon<r>Tinuod ang pagbati; walay lansis o bakak sa luyo<d>sincere, genuine<t>
+kasingkasing<w>Sulod nga bahin sa lawas nga nagpadagan sa dugo<d>heart<t>
+kinasingkasing<w>kasingkasing<r>Gikan sa labing lalom nga bahin sa pagbati<d>heartfelt, wholehearted<t>
+pangandoy<w>Ang lawom nga tinguha sa usa ka butang nga gimahal<d>aspiration, dream, longing<t>
+mapangandoyon<w>pangandoy<r>Daghan ug dagko nga tinguha alang sa umaabot<d>ambitious, aspiring<t>
+maduhaduhaon<w>duhaduha<r>Dili daling motuo; kanunayng nangutana kon tinuod ba<d>doubtful, skeptical, suspicious<t>
+hilas<w>Walay pagtahod sa mga tigulang ug sa lagda; mapangahason sa daotang paagi<d>impudent, insolent<t>
+maanyag<w>Malumo ug hapsay ang katahom; makapahimuot tan-awon<d>graceful, beautiful<t>
+dani<w>Pagbira sa hunahuna o pagbati sa lain nga moduol<d>to attract, to lure, to entice<t>
+makadani<w>dani<r>Makapaibog ug makabira sa tagad ug kasingkasing<d>attractive, appealing, charming<t>
+madanihon<w>dani<r>Makabira sa tagad ug pagbati sa uban<d>attractive, charming<t>
+dait<w>Nagkauyon ug malinawon ang pagpuyo uban sa uban<d>harmonious, on good terms<t>
+hamugaway<w>Walay kabalaka ug walay kalisod; sayon ug malinawon<d>comfortable, at ease<t>
+ulay<w>Wala pa makaila ug lalaki o babaye; putli<d>virgin, chaste<t>
+
+# effect on the mind
+
+dasig<w>Paghatag ug kusog sa buot sa lain aron magmalipayon o magpadayon<d>to encourage, to inspire<t>
+madasigon<w>dasig<r>Puno sa kakugi ug kaikag sa pagbuhat<d>enthusiastic, eager<t>
+kadasig<w>dasig<r>Ang kusog sa buot nga moduso sa tawo sa pagpadayon<d>enthusiasm, zeal<t>
+makapadasig<w>dasig<r>Maghatag ug kusog sa buot aron mopadayon<d>inspiring, encouraging<t>
+makapahupay<w>hupay<r>Makakunhod sa kasakit o kabalaka<d>soothing, comforting<t>
+maluoy<w>luoy<r>Pagbati ug tinguha sa pagtabang sa nag-antos<d>to pity, to take pity, to have compassion<t>
+luoy<w>Magpasubo ang kahimtang; angayng tabangan tungod sa kalisod<d>pitiful, deserving of pity<t>
+kaluoy<w>luoy<r>Malumong pagbati nga maghatag ug pagtabang sa nag-antos<d>mercy,pity,compassion<t>
+makaluluoy<w>luoy<r>Makapatandog sa kasingkasing tungod sa kalisod sa uban<d>pitiful, pitiable<t>
+katawa<w>Pagpagawas ug tingog sa kalipay tungod sa kalingawan o sa nindot nga panghitabo<d>to laugh<t>
+kataw-anan<w>katawa<r>Makapagawas sa tingog sa kalipay sa nakakita o nakadungog; o binuang kaayo<d>funny, ridiculous<t>
+madagayaon<w>dagaya<r>Puno sa maayong butang ug kalipay<d>bountiful, prosperous<t>
+lagmit<w>Adunay dakong kahigayonan nga mahitabo<d>likely, probable<t>
+
+# more adjectives (depth, force, light, origin)
+
+salingkapaw<w>Mabaw ang panghunahuna o pagbati; walay lalom nga kahulogan<d>shallow, superficial<t>
+hilabihan<w>Labaw kaayo sa naandan; wala nay mas labaw pa<d>extreme, excessive, intense<t>
+pugos<w>Pagpabuhat sa lain bisan dili niya buot<d>to force, to compel<t>
+pinugos<w>pugos<r>Gibuhat dili tungod kay gitinguha kondili tungod kay gisugo o gipilit<d>forced, compulsory<t>
+kinabubut-on<w>buot<r>Gibuhat nga walay namugos; gikan sa kaugalingong tinguha<d>voluntary, of one's own will<t>
+linghod<w>Bata pa ug humok; wala pa mahamtong<d>young, tender, delicate<t>
+lamdag<w>Hayag kaayo; o tin-aw ang panghunahuna<d>bright, illuminated, enlightened<t>
+dulom<w>Ngitngit ug makapasubo; walay kahayag<d>dark, gloomy<t>
+mahimayaon<w>himaya<r>Puno sa dakong dungog ug katahom<d>glorious, magnificent<t>
+sagop<w>Pagdawat ug pag-atiman sa bata sa lain isip kaugalingon<d>to adopt, to take in<t>
+sinagop<w>sagop<r>Gidawat ug giatiman isip kaugalingong anak bisan dili gikan sa iyang dugo<d>adopted<t>
+
+# more abstract adjectives
+
+bulahan<w>Gihatagan ug kalipay o kaayohan sa Ginoo; palaran kaayo<d>blessed, fortunate<t>
+ligdong<w>Malinawon, hapsay ug matinahuron ang batasan<d>dignified, composed, serene<t>
+malaw-ay<w>Dili angay ug makauulaw, ilabi na bahin sa lawas o sa gugma<d>indecent, obscene, lewd<t>
+salawayon<w>Kanunay nga mobuhat ug binuang o samok, kasagaran sa bata<d>naughty, mischievous<t>
+tandog<w>Paghikap sa kasingkasing aron makapabati ug lalom nga pagbati<d>to touch (emotionally), to move<t>
+makatandog<w>tandog<r>Makapalihok sa pagbati ug makapaluha sa nakadungog o nakakita<d>touching, moving<t>
+angot<w>Adunay kalabotan o sumpay sa lain<d>related, connected<t>
+gahom<w>Ang kusog ug katungod sa pagdumala sa uban<d>power, authority<t>
+makagagahom<w>gahom<r>Adunay hingpit nga kusog ug katungod sa tanan<d>almighty, all-powerful<t>
+naandan<w>Kasagaran ug subli-subli nga mahitabo o buhaton<d>usual, customary, ordinary<t>
+kinaandan<w>naandan<r>Gisunod sa kadaghanan sukad pa kaniadto; dili bag-o o lahi<d>customary, conventional<t>
+panguna<w>una<r>Labing mahinungdanon sa tanan; gihatagan ug labaw nga tagad<d>main, primary, principal<t>
+kawang<w>Walay pulos; wala makab-ot ang gitinguha bisan pa sa paningkamot<d>futile, in vain<t>
+ahat<w>Nahitabo sa wala pa ang husto nga panahon<d>premature, untimely<t>
+arang-arang<w>arang<r>Dili kaayo maayo apan igo na; tunga-tunga ang kaayo<d>passable, fairly good<t>
+
+# ============================================================================
+# VERBS
+# ============================================================================
+
+# society, power & conflict
+
+alsa<w>Pagtindog sa katawhan batok sa mga nagdumala aron makab-ot ang kagawasan<d>to rise up, to revolt<t>
+batok<w>Magpaila nga supak o kaaway sa lain<d>against, opposed to<t>
+batok sa<w>batok<r>Hugpong nga magpaila ug pagsupak o pagsumpaki sa usa ka butang<d>against,in opposition to<t>
+batok<w>Pagsupak ug pagsukol sa usa ka tawo, sugo o hunahuna<d>to oppose, to resist<t>
+dangop<w>Pagduol sa usa ka tawo o dapit aron mangayo ug tabang o panalipod<d>to seek refuge, to turn to (for help)<t>
+hulga<w>Pagsulti nga buhaton ang daotan sa lain aron mahadlok siya<d>to threaten<t>
+bugalbugal<w>Pagkatawa sa lain ug pagsulti ug daotan aron siya maulawan<d>to mock, to ridicule<t>
+pasipala<w>Pagtamay o pagdaot sa butang nga balaan o halangdon<d>to desecrate, to blaspheme, to insult<t>
+hawa<w>Pagbiya sa usa ka dapit tungod kay gisugo o gipugos<d>to leave, to get out, to clear out<t>
+pasiugda<w>Pagsugod ug pag-una sa usa ka laraw o kalihokan aron sundon sa uban<d>to initiate, to spearhead, to sponsor<t>
+tugyan<w>Paghatag sa uban sa kaakohan sa pag-atiman sa usa ka butang o tawo<d>to entrust, to hand over<t>
+salikway<w>Pagdumili sa pagdawat ug pagpalayo sa usa ka tawo o butang<d>to reject, to cast off, to repudiate<t>
+bawi<w>Pagkuha pag-usab sa butang o pulong nga gihatag na<d>to take back, to retract, to recover<t>
+hupot<w>Pagkupot o pagtipig sa usa ka butang nga dili buhian<d>to keep, to hold on to, to maintain<t>
+lukop<w>Pagsakop o pagtabon sa tibuok nga walay nahibilin<d>to cover entirely, to encompass, to pervade<t>
+dagmal<w>Pagtagad sa lain sa bangis ug mapintas nga paagi<d>to maltreat, to abuse<t>
+
+# thinking & judging
+
+paila<w>ila(recognize)<r>Pagpakita o pagpahibalo sa uban kon kinsa o unsa ang usa ka butang<d>to introduce, to indicate, to show<t>
+timbang<w>Paghunahuna pag-ayo sa maayo ug daotan sa matag pilianon sa wala pa mopili<d>to weigh up, to consider<t>
+tino<w>Walay duhaduha; tin-aw nga nailhan o nasayran<d>certain, clear, definite<t>
+tino<w>Pagsusi aron mahibaloan gayod ang husto nga tubag o gidaghanon<d>to determine, to ascertain, to specify<t>
+sulbad<w>sulbad(solve)<r>Pagpangita sa tubag o paagi aron mawala ang usa ka suliran<d>to solve, to resolve<t>
+pamatuod<w>Tin-aw nga timaan nga nagpaila nga tinuod ang gisulti<d>proof, evidence, testimony<t>
+pamatuod<w>Pagpakita nga husto gayod ang usa ka butang pinaagi sa timaan o saksi<d>to prove, to confirm<t>
+kat-on<w>Pagbaton ug bag-ong kahibalo o kahanas pinaagi sa pagtuon o kasinatian<d>to learn<t>
+paabot<w>abot<r>Paghulat sa usa ka butang nga gidahom nga mahitabo<d>to await, to look forward to<t>
+hinulsol<w>Pagbati ug lalom nga kasubo sa kaugalingong sala ug pagtinguha nga dili na kini balikon<d>to repent<t>
+higawad<w>Pagbati ug kasubo tungod kay wala matuman ang gilauman<d>to be disappointed<t>
+hinam<w>Pagpaabot nga malipayon ug dili makapugong sa usa ka butang nga moabot<d>to look forward eagerly, to be excited<t>
+tagamtam<w>Pagbati ug kahimuot sa usa ka butang nga nadawat o naagian<d>to enjoy, to experience, to savor<t>
+pasalamat<w>salamat<r>Pagpakita o pagsulti nga nakaila sa maayong nadawat<d>to thank, to be grateful<t>
+hubit<w>Pagsaysay sa dagway, kinaiya o kahulogan sa usa ka butang pinaagi sa mga pulong<d>to describe, to define<t>
+tagam<w>Dili na mosubli tungod sa daotang nahitabo kaniadto<d>to learn one's lesson, to be deterred<t>
+tahap<w>Pagtuo nga basin adunay daotan o sayop bisan walay tin-aw nga pamatuod<d>to suspect, to be suspicious<t>
+
+# relations & cooperation
+
+minyo<w>Pagkahimong bana o asawa sa usa ka tawo pinaagi sa kasal<d>to marry, to get married<t>
+bulag<w>Pagbiya sa usag usa sa duha ka tawo nga kaniadto nagkauban<d>to separate, to break up<t>
+pakigdait<w>dait<r>Paghimo nga malinawon pag-usab ang kalabotan human sa away<d>to reconcile, to get along<t>
+mahigalaon<w>higala<r>Andam makigsuod ug makig-uban sa uban<d>friendly, sociable<t>
+higala<w>Tawo nga suod nimo ug buot kang mokuyog<d>friend<t>
+pakighigala<w>higala<r>Paghimo sa usa ka tawo nga suod nga kauban<d>to befriend, to make friends<t>
+tambayayong<w>Pagtinabangay sa daghang tawo aron mahuman ang usa ka buluhaton<d>to cooperate, to work together<t>
+duyog<w>Pagkuyog o pagsunod sa lain sa iyang lihok, honi o tinguha<d>to accompany, to go along with<t>
+dako<w>Adunay lapad o taas nga sukod; dili gamay<d>big, large<t>
+dagko<w>dako<r>Dili diyutay ang matag usa; gigamit kon daghan ang gihisgotan<d>big (plural)<t>
+gidak-on<w>dako<r>Ang sukod sa luna nga gisakop sa usa ka butang<d>size<t>
+kadako<w>dako<r>Ang sukod sa luna nga gisakop sa usa ka butang<d>size, magnitude<t>
+padako<w>dako<r>Pag-atiman ug pagtudlo sa bata hangtod nga mohamtong<d>to raise, to bring up (a child)<t>
+
+# development & strength
+
+ugmad<w>Pag-atiman ug pagpalambo sa yuta, kahanas o katakos aron mouswag<d>to develop, to cultivate<t>
+palambo<w>lambo<r>Paghimo nga mas maayo, mas dako o mas lig-on ang usa ka butang<d>to develop, to improve<t>
+kalig-on<w>lig-on<r>Ang katakos sa pagsukol nga dili maguba o matumba<d>strength, firmness, stability<t>
+lig-on<w>Lisod mabuak o maguba; kusgan ug malungtaron<d>strong, sturdy, firm<t>
+palig-on<w>lig-on<r>Paghatag ug kusog aron dili dali maguba o matumba<d>to strengthen, to reinforce, to confirm<t>
+mahuyang<w>Kulang sa kusog ug dali madaot; way igong baskog<d>weak, frail, feeble<t>
+pahuyang<w>mahuyang<r>Paghimo nga kulang sa kusog ang usa ka tawo o butang<d>to weaken, to undermine<t>
+uli<w>Pagbalik paingon sa kaugalingong balay<d>to go home<t>
+pahiuli<w>uli<r>Pagbalik sa usa ka butang sa iyang daan ug maayong kahimtang<d>to restore, to return<t>
+
+# speaking in public & religion
+
+sangyaw<w>Pagpakatag sa balita o pagtulun-an ngadto sa daghang tawo<d>to proclaim, to spread (a message)<t>
+wali<w>Pagsulti atubangan sa katawhan mahitungod sa pagtulun-an sa Ginoo<d>to preach, to give a sermon<t>
+
+# more verbs (inquiry, deceit, scale, movement, courtship)
+
+sayod<w>Pagbaton ug kahibalo mahitungod sa usa ka butang<d>to know about, to be aware of<t>
+pakisayod<w>sayod<r>Pagpangutana aron mahibaloan ang kasayoran nga gikinahanglan<d>to inquire, to find out<t>
+ilad<w>Paglingla sa lain aron makuha ang iyang kwarta o kabtangan<d>to swindle, to con<t>
+pakaaron-ingnon<w>Pagpakita sa usa ka kinaiya o pagbati nga dili tinuod<d>to pretend, to feign<t>
+lapad<w>Dako ang gilay-on gikan sa usa ka kilid ngadto sa lain<d>wide, broad<t>
+gilapdon<w>lapad<r>Ang gilay-on tali sa duha ka kilid sa usa ka butang<d>width, breadth<t>
+palapad<w>lapad<r>Paghimo nga mas dako ang gilay-on sa duha ka kilid o ang nasakpan<d>to widen, to expand<t>
+pataas<w>taas<r>Paghimo nga mas dako ang gidaghanon, bili o ang-ang<d>to raise, to increase<t>
+paubos<w>ubos<r>Paghimo nga mas gamay ang gidaghanon, bili o ang-ang<d>to lower, to reduce<t>
+lalin<w>Pagbalhin sa puy-anan ngadto sa laing dapit o nasod<d>to migrate, to relocate<t>
+ulitawo<w>Hamtong na nga lalaki nga wala pa makasal<d>bachelor,young man<t>
+pangulitawo<w>ulitawo<r>Pagduol ug pagpakita sa gugma sa usa ka dalaga aron mahimong iyang uyab<d>to court, to woo<t>
+
+# more verbs (feeling, thought, persuasion)
+
+hinangop<w>Pagbati sa kasakit o kalipay sa lain sama sa kaugalingon<d>to sympathize, to empathize<t>
+hiubos<w>Pagbati ug kasakit sa buot tungod kay wala tagda o gitamay sa minahal<d>to feel hurt, to sulk, to resent<t>
+hinuktok<w>Paghunahuna ug dugay ug lalom mahitungod sa usa ka suliran<d>to ponder, to brood over<t>
+agda<w>Pagdapit o pag-awhag sa lain nga moapil sa usa ka buhat<d>to invite (to join), to urge<t>
+sugyot<w>Paghatag ug hunahuna o tambag nga mahimong buhaton sa lain<d>to suggest, to propose<t>
+limbasog<w>Paghatag sa tanang kusog aron makab-ot ang lisod nga tumong<d>to struggle hard, to exert oneself<t>
+tingob<w>Pagtigom sa daghang bahin ngadto sa usa; o pagsulti sa mubo sa kinauyokan<d>to sum up, to gather together<t>
+tumbas<w>Pagtandi o paghimo nga managsama ang bili sa duha ka butang<d>to equate, to match<t>
+pahinungod<w>Paghatag sa usa ka buhat, basahon o kinabuhi alang sa usa ka tawo o tumong<d>to dedicate, to devote<t>
+banhaw<w>Pagbalik sa kinabuhi human mamatay<d>to rise from the dead, to resurrect<t>
+wili<w>Pagbati ug kasubo sa pagbiya sa usa ka dapit o tawo nga naandan na<d>to feel attached, to be reluctant to leave<t>
+
+# ============================================================================
+# CONNECTORS & ADVERBS
+# ============================================================================
+
+gumikan<w>gikan<r>Pulong nga magpaila sa hinungdan sa nahitabo<d>because of, owing to<t>
+agig<w>Pulong nga magpaila sa tahas o katuyoan sa usa ka buhat<d>as, by way of<t>
+inay<w>Pulong nga magpaila nga ang usa ka butang gipuli sa lain<d>instead of, rather than<t>
+gilayon<w>Sa samang takna nga walay langan<d>immediately, at once<t>
+palabi<w>labi<r>Paghatag ug labaw nga bili sa usa kay sa lain<d>to prefer, to favor<t>
+labi<w>Magpaila nga labaw pa kay sa naandan<d>more, especially, even more<t>
+ilabina<w>labi<r>Pulong nga magpaila nga labaw ang gihisgotan kay sa uban<d>especially, particularly<t>
+gawas sa<w>gawas<r>Hugpong nga magpaila sa butang nga dili apil sa gihisgotan<d>except, apart from<t>
+labot pa<w>Hugpong nga magdugang ug laing hinungdan sa nauna nang gisulti<d>moreover, besides<t>
+sa ato pa<w>Hugpong nga magpaila nga isulti pag-usab ang nauna sa laing paagi<d>in other words, that is to say<t>
+human<w>Pagtapos sa usa ka buhat nga wala nay nahibilin<d>to finish, to end<t>
+human<w>Pulong nga magpaila nga nahitabo kini sunod sa lain<d>after<t>
+pagkahuman<w>human<r>Pulong nga magpaila nga misunod ang usa ka buhat sa nauna<d>afterwards, after that<t>
+laktod<w>Pagsulti nga mubo ug tul-id nga walay sapaw<d>to be brief, to get to the point<t>
+sa laktod<w>laktod<r>Hugpong nga magpaila nga isulti sa mubo ang tibuok asoy<d>in short, in brief<t>
+hinayhinay<w>hinay<r>Sa anam-anam nga paagi, dili kalit<d>gradually, little by little<t>
+
+# ============================================================================
+# FIXED EXPRESSIONS & MULTI-WORD CONCEPTS
+# Admitted when the phrase is fixed, or so common that it works as one concept.
+# Root = the phrase's key word. No word of the phrase appears in its definition.
+# ============================================================================
+
+# opinion & hedging
+
+tan-aw<w>Paggamit sa mata aron sud-ongon ang usa ka butang o panghitabo<d>to look, to watch<t>
+tan-awon<w>tan-aw<r>Butang nga nindot o talagsaon nga makadani sa mata sa mga tawo<d>sight, spectacle<t>
+panan-aw<w>tan-aw<r>Ang katakos sa mata sa pagkita<d>sight, vision<t>
+panan-aw<w>tan-aw<r>Ang panabot sa tawo mahitungod sa usa ka butang<d>view, perspective<t>
+sa akong tan-aw<w>tan-aw<r>Hugpong nga magpaila nga ang mosunod nga gisulti mao ang panglantaw sa nagsulti<d>in my view, I think<t>
+sayop<w>Wala mosubay sa husto; adunay kakulangan<d>wrong, incorrect, mistaken<t>
+sayop<w>Buhat o pulong nga wala mosubay sa husto<d>mistake,error<t>
+kasaypanan<w>sayop<r>Ang butang nga nahimo nga supak sa husto<d>error, fault, wrongdoing<t>
+kon dili ko masayop<w>sayop<r>Hugpong nga magpaila nga ang nagsulti nagtuo nga husto ang iyang giingon apan andam sa pagdawat nga basin sukwahi ang tinuod<d>if I'm not mistaken<t>
+tinuod<w>Mao gayod ang nahitabo o naglungtad; dili tinumotumo<d>true, real<t>
+sa tinuod lang<w>tinuod<r>Hugpong nga isulti sa dili pa ipahayag ang hunahuna nga walay tinago<d>to be honest, frankly<t>
+sa pagkatinuod<w>tinuod<r>Hugpong nga magpaila nga ang mosunod mao gayod ang nahitabo, bisan sukwahi sa gilauman<d>in fact, actually<t>
+kaha<w>Pulong nga magpaila nga nangutana ang nagsulti sa iyang kaugalingon ug dili tino ang tubag<d>I wonder, perhaps (wondering particle)<t>
+
+# discourse connectors
+
+unang-una<w>una<r>Hugpong nga magsugod sa labing mahinungdanon o sa sinugdanan sa han-ay sa mga hunahuna<d>first of all, firstly<t>
+bahin<w>Pagtunga sa usa ka butang ngadto sa daghang tipak<d>to divide, to share<t>
+bahin<w>Usa ka tipik sa tibuok nga butang<d>part,portion,share<t>
+sa laing bahin<w>bahin<r>Hugpong nga magdala sa panglantaw nga lahi o atbang sa naunang gisulti<d>on the other hand<t>
+kauban<w>uban<r>Tawo nga nagkuyog kanimo sa panaw o sa buhat<d>companion<t>
+uban<w>Tawo nga magkuyog o suod kanimo<d>companion, others<t>
+ug uban pa<w>uban<r>Hugpong nga magpaila nga adunay daghang susama nga dili na gisulti<d>and so on, et cetera<t>
+sa kinatibuk-an<w>tibuok<r>Hugpong nga magpaila nga gitan-aw ang tanang bahin nga dungan, dili ang matag usa<d>in general, overall, on the whole<t>
+labi na<w>labi<r>Hugpong nga magtudlo sa usa nga mas angay tagdon sa tanan nga nahisgotan<d>especially, particularly<t>
+labaw<w>Pagkapin sa lain sa gidaghanon, kaayohan, o gahom<d>to exceed, to surpass<t>
+labaw sa tanan<w>labaw<r>Hugpong nga magpaila sa butang nga kinahanglan unahon ug labing mahinungdanon<d>above all<t>
+dugang<w>Pagbutang ug kapin aron modaghan o modako<d>to add, to increase<t>
+dugang pa<w>dugang<r>Hugpong nga magdala ug laing hunahuna nga mopalig-on sa nauna<d>furthermore, in addition<t>
+katungod<w>tungod<r>Butang nga makataronganon nga angay nimong mabaton o mahimo<d>right,entitlement<t>
+katungdanan<w>tungod<r>Butang nga angay nimong buhaton isip bahin sa imong tahas<d>duty,responsibility<t>
+tungod<w>Magpaila sa hinungdan nganong nahitabo ang usa ka butang<d>because of, due to<t>
+tungod kay<w>tungod<r>Hugpong nga magpaila kon nganong nahitabo ang usa ka butang<d>because<t>
+mahitungod sa<w>tungod<r>Hugpong nga magpaila kon unsa ang hilisgotan<d>regarding,about,concerning<t>
+tungod niini<w>tungod<r>Hugpong nga magpaila nga ang mosunod mao ang sangpotanan sa gisulti<d>because of this, therefore<t>
+ingon<w>Pagpahayag ug mubo nga pulong ngadto sa lain<d>to say (that)<t>
+sa ingon niini<w>ingon<r>Hugpong nga magpaila sa paagi o sangpotanan nga bag-o lang gihisgotan<d>thus, in this way<t>
+sa samang paagi<w>sama<r>Hugpong nga magpaila nga ang mosunod mahitabo o buhaton nga walay kalainan sa nauna<d>likewise, in the same way<t>
+sa kasukwahi<w>sukwahi<r>Hugpong nga magpaila nga atbang gayod ang tinuod sa naunang gisulti<d>on the contrary<t>
+mao<w>Pulong nga magpaila nga husto o managsama ang gihisgotan<d>that's it, is, indeed<t>
+maoy<w>mao<r>Magpaila kon kinsa o unsa ang labaw nga hisgotanan sa hugpong<d>is the one, that's the one<t>
+mao nga<w>mao<r>Hugpong nga magpaila sa sangpotanan sa nahisgotan<d>that is why,so<t>
+maong<w>mao<r>Pulong nga magpaila sa sangpotanan sa nahisgotan<d>that is why,therefore<t>
+kon mao kana<w>mao<r>Hugpong nga magdawat sa gisulti sa lain ug magdala sa sunod nga lakang<d>in that case, if so<t>
+human sa tanan<w>human<r>Hugpong nga magpaila nga bisan sa daghang nahitabo, ang mosunod mao gihapon ang tinuod<d>after all<t>
+ingon man<w>ingon<r>Hugpong nga magpaila nga sama usab ang mahitabo o buhaton<d>likewise, also<t>
+lamang<w>lang<r>Magpaila nga walay lain ug walay kapin sa gihisgotan<d>only, just, merely<t>
+lang<w>Magpaila ug pagkunhod o paghupay sa gisulti<d>only, just<t>
+dili lamang<w>lang<r>Hugpong nga gamiton uban ang "kondili usab" aron ipaila nga adunay labaw sa usa<d>not only (… but also)<t>
+paagi<w>Ang sundon nga lakang aron matuman ang usa ka butang<d>way, method, means<t>
+pamaagi<w>paagi<r>Ang lakang o himan nga gigamit aron matuman ang usa ka butang<d>method,means,way<t>
+pinaagi<w>paagi<r>Pulong nga magpaila sa lakang o himan nga gigamit<d>by means of,through<t>
+sa bisan unsang paagi<w>paagi<r>Hugpong nga magpaila nga matuman gayod ang tumong, maayo o lisod man ang lakang nga gamiton<d>by any means, in any way<t>
+ingon ani<w>ingon<r>Hugpong nga magpaila sa paagi o kahimtang nga gipakita karon sa nagsulti<d>like this, this way<t>
+ingon ana<w>ingon<r>Hugpong nga magpaila sa paagi o kahimtang nga gipakita sa giingnan o nga nahisgotan na<d>like that, that way<t>
+tapos<w>Nahuman na; wala nay sunod nga buhat<d>finished, ended, completed<t>
+kataposan<w>tapos<r>Ang ulahing bahin o tumoy sa usa ka butang<d>end,conclusion<t>
+sa kataposan<w>tapos<r>Hugpong nga magpaila sa ulahing lakang o sangpotanan human sa tanan<d>finally, in the end<t>
+
+# time expressions
+
+sugod<w>Pagbutang ug unang lakang sa usa ka buluhaton<d>to begin, to start<t>
+sinugdanan<w>sugod<r>Ang unang bahin o gigikanan sa usa ka butang<d>beginning,origin<t>
+sa sinugdan<w>sugod<r>Hugpong nga magpaila sa una nga bahin sa usa ka panghitabo<d>at first, in the beginning<t>
+ulahi<w>Naabot human sa gitakdang takna; dili sayo<d>late, last<t>
+ulahi<w>Ang labing kataposan sa han-ay<d>last<t>
+sa ulahi<w>ulahi<r>Hugpong nga magpaila nga nahitabo kini human sa usa ka butang, dili dungan<d>later on, afterwards<t>
+sa kadugayan<w>dugay<r>Hugpong nga magpaila sa mahitabo human sa taas nga panahon<d>in the long run, eventually<t>
+labay<w>Pagpalupad sa butang sa hangin gamit ang kusog sa bukton<d>to throw<t>
+sa paglabay sa panahon<w>labay<r>Hugpong nga magpaila nga hinayhinay nga nausab ang usa ka butang samtang nag-agi ang mga adlaw ug tuig<d>over time, as time goes by<t>
+karon<w>Ang takna nga nagdagan; dili kagahapon ug dili ugma<d>now,today<t>
+sa pagkakaron<w>karon<r>Hugpong nga magpaila sa kahimtang niining takna<d>at present, currently<t>
+sa kasamtangan<w>samtang<r>Hugpong nga magpaila sa kahimtang hangtod moabot ang usa ka kausaban<d>for the time being, meanwhile<t>
+hangtod karon<w>hangtod<r>Hugpong nga magpaila nga nagpadayon ang usa ka butang gikan sa nangagi ngadto niining takna<d>until now, so far, to this day<t>
+sukad<w>Magpaila sa sinugdanan sa panahon<d>since, from (a starting point)<t>
+sukad karon<w>sukad<r>Hugpong nga magpaila nga magsugod niining takna ang usa ka butang ug magpadayon<d>from now on<t>
+sa dili madugay<w>dugay<r>Hugpong nga magpaila nga mahitabo ang usa ka butang sa duol nga umaabot<d>soon, before long<t>
+sa wala madugay<w>dugay<r>Hugpong nga magpaila nga nahitabo ang usa ka butang mubo nga panahon human sa lain<d>shortly after, not long after<t>
+matag karon ug unya<w>karon<r>Hugpong nga magpaila nga mahitabo kini panagsa, sa nagkalainlaing takna<d>now and then, from time to time<t>
+kaniadto<w>kadto<r>Pulong nga magtudlo sa panahon nga dugay na kaayo nga milabay<d>long ago,formerly<t>
+kadto<w>Magtumong sa butang nga layo sa nagsulti ug sa giingnan<d>that (far from both)<t>
+niadto<w>kadto<r>Magtumong sa butang layo sa duha aron ipaila ang kalabotan<d>of/in that (far)<t>
+kaniadtong una<w>kadto<r>Hugpong nga magpaila sa dugay kaayo nga milabay nga panahon sa katigulangan<d>in the old days, long ago<t>
+hangtod sa hangtod<w>hangtod<r>Hugpong nga magpaila nga walay kataposan ang panahon<d>forever, for ever and ever<t>
+
+# character idioms
+
+init ug ulo<w>init<r>Daling masuko ug lisod pugngan ang kasuko<d>hot-tempered<t>
+gahi<w>Lisod dugmokon o lubagon; dili humok<d>hard, stiff<t>
+kagahi<w>gahi<r>Ang katakos sa butang sa pagsukol nga dili maliko o mabuak<d>hardness, rigidity<t>
+gahi ug ulo<w>gahi<r>Dili buot mosunod sa tambag o sugo; dili dali mausab ang hunahuna<d>stubborn, hard-headed<t>
+baga<w>Dako ang gilay-on tali sa duha ka nawong sa butang<d>thick<t>
+gibag-on<w>baga<r>Ang sukod tali sa duha ka nawong sa usa ka butang<d>thickness<t>
+baga ug nawong<w>baga<r>Walay ulaw; mobuhat sa dili angay bisan makita sa uban<d>shameless, brazen<t>
+gahi ug kasingkasing<w>gahi<r>Walay kaluoy; dili matandog sa pag-antos sa uban<d>hard-hearted, heartless<t>
+hait<w>Talinis ug makaputol; dili habol<d>sharp<t>
+kahait<w>hait<r>Ang katakos sa sulab sa pagputol o pagtuhop<d>sharpness<t>
+hait ug dila<w>hait<r>Daling mosulti ug makasakit nga pulong<d>sharp-tongued<t>
+bug-at sa dughan<w>bug-at<r>Bati sa kasubo o kabalaka nga lisod iwagtang<d>heavy-hearted, burdened<t>
+bug-at ug lawas<w>bug-at<r>Kahimtang nga luya ug walay kusog molihok, kasagaran timaan sa umaabot nga sakit<d>sluggish, feeling unwell<t>
+
+# one-concept compounds
+
+yuta<w>Ang gahi nga nawong nga gilakwan ug gitamnan<d>earth,land,soil,ground<t>
+kayutaan<w>yuta<r>Ang tanang luna nga sakop sa usa ka katawhan<d>territory, lands<t>
+yutang natawhan<w>yuta<r>Ang nasod o dapit diin gikan ug nagdako ang usa ka lungsoranon<d>homeland, native land<t>
+utang kabubut-on<w>utang<r>Ang lalom nga pagbati nga angay balosan ang maayong gihimo sa lain<d>debt of gratitude<t>
+sakit sa ulo<w>sakit<r>Butang o tawo nga kanunay makahatag ug kasamok ug kabalaka<d>nuisance, headache (figurative), trouble<t>
+
+# ############################################################################
+# PART 2 — EVERYDAY VOCABULARY
+# ############################################################################
+
+# family & close relations
+banay<w>Pundok sa mga tawo nga may kalabotan sa dugo, sama sa ginikanan ug mga anak<d>family<t>
+kabanay<w>banay<r>Tawo nga adunay kalabotan kanimo pinaagi sa dugo o kasal<d>relative, kin<t>
+ilo<w>Bata nga namatyan sa amahan ug inahan<d>orphan<t>
+sangkay<w>Suod nga higala o kauban<d>buddy, close friend, pal<t>
+magulang<w>gulang<r>Igsoon nga nag-una ug katawo<d>older sibling<t>
+gulang<w>Ang kahimtang sa tawo nga dugay na nabuhi<d>age, old age<t>
+kamagulangan<w>gulang<r>Ang anak nga unang natawo sa banay<d>eldest child<t>
+manghod<w>Igsoon nga nasunod ug katawo<d>younger sibling<t>
+kinamanghuran<w>manghod<r>Ang anak nga ulahing natawo sa banay<d>youngest child<t>
+pag-umangkon<w>Anak sa imong igsoon o sa imong ig-agaw<d>nephew, niece<t>
+bilas<w>Ang bana o asawa sa igsoon sa imong bana o asawa<d>co-sibling-in-law (spouse's sibling's spouse)<t>
+kaluha<w>Usa sa duha ka bata nga dungan nga natawo sa usa ka inahan<d>twin<t>
+asawa<w>Babaye nga gikasal ngadto sa usa ka lalaki<d>wife<t>
+pangasaw-onon<w>asawa<r>Babaye nga nagsaad na nga magminyo sa usa ka lalaki<d>fiancée, bride-to-be<t>
+bana<w>Lalaki nga gikasal ngadto sa usa ka babaye<d>husband<t>
+pamanhonon<w>bana<r>Lalaki nga nagsaad na nga magminyo sa usa ka babaye<d>fiancé, groom-to-be<t>
+apo<w>Anak sa imong anak<d>grandchild<t>
+apohan<w>apo<r>Ginikanan sa imong amahan o inahan<d>grandparent<t>
+apo sa tuhod<w>apo<r>Ang anak sa anak sa imong anak<d>great-grandchild<t>
+katabang<w>tabang<r>Tawo nga gibayran aron mobuhat sa mga buluhaton sa balay<d>domestic helper, maid<t>
+magtiayon<w>tiayon<r>Ang bana ug asawa nga managhiusa<d>married couple, husband and wife<t>
+
+# time & change
+adlaw-adlaw<w>adlaw<r>Mahitabo sa matag adlaw ug walay hunong<d>daily, every day<t>
+adlaw<w>Hayag nga lingin sa kalangitan nga naghatag ug kahayag<d>sun<t>
+adlaw<w>Ang takna gikan sa pagsubang sa init hangtod sa kagabhion<d>day<t>
+kaadlawon<w>adlaw<r>Ang takna sa sayong buntag diin nagsugod ang kahayag human sa gabii<d>dawn, daybreak<t>
+kilumkilom<w>Ang takna human mosalop ang adlaw diin hinayhinay nga mongitngit<d>dusk, twilight<t>
+
+# space, structure & extremes
+hangin<w>Dili makita nga butang nga atong ginaginhawa<d>air<t>
+hangin<w>Ang naglihok nga huyop nga mabati sa panit<d>wind<t>
+kahanginan<w>hangin<r>Ang tibuok luna sa ibabaw sa yuta nga gipuno sa ginhawa<d>atmosphere, the air<t>
+langit<w>Ang bughaw nga luna sa ibabaw diin makita ang adlaw ug bituon<d>sky,heaven<t>
+kalangitan<w>langit<r>Ang tibuok luna sa ibabaw diin makita ang adlaw, bulan ug bituon<d>the heavens, the skies<t>
+mananagat<w>dagat<r>Tawo nga nangita ug isda isip iyang panginabuhi<d>fisherman<t>
+dagat<w>Lapad ug parat nga tubig nga naglikos sa kayutaan<d>sea,ocean<t>
+kadagatan<w>dagat<r>Ang tanang lapad ug parat nga tubig sa kalibotan<d>the seas, the ocean<t>
+bukid<w>Hataas ug dako nga bahin sa yuta nga nagbukol<d>mountain<t>
+kabukiran<w>bukid<r>Ang dapit nga puno sa tag-as nga yuta, layo sa lungsod<d>mountains, highlands, the uplands<t>
+patag<w>Walay bukol o bakilid; tumbok ang nawong<d>flat, level<t>
+kapatagan<w>patag<r>Lapad nga dapit sa yuta nga walay bungtod<d>plain, lowland<t>
+laray<w>Ang han-ay sa mga butang o tawo nga nagsunodsunod sa usa ka kurit<d>row, line<t>
+
+# abstract qualities
+kapoy<w>Pagbati ug kaluya sa lawas human sa buhat o lihok<d>to be tired, to get tired<t>
+makakapoy<w>kapoy<r>Makakuha sa kusog sa lawas human sa dugayng paghago<d>tiring, exhausting<t>
+kakapoy<w>kapoy<r>Ang kaluya sa lawas human sa taas nga paghago<d>fatigue, tiredness<t>
+uhaw<w>Pagbati nga uga ang tutunlan ug nagkinahanglan na ug tubig<d>to be thirsty<t>
+kauhaw<w>uhaw<r>Ang pagbati sa kauga sa tutunlan tungod sa kakulang sa tubig<d>thirst<t>
+
+# land, water & weather
+hulaw<w>Taas nga panahon nga walay ulan diin mahubsan ang yuta ug malaya ang tanom<d>drought<t>
+habagat<w>Ang hangin nga moabot gikan sa dagat sa ting-ulan ug magdala ug daghang ulan<d>southwest monsoon<t>
+amihan<w>Ang bugnaw nga hangin nga moabot sa kataposan ug sinugdanan sa tuig<d>northeast monsoon<t>
+balangaw<w>Ang taas nga lingin nga kurit sa daghang bulok nga makita sa langit human sa ulan<d>rainbow<t>
+balod<w>Ang pagtaas ug pagdulhog sa tubig sa dagat nga moabot sa baybayon<d>wave<t>
+lawod<w>Ang lawom nga bahin sa dagat nga layo sa baybayon<d>open sea, high seas<t>
+taob<w>Ang panahon nga mosaka ang tubig sa dagat ug motabon sa baybayon<d>high tide<t>
+hunas<w>Ang panahon nga mopaubos ang tubig sa dagat ug makita ang ilalom niini<d>low tide<t>
+busay<w>Ang tubig sa suba nga mahulog gikan sa hataas nga bato<d>waterfall<t>
+tubod<w>Ang dapit diin mogawas ang tubig gikan sa ilalom sa yuta<d>spring (of water), wellspring<t>
+danaw<w>Lapad nga tubig nga gilibotan sa yuta ug dili modagayday<d>lake, pond<t>
+lumot<w>Gamay ug lunhaw nga tanom nga motubo sa basa nga bato o sa tubig<d>moss, algae<t>
+guso<w>Tanom sa dagat nga gikaon nga hilaw o gisagol sa sud-an<d>seaweed (edible)<t>
+uhong<w>Humok nga butang nga motubo sa dunot nga kahoy o sa basa nga yuta, ang uban makaon<d>mushroom<t>
+sugnod<w>Kahoy o uga nga dahon nga gamiton sa paghimo ug kalayo<d>firewood, fuel<t>
+uling<w>Ang itom nga nahibilin sa kahoy nga gisunog nga walay igo nga hangin, gamiton sa pagluto<d>charcoal<t>
+bagaang<w>Ang pula ug init nga tipik sa nasunog nga kahoy o uling<d>live coals, embers<t>
+taligsik<w>Gagmay ug hinay nga ulan<d>drizzle<t>
+bunok<w>Kusog ug daghan kaayo nga ulan<d>downpour<t>
+bulalakaw<w>Kahayag nga paspas nga molabay sa langit sa gabii<d>shooting star, meteor<t>
+kidlap<w>Ang kalit ug mubo nga kahayag<d>flash, sparkle<t>
+lawis<w>Ang tumoy sa yuta nga misulod sa dagat<d>cape, promontory<t>
+luok<w>Ang bahin sa dagat nga gilibotan sa yuta sa tulo ka kilid<d>bay, cove<t>
+alisngaw<w>Ang init nga hangin nga mosaka gikan sa nagbukal nga tubig o sa init nga yuta<d>steam, vapor<t>
+sanag<w>Hayag ang gabii tungod sa kahayag sa bulan<d>moonlit, bright (at night)<t>
+baga<w>baga(ember)<r>Ang nagsiga pa nga tipik sa kahoy o uling human mawala ang dila sa kalayo<d>ember, live coal<t>
+huyohoy<w>Ang hinay ug bugnaw nga hangin<d>breeze<t>
+baganaw<w>Ang gamay nga tubig nga nabilin sa ubos nga dapit sa yuta human sa ulan<d>puddle<t>
+ting-init<w>init<r>Ang bahin sa tuig nga diyutay ra ang ulan ug kusog ang adlaw<d>dry season<t>
+ulan<w>Pagtulo sa tubig gikan sa panganod paingon sa yuta<d>to rain<t>
+ulan<w>Tubig nga mahulog gikan sa panganod<d>rain<t>
+ting-ulan<w>ulan<r>Ang bahin sa tuig nga kanunay basa ang yuta ug daghan ang bagyo<d>rainy season<t>
+
+# plants & crops
+punoan<w>Ang dako ug gahi nga bahin sa kahoy diin motubo ang mga sanga<d>trunk<t>
+tunok<w>Gamay ug talinis nga bahin sa tanom nga makatusok<d>thorn<t>
+dagami<w>Ang uga nga punoan sa humay human maani<d>rice straw<t>
+kugon<w>Taas ug hait nga sagbot nga gamiton kaniadto sa atop<d>cogon grass<t>
+uway<w>Taas ug lig-on nga tanom nga gamiton sa paghimo ug bukag ug lingkoranan<d>rattan<t>
+nipa<w>Tanom nga motubo sa daplin sa suba ug sa dagat nga ang dahon gamiton sa atop<d>nipa palm<t>
+tubo<w>tubo(cane)<r>Taas nga tanom nga tam-is ang duga nga gigamit sa pagpatam-is sa pagkaon<d>sugarcane<t>
+kamunggay<w>Kahoy nga gagmay ang dahon nga gisagol sa sabaw ug maayo sa panglawas<d>moringa<t>
+talong<w>Utan nga taas ug hamis ang panit nga lutoon o sanlagon<d>eggplant<t>
+balanghoy<w>Gamot nga makaon nga puti ang unod ug gihimong pagkaon puli sa bugas<d>cassava<t>
+gabi<w>Gamot nga makaon nga motubo sa basa nga yuta ug lapad ang dahon<d>taro<t>
+ubi<w>Gamot nga makaon nga lahi ang bulok sa unod ug gamiton sa tam-is nga pagkaon<d>purple yam<t>
+nangka<w>Dako kaayo nga bunga nga bukolbukolon ang panit ug dalag ug tam-is ang unod<d>jackfruit<t>
+balili<w>Ang mubo ug lunhaw nga tanom nga motabon sa yuta<d>grass<t>
+ugbos<w>Ang bag-ong tubo nga dahon o sanga sa tanom<d>shoot, sprout<t>
+abaka<w>Tanom nga sama sa saging nga gikuhaan ug lig-on nga lanot alang sa lubid<d>abaca, Manila hemp<t>
+pungpong<w>Pundok sa mga bunga o bulak nga nagkahiusa sa usa ka sanga<d>bunch, cluster<t>
+
+# animals
+amo<w>amo(monkey)<r>Mananap nga nagpuyo sa kahoy, sama sa tawo ang kamot ug adunay ikog<d>monkey<t>
+halo<w>Dako nga mananap nga taas ang ikog ug dila, magkamang sa daplin sa suba<d>monitor lizard<t>
+tuko<w>Mananap nga adunay upat ka tiil nga magtapot sa bungbong ug kusog ang tingog sa gabii<d>gecko<t>
+buaya<w>Dako ug bangis nga mananap sa suba ug baybayon nga gahi ang panit ug daghag ngipon<d>crocodile<t>
+pawikan<w>Dako nga mananap sa dagat nga adunay gahi nga kabhang sa likod<d>sea turtle<t>
+iho<w>Dako ug bangis nga isda nga hait kaayo ang ngipon<d>shark<t>
+lumod<w>Dako ug abtik nga mananap sa dagat nga moginhawa ug hangin ug sama sa isda ang dagway<d>dolphin, porpoise<t>
+nokos<w>Mananap sa dagat nga humok ang lawas, adunay napulo ka tiil ug magbuga ug itom<d>squid<t>
+kugita<w>Mananap sa dagat nga humok ang lawas ug adunay walo ka taas nga tiil<d>octopus<t>
+tahong<w>Gamay nga mananap sa dagat nga adunay itom nga kabhang ug makaon<d>mussel<t>
+itik<w>Langgam nga gibuhi sa balay nga makalangoy ug lapad ang sungo<d>duck<t>
+banog<w>Dako nga langgam nga bangis nga magdakop ug ubang langgam ug gagmayng mananap<d>hawk, kite<t>
+uwak<w>Itom nga langgam nga kusog ug ngil-ad ang tingog<d>crow<t>
+salampati<w>Langgam nga putli ug malinawon nga timaan sa kalinaw<d>dove, pigeon<t>
+sunoy<w>Lalaki nga manok nga kusog motingog sa kaadlawon<d>rooster<t>
+himungaan<w>Babaye nga manok nga mangitlog<d>hen<t>
+tamsi<w>Gamay kaayo nga langgam nga nindot ug tingog<d>small songbird<t>
+ikog<w>Ang taas nga bahin sa likod sa lawas sa mananap<d>tail<t>
+sungo<w>Ang gahi ug talinis nga baba sa langgam<d>beak, bill<t>
+bukaw<w>Langgam nga molupad sa gabii, dagko ang mata<d>owl<t>
+bao<w>Mananap sa tubig o sa yuta nga adunay gahi nga kabhang sa likod<d>turtle, tortoise<t>
+sawa<w>Dako kaayo nga bitin nga mopatay pinaagi sa paglukot sa lawas sa iyang madakpan<d>python<t>
+tiki<w>Gamay nga mananap nga upat ang tiil nga mokamang sa bungbong sa balay<d>house lizard<t>
+tukmo<w>Langgam nga sama sa salampati, abuhon ang balhibo<d>turtledove<t>
+pispis<w>Gamay nga langgam<d>small bird, songbird<t>
+maya<w>Gamay nga langgam nga mokaon sa humay sa uma<d>sparrow, munia<t>
+alindanaw<w>Mananap nga taas ang lawas ug upat ang pako, molupad ibabaw sa tubig<d>dragonfly<t>
+dulon<w>Mananap nga molukso ug molupad nga magpundok aron mokaon sa tanom sa uma<d>locust<t>
+buyog<w>Dako ug itom nga putyokan<d>bumblebee, carpenter bee<t>
+uk-ok<w>Mananap nga pula o itom nga mopuyo sa hugaw nga dapit sa balay<d>cockroach<t>
+alimatok<w>Gamay nga ulod nga mopilit sa panit ug mosuyop sa dugo<d>leech<t>
+kuto<w>Gamay nga mananap sa buhok nga mosuyop sa dugo<d>head louse<t>
+lusa<w>Ang itlog sa kuto<d>nit<t>
+tuma<w>Gamay nga mananap nga mopuyo sa sinina ug mosuyop sa dugo<d>body louse<t>
+bukbok<w>Gamay nga mananap nga mokaon sa bugas o sa kahoy<d>weevil, wood borer<t>
+alimango<w>Dako nga kasag nga mopuyo sa lapok duol sa dagat<d>mud crab<t>
+kinhason<w>Mananap sa dagat nga adunay gahi nga kabhang nga sudlanan sa lawas<d>shellfish, mollusk<t>
+pagi<w>Lapad nga isda nga taas ang ikog nga makasamad<d>stingray<t>
+bangus<w>Puti nga isda nga daghan ug gagmay nga bukog<d>milkfish<t>
+tulingan<w>Isda sa lawod nga paspas molangoy, pula ang unod<d>skipjack tuna<t>
+himbis<w>Ang gagmay ug gahi nga tabon sa panit sa isda<d>fish scale<t>
+baktin<w>Ang anak sa baboy<d>piglet<t>
+itoy<w>Ang anak sa iro<d>puppy<t>
+kuting<w>Ang anak sa iring<d>kitten<t>
+nati<w>Ang anak sa kabaw o kanding<d>calf, young (of livestock)<t>
+salag<w>Ang gihimo sa langgam gikan sa sagbot ug sanga aron butangan sa itlog<d>nest<t>
+lungga<w>Lungag sa yuta o kahoy nga puy-an sa mananap<d>burrow, den<t>
+usa<w>usa(deer)<r>Ihalas nga mananap sa kalasangan nga adunay sungay nga sama sa sanga<d>deer<t>
+binuhi<w>buhi<r>Mananap nga giatiman ug gipakaon sa balay<d>domestic animal, pet<t>
+aninipot<w>Gamay nga mananap nga molupad sa gabii ug mopakita ug kahayag<d>firefly<t>
+bakukang<w>Dako nga mananap nga adunay gahi nga kabhang ug sungay, mopuyo ug mokaon sa punoan sa lubi<d>rhinoceros beetle, coconut beetle<t>
+ulahipan<w>Taas nga mananap nga daghan kaayo ug tiil ug makahilo ang paak<d>centipede<t>
+banagan<w>Dako nga pasayan sa dagat nga adunay gahi nga kabhang ug taas nga sungay sa ulo<d>lobster<t>
+hasang<w>Ang bahin sa kilid sa ulo sa isda nga gigamit sa pagginhawa sa tubig<d>gills<t>
+kapay<w>Ang nipis ug lapad nga bahin sa kilid sa lawas sa isda nga gigamit sa paglangoy<d>fin<t>
+ngiyaw<w>Pagpagawas ug tingog sa iring<d>to meow<t>
+tuktugaok<w>Pagpagawas ug kusog nga tingog sa sunoy sa kaadlawon<d>to crow (of a rooster)<t>
+sibsib<w>Pagkaon sa balili sa mananap sama sa kabaw ug kanding<d>to graze<t>
+ulod<w>Gamay ug humok nga mananap nga walay tiil<d>worm, maggot, caterpillar<t>
+tuka<w>Pagkuha o pag-igo sa langgam gamit ang iyang sungo<d>to peck<t>
+
+# body
+kilay<w>Ang kurit sa balhibo ibabaw sa mata<d>eyebrow<t>
+pilok<w>Ang mga balhibo sa daplin sa mata<d>eyelash<t>
+bungot<w>Ang buhok nga motubo sa nawong sa lalaki<d>beard, facial hair<t>
+lagos<w>Ang pula ug humok nga unod diin nakatapot ang ngipon<d>gums<t>
+laway<w>Ang tubig sa sulod sa baba nga motabang sa pagtulon<d>saliva<t>
+siko<w>Ang lutahan sa tunga sa bukton<d>elbow<t>
+ilok<w>Ang dapit ubos sa abaga diin magsugod ang bukton<d>armpit<t>
+hawak<w>Ang pig-ot nga bahin sa lawas tali sa dughan ug paa<d>waist<t>
+pusod<w>Ang gamay nga lungag sa tunga sa tiyan<d>navel<t>
+tikod<w>Ang likod nga bahin sa tiil nga una motugpa sa yuta sa paglakaw<d>heel<t>
+lutahan<w>Ang dapit diin magtagbo ug moliko ang duha ka bukog<d>joint<t>
+bukobuko<w>Ang taas nga han-ay sa mga bukog sa tunga sa likod<d>spine, backbone<t>
+baga<w>baga(lung)<r>Ang duha ka bahin sa sulod sa dughan nga mosuyop ug mobuga sa hangin<d>lung<t>
+atay<w>Dako nga bahin sa sulod sa tiyan nga maghinlo sa dugo<d>liver<t>
+tinai<w>Ang taas nga agianan sa pagkaon gikan sa tiyan ngadto sa lubot<d>intestine, bowels<t>
+lapalapa<w>Ang ubos nga bahin sa tiil nga motugpa sa yuta<d>sole (of the foot)<t>
+bat-ang<w>Ang bahin sa lawas sa kilid ubos sa hawak<d>hip<t>
+apapangig<w>Ang bukog sa ubos nga bahin sa nawong diin nakatapot ang ngipon<d>jaw<t>
+bagang<w>bagang(molar)<r>Ang lapad nga ngipon sa likod sa baba nga gamiton sa pag-usap<d>molar<t>
+buolbuol<w>Ang bahin nga nagsumpay sa tiil ug sa bitiis, ibabaw sa tikod<d>ankle<t>
+alimpulo<w>Ang dapit sa ibabaw sa ulo diin nagtuyok ang buhok<d>crown (of the head), hair whorl<t>
+bagolbagol<w>Ang bukog sa ulo nga nagtabon sa utok<d>skull<t>
+dungandungan<w>Ang humok nga bahin sa kilid sa ulo tali sa mata ug sa dunggan<d>temple (side of the head)<t>
+tangkugo<w>Ang likod nga bahin sa liog<d>nape (back of the neck)<t>
+kumagko<w>Ang mubo ug baga nga tudlo sa kamot o sa tiil<d>thumb, big toe<t>
+kingking<w>Ang labing gamay nga tudlo sa kamot o sa tiil<d>little finger, little toe<t>
+pus-on<w>Ang ubos nga bahin sa tiyan, ubos sa pusod<d>lower abdomen<t>
+ulat<w>Ang timaan nga nabilin sa panit human mamaayo ang samad<d>scar<t>
+apdo<w>Ang pait nga tubigon nga butang nga gitipigan sa gamay nga sudlanan duol sa atay<d>bile, gall bladder<t>
+amimislon<w>Ang duha ka bahin sa sulod sa lawas sa may likod nga mohinlo sa dugo ug mohimo sa ihi<d>kidney<t>
+lapay<w>Ang bahin sa sulod sa lawas duol sa tiyan nga mohinlo sa dugo<d>spleen<t>
+kiting<w>Ang lig-on nga lanot sa likod sa tikod nga nagsumpay sa kaunoran sa bitiis<d>heel tendon, Achilles tendon<t>
+gusok<w>Usa sa mga liko nga bukog nga naglibot sa dughan<d>rib<t>
+atuli<w>Ang dalag ug humok nga hugaw sa sulod sa dunggan<d>earwax<t>
+balikhaw<w>Ang taas nga bukog tali sa liog ug sa abaga<d>collarbone<t>
+pantog<w>Ang sudlanan sa sulod sa lawas diin magpabilin ang ihi sa dili pa kini mogawas<d>urinary bladder<t>
+giluk<w>Ang pagbati sa panit nga makapakatawa kon hikapon sa hinay<d>ticklish feeling<t>
+
+# house & household things
+silong<w>Ang luna ubos sa balay nga gipatindog sa mga haligi<d>space under a raised house<t>
+sagbayan<w>Taas ug lig-on nga kahoy nga gipatong sa mga haligi aron mokupot sa salog o atop<d>beam, girder<t>
+abo<w>Ubanon nga manipis nga mahibilin human masunog ang butang<d>ash, ashes<t>
+abohan<w>abo<r>Ang dapit sa lutoanan diin himoon ang kalayo sa pagluto<d>hearth, cooking fire<t>
+banig<w>Hinabol nga dahon nga ibukhad sa salog aron higdaan<d>sleeping mat<t>
+kubong<w>Nipis nga panapton nga ibitay libot sa higdaanan aron dili makasulod ang lamok<d>mosquito net<t>
+duyan<w>Panapton o pukot nga gibitay tali sa duha ka haligi diin higdaan o tulogan ang bata<d>hammock, cradle<t>
+kolon<w>Sudlanan nga gihimo gikan sa lapok nga gisunog, gamiton sa pagluto<d>clay pot<t>
+banga<w>Dako nga sudlanan nga gihimo gikan sa lapok aron tipigan ug tubig<d>water jar<t>
+luwag<w>Himan nga taas ug kuptanan ug lawom ang tumoy, gamiton sa pagkuha sa sabaw<d>ladle<t>
+bukag<w>Sudlanan nga hinabol gikan sa kawayan o uway<d>basket<t>
+bayong<w>Hinabol nga sudlanan nga dad-on sa tiyanggihan<d>woven bag<t>
+payong<w>Himan nga ibuka ibabaw sa ulo aron dili mabasa sa ulan o maigo sa adlaw<d>umbrella<t>
+singsing<w>Lingin nga dayandayan nga isul-ob sa tudlo<d>ring<t>
+patadyong<w>Hinabol nga panapton nga ilikos sa hawak isip sinina sa babaye<d>tube skirt, wrap-around cloth<t>
+sanggot<w>Baliko nga sulab nga gamiton sa pag-ani sa humay o sa pagputol sa sagbot<d>sickle<t>
+wasay<w>Himan nga bug-at ang sulab ug taas ang kuptanan, gamiton sa pagputol ug kahoy<d>axe<t>
+bangkaw<w>Taas nga lipak nga adunay talinis nga puthaw sa tumoy, gamiton sa pagpatay ug mananap o sa gubat<d>spear<t>
+pana<w>Hinagiban nga baliko nga kahoy ug pisi nga molabay ug talinis nga lipak<d>bow and arrow<t>
+kalasag<w>Lapad ug gahi nga himan nga kuptan aron salipdan ang lawas sa away<d>shield<t>
+baroto<w>Gamay nga sakayan nga kahoy nga gamiton sa pagpangisda duol sa baybayon<d>small boat, canoe<t>
+bugsay<w>Kahoy nga lapad ang tumoy nga gamiton sa pagpalihok sa sakayan sa tubig<d>oar, paddle<t>
+ganghaan<w>Ang luna sa alad o bungbong nga agianan sa pagsulod ug paggawas<d>gate, doorway<t>
+alad<w>Ang gihimo gikan sa kahoy, kawayan o bato nga naglibot sa tugkaran aron dili makasulod ang mananap<d>fence<t>
+tugkaran<w>Ang hawan nga yuta sa palibot sa balay<d>yard<t>
+payag<w>Gamay ug yano nga balay nga hinimo sa kawayan ug nipa<d>hut, shack<t>
+kamalig<w>Balay diin gibutang ang abot sa uma, sama sa humay<d>granary, barn<t>
+likod<w>Bahin sa lawas sa luyo, atbang sa dughan<d>back<t>
+palikuran<w>likod<r>Lawak diin moihi ug molibang ang tawo<d>toilet<t>
+kalan<w>Ang gamiton sa pagluto, diin gibutang ang kalayo o uling<d>stove, cooking range<t>
+kawali<w>Lapad ug mabaw nga sudlanan nga puthaw nga gigamit sa pagluto sa lana<d>frying pan, wok<t>
+tadyaw<w>Dako ug lawom nga sudlanan sa tubig o sa ubang ilimnon<d>large jar<t>
+lusong<w>Lawom nga sudlanan sa kahoy o bato diin gibayo ang humay<d>mortar (for pounding)<t>
+alho<w>Taas nga kahoy nga gigamit sa pagbayo sulod sa lusong<d>pestle<t>
+salamin<w>Hamis nga butang diin makita ang kaugalingong dagway<d>mirror<t>
+salamin<w>Ang gisul-ob sa mata aron makakita pag-ayo<d>eyeglasses<t>
+lampin<w>Panapton nga gibutang sa masuso aron dili mahugaw sa ihi<d>diaper<t>
+bakat<w>Dako nga sudlanan nga hinimo sa uway o kawayan<d>large basket<t>
+agiw<w>Ang itom nga buling nga mopilit sa atop o bungbong gikan sa aso<d>soot<t>
+taya<w>Ang pula nga mitubo sa puthaw kon kanunay mabasa<d>rust<t>
+yawi<w>Gamay nga puthaw nga ipasulod sa lungag aron makasulod sa lawak o sudlanan nga hugot nga gitakpan<d>key<t>
+bakus<w>Ang ihigot sa hawak aron dili mahulog ang salwal<d>belt<t>
+salwal<w>Ang sinina nga isul-ob gikan sa hawak paubos nga nagtabon sa duha ka paa<d>trousers, shorts<t>
+bakya<w>Ang isul-ob sa tiil nga hinimo sa kahoy<d>wooden clogs<t>
+tapis<w>Panapton nga ilukot sa hawak sa babaye<d>wraparound skirt<t>
+pandong<w>Panapton nga itabon sa ulo<d>head covering, veil<t>
+banogbanog<w>banog<r>Dulaan nga gaan ug lapad nga ipalupad sa hangin pinaagi sa taas nga pisi<d>kite<t>
+tago<w>Pagbutang sa usa ka butang sa dapit nga dili makita sa uban<d>to hide<t>
+tagoanan<w>tago<r>Dapit diin ibutang ang butang aron dili makit-an<d>hiding place<t>
+tinago<w>tago<r>Butang nga wala ipahibalo sa uban<d>secret<t>
+tagutaguay<w>tago<r>Dula sa mga bata diin ang usa mangita sa mga kauban nga misulod sa dapit nga dili makita<d>hide-and-seek<t>
+nigo<w>Lapad ug lingin nga sudlanan nga hinimo sa kawayan nga gigamit sa paglain sa bugas ug sa panit niini<d>winnowing tray<t>
+galingan<w>galing<r>Duha ka lingin nga bato nga gituyok aron madugmok ang lugas<d>grinding stone, mill<t>
+hayhay<w>Pagbitay sa basa nga sinina aron mauga<d>to hang out to dry<t>
+hayhayan<w>hayhay<r>Ang pisi o kawayan diin ibitay ang basa nga sinina aron mauga<d>clothesline<t>
+sudlay<w>Paghapsay sa buhok gamit ang himan nga ngipnon<d>to comb<t>
+sudlay<w>Ang himan nga adunay daghang ngipon nga gigamit sa paghapsay sa buhok<d>comb<t>
+silhig<w>Paghinlo sa salog pinaagi sa pagtigom sa abog ug hugaw<d>to sweep<t>
+silhig<w>Ang himan nga hinimo sa lukay o sagbot nga gigamit sa paghinlo sa salog<d>broom<t>
+pantaw<w>Ang bukas nga bahin sa atubangan sa balay nga adunay atop<d>porch, veranda<t>
+balisbisan<w>Ang ubos nga kilid sa atop nga milapaw sa bungbong ug diin motulo ang ulan<d>eaves<t>
+paypay<w>Ang lapad nga butang nga ipalihok sa kamot aron mohatag ug hangin sa nawong<d>hand fan<t>
+
+# food
+suman<w>Pagkaon nga pilit nga bugas nga giputos sa dahon ug gilung-ag<d>sticky rice cake<t>
+puto<w>Humok ug tam-is nga pagkaon nga gihimo gikan sa bugas<d>steamed rice cake<t>
+tinola<w>Sabaw nga adunay manok o isda, luy-a ug utan<d>ginger soup (with chicken or fish)<t>
+ginamos<w>Gagmayng isda nga gisagolan ug asin ug gipabilin hangtod mobaho, gamiton isip lamas<d>fermented fish paste<t>
+buwad<w>Isda nga gisagolan ug asin ug gipauga sa adlaw<d>dried fish<t>
+kinilaw<w>Hilaw nga isda nga gisagol sa suka, luy-a ug sili<d>raw fish in vinegar (ceviche)<t>
+bahaw<w>Kan-on nga nahibilin gikan sa niaging pagkaon<d>leftover rice<t>
+lugaw<w>Bugas nga gilung-ag sa daghang tubig hangtod mahumok ug mobaga<d>rice porridge<t>
+lato<w>Tanom sa dagat nga gagmay ug lingin ang lugas, kan-on nga hilaw<d>sea grapes (edible seaweed)<t>
+dukot<w>Ang gahi ug nasunog nga bahin sa kan-on sa ilalom sa sudlanan nga gilutoan<d>rice crust (scorched rice)<t>
+alugbati<w>Utanon nga adunay lapad, baga ug humok nga dahon, kasagarang isabaw<d>Malabar spinach<t>
+kangkong<w>Utanon nga motubo sa tubig o lapok, adunay lungag sa punoan<d>water spinach<t>
+balatong<w>Gagmay nga lunhaw nga liso nga lutoon sa sabaw<d>mung beans<t>
+tambis<w>Bunga sa kahoy nga pula o puti, matubig ug maaslom-aslom<d>water apple, rose apple<t>
+santol<w>Lingin nga bunga nga dalag ang panit ug aslom ang unod<d>cotton fruit<t>
+lomboy<w>Gagmay nga itom nga bunga nga makapaitom sa dila<d>Java plum<t>
+sambag<w>Bunga sa kahoy nga maaslom, gigamit sa sabaw<d>tamarind<t>
+tanglad<w>Taas nga balili nga humot, gigamit sa pagluto<d>lemongrass<t>
+gata<w>Ang puti nga duga nga gipuga gikan sa kinudkod nga lubi<d>coconut milk<t>
+lukay<w>Ang batan-on nga dahon sa lubi<d>young coconut leaf, palm frond<t>
+bagol<w>Ang gahi nga panit sa bunga sa lubi nga nagputos sa unod<d>coconut shell<t>
+budbod<w>Pagkaon nga bugas ug gata nga giputos sa dahon ug gilaga<d>rice cake wrapped in leaves<t>
+biko<w>Tam-is nga pagkaon nga bugas nga giluto sa gata<d>sweet sticky-rice cake<t>
+tam-is<w>Adunay lasa nga sama sa dugos<d>sweet<t>
+katam-is<w>tam-is<r>Ang lasa nga sama sa dugos o sa hinog nga bunga<d>sweetness<t>
+panam-is<w>tam-is<r>Ang pagkaon nga ikaon human sa paniudto o panihapon<d>dessert, sweets<t>
+lapsaw<w>Daghan kaayo ug tubig ug kulang sa lami<d>diluted, too thin (of soup or drinks)<t>
+langsa<w>Ang baho sa isda o sa dugo<d>fishy smell<t>
+panghi<w>Ang baho sa ihi<d>stench of urine<t>
+lagas<w>Gulang na kaayo; dili na humok ang unod (sa mananap o tanom)<d>old, overmature (of animals, plants)<t>
+butong<w>Batan-on nga bunga sa lubi nga humok ang unod ug daghan ang tubig<d>young coconut<t>
+ubod<w>Ang humok ug puti nga sulod sa punoan sa lubi nga makaon<d>heart of palm<t>
+puso<w>Kan-on nga giluto sulod sa gamay nga sudlanan nga hinimo sa lukay<d>rice cooked in a woven coconut-leaf pouch<t>
+balimbing<w>Bunga nga dalag o lunhaw, maaslom-aslom, nga sama sa bituon ang dagway kon hiwaon<d>star fruit<t>
+bunot<w>Ang baga ug lanoton nga panit sa gawas sa bunga sa lubi<d>coconut husk<t>
+painit<w>init<r>Gamay nga pagkaon sa hapon tali sa paniudto ug panihapon<d>afternoon snack<t>
+kudkuran<w>kudkod<r>Himan nga adunay hait nga puthaw diin ikuskos ang unod sa lubi<d>coconut grater<t>
+balon<w>Ang pagkaon o kwarta nga dad-on sa usa ka panaw o sa tunghaan<d>provisions, packed food, allowance<t>
+bahog<w>Pagsagol ug sabaw o gatas sa kan-on aron mohumok<d>to moisten rice with soup or broth<t>
+bahog<w>Ang sagol nga salin sa pagkaon ug tubig nga ipakaon sa baboy<d>pig swill, slop<t>
+kalamay<w>Ang tam-is nga butang gikan sa duga sa tubo nga isagol sa pagkaon o ilimnon<d>sugar, brown sugar<t>
+salin<w>Ang nabilin nga pagkaon o ilimnon human sa pagkaon<d>leftovers<t>
+tapa<w>Pagpauga sa isda o unod pinaagi sa aso sa kalayo<d>to smoke (fish, meat)<t>
+
+# places & institutions
+tambal<w>Paghatag ug bulong sa masakiton aron mamaayo<d>to treat, to medicate, to cure<t>
+mananambal<w>tambal<r>Tawo nga nag-ayo sa masakiton<d>healer, medicine man<t>
+tambal<w>Bisan unsa nga ihatag sa masakiton aron mamaayo<d>medicine, remedy<t>
+tambalanan<w>tambal<r>Dapit diin moadto ang masakiton aron atimanon ug ayohon<d>clinic, hospital<t>
+tipig<w>Pagbutang ug butang sa luwas nga dapit aron magamit unya<d>to keep, to store<t>
+tipiganan<w>tipig<r>Dapit diin ibutang ang daghang butang aron magamit unya<d>storehouse, warehouse, storage<t>
+lubong<w>Pagtago sa lawas sa patay ilalom sa yuta<d>to bury<t>
+lubnganan<w>lubong<r>Dapit diin ibutang ang lawas sa namatay<d>grave, cemetery<t>
+lubong<w>Ang kalihokan sa pagdala sa namatay ngadto sa lubnganan<d>funeral, burial<t>
+kuta<w>Lig-on nga bungbong o balay nga panalipod batok sa kaaway<d>fort, fortress<t>
+tabo<w>Ang adlaw ug dapit diin magtigom ang mga tawo aron magbaligya ug mamalit<d>market day, periodic market<t>
+
+# more qualities & states
+lami<w>Makapahimuot ang lasa sa baba; maayong kan-on<d>delicious, tasty<t>
+kalami<w>lami<r>Ang maayong lasa o ang kahimuot nga mabati sa usa ka butang<d>deliciousness, pleasure<t>
+humot<w>Makapahimuot ang baho; sama sa bulak nga bag-ong nabukhad<d>fragrant, sweet-smelling<t>
+kahumot<w>humot<r>Ang makapahimuot nga baho sa bulak o sa pagkaon<d>fragrance, aroma<t>
+baho<w>Dili makapahimuot ang simhot; sama sa nadunot<d>smelly, stinky<t>
+kabaho<w>baho<r>Ang dili makapahimuot nga simhot sa nadunot o hugaw<d>stench, bad smell<t>
+dasok<w>Hugot nga nagkatapok; walay luna sa tunga<d>dense, packed, compact<t>
+luspad<w>Puti ang nawong tungod sa sakit o kahadlok<d>pale<t>
+tikasan<w>Maayo mangilad sa uban alang sa kaugalingong kaayohan<d>crafty, sly<t>
+dalo<w>Buot mokaon sa tanan ug dili mohatag sa uban<d>greedy (for food), gluttonous<t>
+kiat<w>Dili makapabilin nga walay lihok; kanunay nga naglihok (sa bata)<d>restless, fidgety<t>
+hanap<w>Dili tin-aw tan-awon tungod sa kalayo o kahuyang sa mata<d>blurry, hazy<t>
+
+# more people, society & belief
+gasa<w>Butang nga gihatag nga walay gipangayong baylo<d>gift, present<t>
+panday<w>Tawo nga maghimo ug balay o butang gikan sa kahoy o puthaw<d>carpenter, smith<t>
+tahi<w>Pagsumpay sa panapton gamit ang dagom ug tanod<d>to sew<t>
+mananahi<w>tahi<r>Tawo nga maghimo ug sinina gamit ang dagom ug tanod<d>tailor, dressmaker<t>
+pangayam<w>Mangita ug modakop o mopatay ug ihalas nga mananap<d>to hunt<t>
+mangangayam<w>pangayam<r>Tawo nga mangita ug mopatay ug ihalas nga mananap aron kan-on o ibaligya<d>hunter<t>
+hilot<w>Hapuhapon ug pislitan ang lawas aron mawala ang sakit o kakapoy<d>to massage<t>
+manghihilot<w>hilot<r>Tawo nga motambal pinaagi sa paghapuhap ug pagpislit sa lawas<d>traditional healer, masseur<t>
+mananabang<w>tabang<r>Babaye nga moatiman sa inahan sa panahon nga manganak<d>midwife<t>
+bunyag<w>Ang pagbubo ug tubig sa ulo isip timaan sa pagsulod sa pagtuo<d>baptism<t>
+layag<w>Dako nga panapton sa sakayan nga sagpaon sa hangin aron molihok<d>sail<t>
+maglalayag<w>layag<r>Tawo nga nagpanaw sa dagat sakay sa sakayan isip iyang buhat<d>sailor, seafarer<t>
+dula<w>Paghimo ug lihok nga makalingaw ilabi na sa mga bata<d>to play<t>
+dula<w>Lihok nga makalingaw nga adunay lagda ug kasagaran adunay daog<d>game<t>
+dulaan<w>dula<r>Butang nga gamiton sa mga bata aron makalingaw<d>toy<t>
+magdudula<w>dula<r>Tawo nga moapil sa usa ka lumba o kalingawan nga adunay lagda<d>player (of a game or sport)<t>
+patay<w>Pagtapos sa kinabuhi sa usa ka buhing binuhat<d>to kill<t>
+patay<w>Pag-undang sa pagginhawa ug pagtapos sa kalihokan sa lawas hangtod sa hangtod<d>to die, to pass away<t>
+patay<w>Wala nay kinabuhi; mihunong na sa pagginhawa<d>dead<t>
+kamatayon<w>patay<r>Ang pagkatapos sa kinabuhi sa usa ka buhing binuhat<d>death<t>
+minatay<w>patay<r>Ang lawas sa tawo nga wala nay kinabuhi<d>corpse<t>
+aswang<w>Binuhat sa sugilanon sa katigulangan nga mausab ang dagway ug mokaon sa tawo sa gabii<d>shape-shifting ghoul (folklore)<t>
+habak<w>Butang nga gisul-ob o gidala aron manalipod batok sa kadaot o sa hinagiban<d>amulet, talisman<t>
+lukap<w>Ang daotang damgo diin dili makalihok ug dili makasinggit ang natulog<d>nightmare with sleep paralysis<t>
+libak<w>Pagsulti ug daotan bahin sa usa ka tawo nga wala sa atubangan<d>to backbite, to badmouth<t>
+bulang<w>Ang panagsangka sa duha ka sunoy nga gisul-oban ug hait nga sulab sa tiil<d>cockfight<t>
+taban<w>Pagbiya sa balay sa duha ka managhigugmaay aron magminyo nga walay pagtugot sa ginikanan<d>to elope<t>
+patik<w>Ang hulagway nga dili na mawala nga gibutang sa panit pinaagi sa dagom<d>tattoo<t>
+haya<w>Pagpahigda sa lawas sa namatay sa balay aron duawon sa mga kabanay ug higala sa dili pa ilubong<d>to lie in state (of the dead), wake<t>
+
+# places, regions & directions
+panimalay<w>balay<r>Ang tanang tawo nga nagpuyo ilalom sa usa ka atop isip banay<d>household<t>
+tagbalay<w>balay<r>Tawo nga modawat ug moatiman sa mga duaw sa iyang kaugalingong atop<d>host, householder<t>
+balay<w>Tinukod nga ginapuy-an sa tawo ug iyang banay<d>house,home<t>
+kabalayan<w>balay<r>Ang tanang puy-anan sa usa ka dapit<d>houses, housing<t>
+dalan<w>Agianan diin moagi ang mga tawo ug sakyanan<d>road,street,way<t>
+kadalanan<w>dalan<r>Ang tanang agianan sa mga tawo ug sakyanan sa usa ka lungsod<d>streets, roads<t>
+uma<w>Pagdaro ug pag-atiman sa yuta aron makatanom<d>to farm, to cultivate<t>
+umahan<w>uma<r>Luna sa yuta diin gitikad ug gipatubo ang mga tanom<d>farm, field<t>
+kaumahan<w>uma<r>Ang lapad nga dapit sa mga tanaman ug basakan layo sa dakbayan<d>farmlands, countryside<t>
+baybayon<w>baybay<r>Dapit nga balason diin nagdapat ang dagat sa yuta<d>beach,seashore<t>
+baybay<w>Mabalas nga dapit sa daplin sa dagat<d>beach, seashore<t>
+kabaybayonan<w>baybay<r>Ang tanang dapit sa daplin sa dagat<d>coastal areas, the coast<t>
+pulo<w>Yuta nga gilibotan sa tubig sa tanang kilid<d>island<t>
+kapupud-an<w>pulo<r>Ang daghang yuta nga gilibotan sa tubig nga duol sa usag usa<d>islands, archipelago<t>
+sidlak<w>Pagpagawas ug hayag nga silaw gikan sa kaugalingon<d>to shine, to gleam<t>
+sidlakan<w>sidlak<r>Ang padulnganan diin mosubang ang adlaw<d>east<t>
+kasadpan<w>Ang padulnganan diin mosalop ang adlaw<d>west<t>
+tuo<w>tuo(right)<r>Ang kilid sa lawas nga atbang sa nahimutangan sa kasingkasing<d>right (side)<t>
+wala<w>wala(left)<r>Ang kilid sa lawas diin nahimutang ang kasingkasing<d>left (side)<t>
+amihanan<w>amihan<r>Ang padulnganan sa wala sa usa ka tawo nga nag-atubang sa sidlakan<d>north<t>
+habagatan<w>habagat<r>Ang padulnganan sa tuo sa usa ka tawo nga nag-atubang sa sidlakan<d>south<t>
+hulay<w>Paghunong gamay sa pagbuhat aron makapahuway<d>to rest, to pause<t>
+pahulayan<w>hulay<r>Dapit diin mohunong ang tawo aron mawala ang kakapoy<d>resting place, rest stop<t>
+dulaanan<w>dula<r>Dapit diin moadto ang mga bata aron magkalingaw<d>playground, playing field<t>
+pangpang<w>Ang hataas nga kilid sa suba o sa bungtod<d>riverbank, steep bank<t>
+bangin<w>Ang tul-id ug lawom kaayo nga kilid sa bukid diin mahimong mahulog<d>cliff, precipice<t>
+atabay<w>Lawom nga bangag sa yuta diin makuhaan ug tubig<d>well (water)<t>
+madag-umon<w>Tabunan sa panganod ug ngitngit ang langit<d>overcast, gloomy<t>
+dag-om<w>madag-umon<r>Itom ug bug-at nga panganod nga timaan sa umaabot nga ulan<d>rain clouds, dark clouds<t>
+buhawi<w>Kusog nga hangin nga magtuyok ug mosakmit sa mga butang paibabaw<d>whirlwind, tornado, waterspout<t>
+
+# health
+nana<w>Ang baga ug dalag nga tubigon nga butang nga mogawas sa samad nga nadunot<d>pus<t>
+hubag<w>Ang pagdako ug pagbukol sa usa ka bahin sa lawas tungod sa samad o balatian<d>swelling, boil<t>
+labad<w>Ang padayon nga sakit sa ulo, ngipon o tiyan<d>ache, headache<t>
+libang<w>Pagpagawas sa gahi nga hugaw gikan sa tinai<d>to defecate<t>
+kalibanga<w>libang<r>Ang kanunay nga pagpagawas sa tubigon nga hugaw gikan sa tinai<d>diarrhea<t>
+hubak<w>Balatian nga makalisod sa pagginhawa, uban sa tingog sa dughan<d>asthma<t>
+nuka<w>Samad sa panit nga dugay kaayo mamaayo<d>sore, ulcer<t>
+pangos<w>Gamay nga bukol sa panit nga puno sa tubig, gikan sa pagkuskos o sa init<d>blister<t>
+kagaw<w>Gamay kaayo nga buhing butang nga dili makita sa mata ug makahatag ug balatian<d>germ<t>
+bitok<w>Ulod nga mabuhi sa tinai sa tawo o sa mananap<d>intestinal worm<t>
+buta<w>Dili makakita<d>blind<t>
+bungol<w>Dili makabati sa tingog<d>deaf<t>
+amang<w>Dili makasulti<d>mute<t>
+bakol<w>Dili makalakaw sa husto tungod kay may sakit o samad ang usa ka tiil<d>lame, limping<t>
+piang<w>Adunay tiil o kamot nga nausab ang dagway ug dili na magamit sa husto<d>crippled (of a limb)<t>
+pungkol<w>Nawad-an sa usa ka kamot o bukton<d>maimed, without a hand or arm<t>
+duling<w>Dili managsama ang tan-aw sa duha ka mata<d>cross-eyed<t>
+niwang<w>Diyutay kaayo ug unod; makita ang bukog<d>thin, skinny<t>
+buni<w>Balatian sa panit nga lingin ug makatol, gikan sa gamay kaayo nga buhing butang<d>ringworm<t>
+anan<w>Balatian sa panit nga adunay mga puti nga lama<d>tinea versicolor (pale skin patches)<t>
+tipdas<w>Balatian sa mga bata nga adunay hilanat ug gagmay nga pula nga timaan sa tibuok lawas<d>measles<t>
+puling<w>Gamay nga abog o butang nga nakasulod sa mata<d>speck (in the eye)<t>
+piang<w>Masamdan ang lutahan o mabalhin ang bukog gikan sa iyang dapit tungod sa pagkahulog o kusog nga lihok<d>to sprain, to dislocate<t>
+
+# things & tools
+sulo<w>Kalayo sa tumoy sa lipak nga dad-on aron adunay kahayag sa gabii<d>torch<t>
+sungkod<w>Taas nga lipak nga gamiton sa tigulang sa paglakaw<d>walking stick, cane<t>
+kupot<w>Paggunit sa butang gamit ang kamot nga hugot<d>to hold, to grasp<t>
+kuptanan<w>kupot<r>Ang bahin sa himan nga gunitan sa kamot<d>handle, grip<t>
+putos<w>Pagtabon ug paglikos sa usa ka butang gamit ang panapton o panid<d>to wrap<t>
+putos<w>Butang nga gitabonan ug gihigtan sa panapton o panid aron dad-on o ipadala<d>package, parcel<t>
+dulang<w>Mubo nga kahoy nga patag diin ibutang ang pagkaon samtang naglingkod sa salog<d>low dining table<t>
+kaban<w>Dako nga sudlanan nga kahoy nga adunay taklob, diin tipigan ang sinina ug bililhong butang<d>chest, trunk<t>
+salakot<w>Lapad nga kalo nga hinabol gikan sa kawayan o dahon, gamiton sa uma<d>wide farmer's hat<t>
+bitik<w>Lit-ag nga lubid nga makadakop sa tiil sa mananap<d>snare<t>
+kaw-it<w>Pagdakop sa butang pinaagi sa baliko nga himan o sa tudlo<d>to hook, to catch with hook<t>
+kaw-it<w>Liko nga puthaw o kahoy nga gigamit sa pagbitay o pagbira sa butang<d>hook<t>
+balaraw<w>Mubo ug hait nga sundang nga gigamit sa pagtusok<d>dagger<t>
+paon<w>Ang pagkaon nga ibutang sa kaw-it o lit-ag aron madani ang isda o mananap<d>bait<t>
+taga<w>taga(hook)<r>Gamay nga liko nga puthaw nga gibutangan ug paon aron makadakop ug isda<d>fishhook<t>
+
+# change, movement & loss
+puy-anan<w>puyo<r>Ang balay o dapit diin magpabilin ug matulog ang usa ka tawo matag adlaw<d>residence, dwelling, address<t>
+buto<w>Kalit ug kusog nga pagbuak sa usa ka butang uban sa dakong tingog<d>to explode, to burst<t>
+hugno<w>Pagkatumba ug pagkaguba sa balay o tinukod<d>to collapse (of a structure)<t>
+
+# greetings & courtesy
+buntag<w>Sayong takna human mosubang ang adlaw<d>morning<t>
+maayong buntag<w>buntag<r>Timbaya nga isulti sa sayong takna human mosubang ang adlaw<d>good morning<t>
+paniudto<w>udto<r>Ang pagkaon sa tunga sa adlaw<d>lunch<t>
+udto<w>Takna nga tunga-tunga sa adlaw, sa napulog-duha<d>noon<t>
+maayong udto<w>udto<r>Timbaya nga isulti sa tunga-tunga sa adlaw<d>good noon, good midday<t>
+panihapon<w>hapon<r>Pagkaon sa pagkaon sa gabii<d>to eat dinner, to dine<t>
+panihapon<w>hapon<r>Ang pagkaon sa gabii<d>dinner, supper<t>
+hapon<w>Takna human sa udto hangtod sa pagsalop sa adlaw<d>afternoon<t>
+maayong hapon<w>hapon<r>Timbaya nga isulti human sa udto hangtod mosalop ang adlaw<d>good afternoon<t>
+gabii<w>Ang mangitngit nga takna human mosalop ang adlaw<d>night<t>
+kagabhion<w>gabii<r>Ang tibuok panahon sa dihang ngitngit ug natulog ang kadaghanan<d>nighttime<t>
+maayong gabii<w>gabii<r>Timbaya nga isulti human mosalop ang adlaw o sa dili pa matulog<d>good evening, good night<t>
+maayong pag-abot<w>abot<r>Timbaya nga ihatag sa dumuduaw o sa tawo nga bag-o lang nakasulod sa balay o lungsod<d>welcome<t>
+daghang salamat<w>salamat<r>Pulong nga magpakita sa dako kaayong pag-ila sa nadawat nga tabang o gasa<d>thank you very much<t>
+sapayan<w>Ang butang nga angay tagdon o ikasuko<d>concern, offense<t>
+walay sapayan<w>sapayan<r>Tubag sa nagpasalamat; o pulong nga magpaila nga dili angay ikasuko ang nahitabo<d>you're welcome, never mind, no offense taken<t>
+pasayloa ko<w>pasaylo<r>Pulong sa pagpangayo nga dili ikasuko ang sayop nga nahimo o ang kasamok<d>excuse me, I'm sorry, forgive me<t>
+maayo man<w>maayo<r>Naandang tubag sa nangutana kon unsa ang kahimtang sa usa ka tawo<d>I'm fine (reply)<t>
+ayaw kabalaka<w>balaka<r>Pulong aron hupayon ang uban ug ipasabot nga walay angay kahadlokan<d>don't worry<t>
+hinay-hinay lang<w>hinay<r>Pulong nga magtambag nga dili magdali o dili magpakapoy<d>take it easy, slow down<t>
+
+# everyday reactions
+bahala<w>Pagdala sa katungdanan sa usa ka butang o tawo<d>to take charge of, to be responsible for<t>
+bahala na<w>bahala<r>Pulong nga magpaila nga mopadayon bisan unsa ang moabot nga sangpotanan<d>come what may, leave it to fate<t>
+ikaw ang bahala<w>bahala<r>Pulong nga magtugyan sa giingnan sa pagpili o paghukom<d>it's up to you, your call<t>
+bahala ka<w>bahala<r>Pulong sa pagbiya sa uban sa iyang kaugalingong pagpili, kasagaran uban ang kalagot<d>suit yourself, that's your problem<t>
+ambot<w>Pulong nga magpaila nga walay nahibaloan bahin sa pangutana<d>I don't know,who knows<t>
+ambot sa imo<w>ambot<r>Pulong nga magpaila nga dili na tagdon ang hunahuna o suliran sa giingnan<d>whatever, that's your business<t>
+labot<w>Pag-apil sa butang nga dili kaugalingon<d>to meddle, to get involved<t>
+kalabotan<w>labot<r>Ang sumpay o kalambigitan tali sa duha ka butang<d>connection, relation, relevance<t>
+wala koy labot<w>labot<r>Pulong nga magpaila nga dili apil ang nagsulti ug dili siya manubag niini<d>it's none of my business<t>
+ayaw<w>Pulong nga magdili sa lain nga buhaton ang usa ka butang<d>don't<t>
+ayaw na lang<w>ayaw<r>Pulong nga magpaila nga dili na kinahanglan buhaton ang gihisgotan<d>never mind, forget it<t>
+pasagdi lang<w>pasagad<r>Pulong nga magtambag nga biyaan ang usa ka butang ug dili na kini tagdon<d>let it be, leave it alone<t>
+wala ra<w>wala<r>Tubag nga magpaila nga dili mahinungdanon ang tabang nga gihatag o ang nahitabo<d>it's nothing, no problem<t>
+mao na<w>mao<r>Pulong nga magpaila nga husto ang giingon o nga nahuman ang buluhaton<d>that's it, that's right<t>
+mao ba<w>mao<r>Pangutana nga magpakita sa katingala o pagduhaduha sa bag-o lang nadungog<d>is that so?, really?<t>
+mao gyud<w>mao<r>Pulong nga magpaila sa hingpit nga pag-uyon<d>exactly, precisely<t>
+maayo na lang<w>maayo<r>Pulong nga magpaila nga palaran nga wala mahitabo ang daotan<d>fortunately, good thing<t>
+himo<w>Pagmugna o pagtukod sa usa ka butang gikan sa wala<d>to make, to create, to build<t>
+mahimo<w>himo<r>Pagkahatag ug katakos o pagtugot nga matuman ang usa ka butang<d>to can, to be able, to be possible<t>
+wala nay mahimo<w>himo<r>Pulong nga magpaila nga dili na mausab ang kahimtang bisan unsa pa ang buhaton<d>nothing can be done<t>
+wala nay lain<w>lain<r>Pulong nga magpaila nga kini ang kataposan ug tibuok na ang gihisgotan<d>that's all, nothing else<t>
+hapit<w>Duol kaayo nga matuman; haduol na sa tibuok<d>almost, nearly, about to<t>
+hapit na<w>hapit<r>Pulong nga magpaila nga duol kaayo sa pagkatuman o sa pag-abot<d>almost there, nearly done, soon<t>
+
+# time expressions
+karon pa lang<w>karon<r>Hugpong nga magpaila nga sa unang higayon nahitabo kini niining takna<d>only now, just now, for the first time<t>
+diyot<w>Gamay ra kaayo nga gidaghanon; pipila lang<d>a little, few<t>
+sa makadiyot<w>diyot<r>Hugpong nga magpaila sa mubo kaayo nga panahon<d>for a moment, briefly<t>
+kaganiha<w>Sa takna nga milabay sa samang adlaw<d>earlier today, a while ago<t>
+karong adlawa<w>adlaw<r>Ang takna nga nagdagan karon gikan sa pagbangon hangtod sa pagtulog<d>today, this day<t>
+unyang gabii<w>gabii<r>Ang takna sa kangitngit nga moabot human sa karong adlawa<d>tonight, this evening<t>
+karon dayon<w>karon<r>Hugpong nga magpaila nga kinahanglan buhaton gilayon nga walay paghulat<d>right now, immediately<t>
+unya<w>Pulong nga magpaila sa sunod nga panghitabo o sa ulahing takna<d>then,later<t>
+unya na lang<w>unya<r>Hugpong nga magpaila nga dili buhaton sa pagkakaron kondili sa sunod nga takna<d>later then, let's leave it for later<t>
+taud-taud<w>Human sa diyutay nga panahon<d>after a while<t>
+
+# manner & repetition
+balik<w>Pagpauli o pagpaingon pag-usab sa dapit nga gigikanan<d>to return, to go back<t>
+balik-balik<w>balik<r>Sa makadaghan nga paagi; subli-subli<d>repeatedly, again and again<t>
+dali-dali<w>dali<r>Sa paspas kaayo nga paagi, kasagaran tungod sa kakulang sa panahon<d>hurriedly, in a rush<t>
+usa-usa<w>usa<r>Sa paagi nga tagsa-tagsa ug sunodsunod, dili dungan<d>one by one<t>
+tagsa<w>Diyutay ra ang gidaghanon; dili kanunay makita<d>rare, occasional<t>
+panagsa<w>tagsa<r>Mahitabo sa pipila ka higayon lamang; dili kanunay<d>rarely, occasionally<t>
+tagsa-tagsa<w>tagsa<r>Sa paagi nga ang matag tawo o butang adunay kaugalingong bahin<d>each one, individually, apiece<t>
+tunga-tunga<w>tunga<r>Anaa sa kasarangan nga ang-ang; dili taas ug dili ubos<d>middling, medium, in the middle<t>
+punay<w>Pagbuhat sa usa ka butang sa makadaghan nga walay hunong<d>to keep on (doing), to do constantly<t>
+
+# one-concept compounds
+adlawng natawhan<w>tawo<r>Ang takna matag tuig nga gisaulog tungod kay niini una nakita sa usa ka bata ang kalibotan<d>birthday<t>
+bag-ong tuig<w>tuig<r>Ang unang adlaw sa napulo ug duha ka bulan nga nagsugod pag-usab, nga gisaulog sa tanan<d>New Year<t>
+tungang gabii<w>gabii<r>Ang takna nga managsama ang gilay-on gikan sa pagsalop ug sa pagsubang sa adlaw<d>midnight<t>
+tubigon<w>tubig<r>Nagdagayday ug walay piho nga hulagway<d>watery, liquid-like<t>
+tubig<w>Walay bulok nga butang nga moagas, ginainom ug gigamit sa paghugas<d>water<t>
+tubig-tab-ang<w>tubig<r>Ang dili parat nga ilimnon nga makuha sa suba, sapa ug tubod<d>fresh water<t>
+
+# everyday actions: body & movement
+ngisi<w>Moyuhom nga makita ang ngipon<d>to grin<t>
+kidhat<w>Ipiyong ang usa ka mata sa makadiyot isip timaan<d>to wink<t>
+luwa<w>Ipagawas gikan sa baba ang laway o pagkaon<d>to spit<t>
+lingi<w>Ituyok ang ulo aron makita ang anaa sa luyo o sa kilid<d>to turn one's head, to look back<t>
+dungaw<w>Motan-aw paubos gikan sa taas o gikan sa tamboanan<d>to look down, to look out (of a window)<t>
+hangad<w>Motan-aw pataas ngadto sa langit o sa taas nga butang<d>to look up<t>
+sandig<w>Ipahulay ang lawas o butang sa bungbong o sa laing butang<d>to lean [sa] (on)<t>
+tambong<w>Moadto ug moapil sa kasaulogan o tigom<d>to attend [sa]<t>
+lumpat<w>Molukso ibabaw sa usa ka butang paingon sa pikas kilid<d>to jump over, to leap across<t>
+salom<w>Molangoy ilalom sa tubig<d>to dive (underwater)<t>
+pikpik<w>Hinay nga dapatan ug palad ang lawas sa makadaghan<d>to pat, to tap<t>
+hapuhap<w>Hinay ug malumo nga ipalihok ang palad sa panit o sa buhok<d>to caress, to stroke<t>
+tamak<w>Ibutang ang tiil sa ibabaw sa usa ka butang<d>to step on, to tread on<t>
+tunob<w>Ang timaan nga gibilin sa tiil sa yuta o lapok<d>footprint<t>
+kisi<w>Molihok-lihok ang lawas sama sa ulod aron makagawas sa pagkupot<d>to wriggle, to squirm<t>
+ibot<w>Pagbira aron makuha ang tanom, buhok o lansang gikan sa gibutangan niini<d>to pull out, to uproot<t>
+kuhit<w>Paghikap sa lain gamit ang tudlo aron tagdon ka niya<d>to nudge, to poke (with a finger)<t>
+tuktok<w>Pag-igo sa pultahan gamit ang kumo aron madunggan sa sulod<d>to knock<t>
+hakop<w>Pagkuha sa butang gamit ang duha ka palad nga gihiusa<d>to scoop up with both hands<t>
+hapa<w>Paghigda nga ang dughan ug ang nawong anaa sa ubos<d>to lie face down<t>
+hayang<w>Paghigda nga ang likod anaa sa ubos ug ang nawong nagtan-aw sa ibabaw<d>to lie on one's back<t>
+lingo<w>Pagtuyok sa ulo ngadto sa wala ug sa tuo isip timaan sa dili pag-uyon<d>to shake one's head (no)<t>
+angkas<w>Pagsakay sa luyo sa nagdumala sa sakyanan nga duha ang ligid<d>to ride pillion, to ride behind someone<t>
+laktaw<w>Paglabang sa usa ka butang o bahin nga dili kini hikapon o buhaton<d>to skip (over)<t>
+palakpak<w>Pagpikpik sa duha ka palad aron mohimo ug tingog isip pagdayeg<d>to clap, to applaud<t>
+tangdo<w>Pagpaubos ug pagpataas sa ulo isip timaan sa pag-uyon<d>to nod<t>
+sibog<w>Paglihok gamay ngadto sa kilid aron mohatag ug luna<d>to move over, to shift a little<t>
+utong<w>Pagpugong sa ginhawa sa makadiyot<d>to hold one's breath<t>
+untol<w>Paglukso pagbalik sa butang human kini moigo sa salog o bungbong<d>to bounce<t>
+daman<w>Paglakaw o pagsulti samtang natulog<d>to sleepwalk, to talk in one's sleep<t>
+pulaw<w>Dili matulog sa tibuok gabii o hangtod sa kaadlawon<d>to stay up all night<t>
+tila<w>Pagpaagi sa dila sa nawong sa usa ka butang<d>to lick<t>
+
+# everyday actions: household, food & work
+haplas<w>Ibutang ang lana o tambal sa panit pinaagi sa paghapuhap<d>to apply (ointment), to rub on<t>
+tuslob<w>Isulod sa makadiyot ang pagkaon sa sabaw, suka o sa laing ilimnon<d>to dip<t>
+sag-ob<w>Mokuha ug tubig gikan sa atabay o sa tubod<d>to fetch water<t>
+bayo<w>Pukpokon ang humay sa lusong aron makuha ang panit<d>to pound (grain)<t>
+kudkod<w>Ikuskos ang unod sa lubi sa hait nga puthaw aron mahimong gagmay<d>to grate<t>
+tuhog<w>Isulod ang taas ug talinis nga kahoy sa tunga sa daghang butang<d>to skewer, to string (beads)<t>
+kumos<w>Ipislit ang panapton sa kamot hangtod mahimong gamay ug dili hapsay<d>to crumple<t>
+liki<w>Mabahin sa duha ang kahoy, bato o yuta tungod sa init o kusog<d>to crack, to split<t>
+kaykay<w>Kalot sa yuta pinaagi sa kuko o tiil (sama sa manok)<d>to scratch (the ground), to rake<t>
+ligis<w>Maagian ug madugmok ilalom sa ligid sa sakyanan<d>to run over (with a vehicle)<t>
+sugba<w>Lutoon ang isda o unod ibabaw sa kalayo sa uling<d>to grill, to roast over coals<t>
+tadtad<w>Putlon sa gagmay kaayo nga bahin<d>to chop, to mince<t>
+hiwa<w>Putlon sa nipis nga bahin gamit ang hait nga sundang<d>to slice<t>
+pasol<w>Mangisda gamit ang lubid nga adunay kaw-it<d>to fish with hook and line<t>
+tahop<w>Paglain sa panit sa bugas pinaagi sa pagtuyok ug paglabay niini sa nigo<d>to winnow<t>
+galing<w>Pagdugmok sa lugas aron mahimong gagmay kaayo<d>to grind, to mill<t>
+habol<w>habol(weave)<r>Pagsumpay sa mga tanod pinaagi sa pagpasulod sa usa ngadto sa lain aron mahimong panapton o banig<d>to weave<t>
+sungkit<w>Pagkuha sa bunga sa taas nga kahoy gamit ang taas nga kawayan nga adunay kaw-it<d>to pick (fruit) with a hooked pole<t>
+hilam-os<w>Paghugas sa nawong gamit ang tubig<d>to wash one's face<t>
+hinaw<w>Paghugas sa kamot, ilabi na human mokaon<d>to wash one's hands<t>
+humol<w>Pagbutang sa butang sulod sa tubig sa dugay nga panahon aron mohumok o mahinlo<d>to soak<t>
+iwag<w>Pagtumong ug kahayag sa usa ka dapit aron makita ang anaa didto<d>to shine a light on<t>
+kulit<w>Paghimo ug hulagway o timaan sa kahoy o bato pinaagi sa pagkagis gamit ang hait nga himan<d>to carve, to engrave<t>
+bugaw<w>Pagpalayo sa mananap pinaagi sa paglihok sa kamot o sa pagsinggit<d>to shoo away, to drive off<t>
+palid<w>Madala sa hangin ngadto sa layo<d>to be blown away (by the wind)<t>
+lubad<w>Mawad-an sa kusog ang bulok tungod sa adlaw o sa paghugas<d>to fade (of colour)<t>
+bungkag<w>Pagtangtang sa mga bahin sa usa ka butang aron dili na kini magkahiusa<d>to take apart, to dismantle<t>
+tapak<w>Gamay nga tipik sa panapton nga itahi aron matabonan ang gisi<d>patch<t>
+hungit<w>Pagbutang sa pagkaon sa baba sa bata o sa masakiton<d>to feed (by putting food in someone's mouth)<t>
+limugmog<w>Pagpalihok sa tubig sulod sa baba aron mahinlo ug iluwa human<d>to rinse one's mouth<t>
+taga<w>taga(hack)<r>Pagputol o pagsamad pinaagi sa kusog nga pag-igo sa sundang<d>to hack, to slash (with a blade)<t>
+bugto<w>Mabahin sa duha ang pisi, lubid o tanod tungod sa kusog nga bira<d>to snap, to break (of a string or rope)<t>
+
+# sounds & feelings
+kagat<w>Mopaak ug mosuyop sa dugo (sa lamok, kuto ug uban pa)<d>to bite, to sting (of insects)<t>
+taghoy<w>Mohilak ug kusog tungod sa dakong kasubo<d>to wail, to lament<t>
+agulo<w>Mohimo ug ubos nga tingog tungod sa sakit o kakapoy<d>to groan, to moan<t>
+lagiti<w>Ang mubo ug gahi nga tingog sama sa nabuak nga sanga<d>crack, click, crackle<t>
+tiaw<w>Pagsulti o pagbuhat ug butang nga dili tinuod aron makalingaw<d>to kid, to joke around<t>
+
+# measures
+dupa<w>Ang gitas-on gikan sa tumoy sa usa ka kamot ngadto sa tumoy sa pikas kon ibukhad ang duha ka bukton<d>arm span, fathom<t>
+dangaw<w>Ang gitas-on gikan sa tumoy sa kumagko ngadto sa tumoy sa kingking kon ibukhad ang palad<d>hand span<t>
